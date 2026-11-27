@@ -1,0 +1,102 @@
+{
+  "author": "66773",
+  "date": "2026-11-27",
+  "evidence": "Self-reported local runs",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "vram_gb": 16,
+    "driver": "617.42",
+    "cpu": "Intel Core Ultra 7 265K",
+    "installed_ram_gb": 32,
+    "os": "Windows 11 Pro",
+    "os_build": 26200
+  },
+  "scene": "Opening prison scene, scripted movement",
+  "method": "Count distinct successful DXGI presents in route seconds 95 through 165. Timed captures are outside that interval.",
+  "runs": [
+    {
+      "id": "best-repeat",
+      "build": "35f6be1",
+      "build_sha256": "0872b27d6b201f588ae8ff482ae0952a222785ac0fef4b3da25fc3fba6522a21",
+      "internal_pixels": [
+        1280,
+        720
+      ],
+      "output_pixels": [
+        3840,
+        2160
+      ],
+      "title_upscaling": true,
+      "dlss": false,
+      "frame_generation": false,
+      "ray_tracing": false,
+      "duration_s": 70,
+      "successful_presents": 2044,
+      "average_fps": 29.2,
+      "frame_times_ms": {
+        "p50": 33.598,
+        "p95": 39.056,
+        "p99": 47.842,
+        "max": 95.552
+      },
+      "frames_above_150_ms": 0,
+      "ending": "Planned benchmark stop"
+    },
+    {
+      "id": "earlier-repeat",
+      "build": "35f6be1",
+      "build_sha256": "0872b27d6b201f588ae8ff482ae0952a222785ac0fef4b3da25fc3fba6522a21",
+      "internal_pixels": [
+        1280,
+        720
+      ],
+      "output_pixels": [
+        3840,
+        2160
+      ],
+      "title_upscaling": true,
+      "dlss": false,
+      "frame_generation": false,
+      "ray_tracing": false,
+      "duration_s": 70,
+      "successful_presents": 1993,
+      "average_fps": 28.471,
+      "frame_times_ms": {
+        "p50": 33.829,
+        "p95": 41.399,
+        "p99": 51.995,
+        "max": 84.998
+      },
+      "frames_above_150_ms": 0,
+      "ending": "Planned benchmark stop"
+    },
+    {
+      "id": "native-1080p",
+      "build": "952843f",
+      "build_sha256": "8f30f31ece47857defa68477815408b7dbf4ad094c86106ca8bbf4c9c7e54e32",
+      "internal_pixels": [
+        1920,
+        1080
+      ],
+      "output_pixels": [
+        1920,
+        1080
+      ],
+      "title_upscaling": false,
+      "dlss": false,
+      "frame_generation": false,
+      "ray_tracing": false,
+      "duration_s": 70,
+      "successful_presents": 1264,
+      "average_fps": 18.057,
+      "frame_times_ms": {
+        "p50": 53.257,
+        "p95": 69.296,
+        "p99": 98.709,
+        "max": 167.243
+      },
+      "frames_above_150_ms": 2,
+      "ending": "Planned benchmark stop"
+    }
+  ]
+}

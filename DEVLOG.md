@@ -1,0 +1,29 @@
+# KPort development diary
+
+## 2026-11-27 · First benchmark entry
+
+I tested movement in the opening prison scene on my Windows 11 Pro machine (build 26200, NVIDIA driver 617.42). I start measuring once the 3D scene has loaded, repeat a scripted walking route and count distinct successful DXGI presents in a 70-second window. I keep the timed screenshots outside that window. The recorded runs ended at the test's planned stop.
+
+| My run | Internal → output | Average FPS | p95 frame time | Slowest frame |
+| --- | --- | ---: | ---: | ---: |
+| Best repeat, build `35f6be1` | 1280 × 720 → 3840 × 2160 | **29.20** | 39.06 ms | 95.55 ms |
+| Earlier run, same build | 1280 × 720 → 3840 × 2160 | 28.47 | 41.40 ms | 85.00 ms |
+| Native 1080p | 1920 × 1080 → 1920 × 1080 | 18.06 | 69.30 ms | 167.24 ms |
+
+All three measurements have DLSS, frame generation and ray tracing off. I use the title's scaler for the 720p profile. I count the native 1080p result separately. A 30 FPS average would mean 33.33 ms per frame. The frame time distribution still leaves room for visible drops, and I have measured only one short scene on one machine so far.
+
+I kept the faster renderer after a separate candidate with imported texture and descriptor changes averaged 23.13 FPS. Camera positions and scene load differed, so I haven't attributed the slowdown to a specific patch. With an optional AVX2 transfer comparison, both phases averaged about 28.6 FPS in the same run. The AVX2 phase had a shorter p95 frame time, but the amount of drawing changed between phases. I'm leaving that option experimental.
+
+I reproduced a shader error on the GPU in a separate test branch. When a console wave of 64 lanes was split into two 32-lane waves, lane 32 read the low half of a 64-bit mask. With the correction I checked all 64 lanes against three test masks. I'm tracking the game-side effect separately from that test. I still see intermittent face materials and blocky lighting in the gameplay captures. [VIctory-NVIDIA mask fix](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/108)
+
+### Projects I compared
+
+| Project | What I found | How I read the FPS figures |
+| --- | --- | --- |
+| VIctory | Marvisak's Rust Xbox Series compatibility layer. Its loader, graphics translation and shader compiler are the foundation for my local fork. [Source](https://github.com/Marvisak/VIctory) | The upstream project covers more than my one measured scene. |
+| VI-BR-PORT | Direct base of my benchmarked KPort revision. Native Windows D3D12, a GFX10 to DXIL translator, and changes for transfer scheduling and NVIDIA memory pressure. [Benchmarks at my base revision](https://github.com/edsuuu/VI-BR-PORT/blob/94e5841537daed4596fa7126cbda714fe550925b/docs/BENCHMARKS.md) | Its test reports 26.6–27.9 FPS in the prison walk on an RTX 4060 Ti 8 GB and Core i7-13700K. It uses Series S and a 1080p window. The published method averages the renderer's log samples and doesn't establish the internal resolution. |
+| VIctory-NVIDIA | A VIctory fork with NVIDIA tuning based in part on foxhound, with DLSS and frame-generation options. [Source](https://github.com/trustno1-coder/VIctory-NVIDIA) | The project's reported 26–30 rendered FPS uses an RTX 5070 and a 1440p output with DLSS. PortWatch separately lists 20 FPS without frame generation in its assessment. [PortWatch source data](https://github.com/4lwayz/portwatch-vi/blob/main/data/tracker.json) |
+| CGBJ / Cool Fox | I checked the Cool Fox continuation, which works on texture residency and 32-lane shader support. The original `codec-d/cool_fox` repository returned 404 at the time of review. [Continuation](https://github.com/DoubleGhosty/cool_fox) | I didn't find a matching run with a disclosed duration, internal resolution and frame timing. |
+| Belobug | A VIctory fork aimed at AMD Radeon. The PortWatch data marks the original repository as removed. [PortWatch source data](https://github.com/4lwayz/portwatch-vi/blob/main/data/tracker.json) | PortWatch reports about 22 FPS on an RX 9070 XT with 64 GB of RAM. That measurement covers a different machine and workload. |
+
+The [run record](measurements/2026-11-27.json) has the original measured values, capture configuration and build identifiers. I add an entry when I have a new result I can tie to a build, scene and measurement window.

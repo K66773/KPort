@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-27",
+  "author": "66773",
+  "project": "KPort",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "vram_gb": 16,
+    "driver": "617.42",
+    "cpu": "Intel Core Ultra 7 265K",
+    "installed_ram_gb": 32,
+    "os": "Windows 11 Pro",
+    "os_build": 26200
+  },
+  "build": "68eba064e20d376d4ab6696f8bcee62b89ccf9bc",
+  "internal_pixels": [
+    1280,
+    720
+  ],
+  "output_pixels": [
+    3840,
+    2160
+  ],
+  "dlss": false,
+  "frame_generation": false,
+  "ray_tracing": false,
+  "runs": [
+    {
+      "workers": {
+        "translation": 8,
+        "preparation": 6,
+        "landing": 4
+      },
+      "duration_s": 70,
+      "successful_distinct_dxgi_presents": 1821,
+      "average_fps": 26.014,
+      "frame_times_ms": {
+        "p50": 33.418,
+        "p95": 67.894,
+        "p99": 157.503,
+        "max": 319.169
+      },
+      "frames_over_150_ms": 20,
+      "frames_over_300_ms": 2,
+      "minimum_sampled_system_commit_available_mib": 1547.9,
+      "missing_scripted_inputs": 0,
+      "ending": "Planned benchmark stop"
+    },
+    {
+      "workers": {
+        "translation": 12,
+        "preparation": 8,
+        "landing": 6
+      },
+      "duration_s": 70,
+      "successful_distinct_dxgi_presents": 1705,
+      "average_fps": 24.357,
+      "frame_times_ms": {
+        "p50": 33.897,
+        "p95": 79.119,
+        "p99": 148.779,
+        "max": 446.797
+      },
+      "frames_over_150_ms": 15,
+      "frames_over_300_ms": 4,
+      "minimum_sampled_system_commit_available_mib": 621.5,
+      "missing_scripted_inputs": 0,
+      "ending": "Planned benchmark stop"
+    }
+  ],
+  "larger_pools_adopted": false,
+  "stable_30_established": false,
+  "limitations": [
+    "Two sequential whole runs, with different camera/draw workload and background scheduling.",
+    "Read-only per-core and per-thread CPU counters were added for the tuned run only; no matching control CPU trace.",
+    "The intermittent face-material repair remains unverified."
+  ]
+}

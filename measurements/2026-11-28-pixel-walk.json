@@ -1,0 +1,222 @@
+{
+  "author": "66773",
+  "port": "KPort",
+  "candidate_revision": "0ef347002358ca4031d862d7917de4bfb57013b1",
+  "local_date": "2026-11-28",
+  "measurement_utc_date": "2026-11-27",
+  "resolution": {
+    "internal": [
+      1280,
+      720
+    ],
+    "composed": [
+      3840,
+      2160
+    ]
+  },
+  "dlss": false,
+  "host_frame_generation": false,
+  "ray_tracing": false,
+  "measurement": {
+    "ranges_s": [
+      [
+        95,
+        165
+      ]
+    ],
+    "seconds": 70,
+    "presents": 1691,
+    "wall_fps": 24.157,
+    "raw": {
+      "full_intervals": 1690,
+      "full_interval_seconds": 69.9571,
+      "fps_from_full_intervals": 24.158,
+      "p50_ms": 35.358,
+      "p95_ms": 63.747,
+      "p99_ms": 154.044,
+      "max_ms": 2054.471,
+      "above_150ms": 18,
+      "above_300ms": 4,
+      "above_1000ms": 1
+    },
+    "excluding_recorded_captures": {
+      "full_intervals": 1690,
+      "full_interval_seconds": 69.9571,
+      "fps_from_full_intervals": 24.158,
+      "p50_ms": 35.358,
+      "p95_ms": 63.747,
+      "p99_ms": 154.044,
+      "max_ms": 2054.471,
+      "above_150ms": 18,
+      "above_300ms": 4,
+      "above_1000ms": 1
+    },
+    "capture_intervals_removed_ordinal_ms": [],
+    "boundary_straddling_intervals": [
+      {
+        "end_ordinal": 6402,
+        "full_ms": 39.399
+      },
+      {
+        "end_ordinal": 8093,
+        "full_ms": 31.554
+      }
+    ],
+    "slowest_complete": [
+      {
+        "end_ordinal": 6462,
+        "end_utc": "2026-11-27T23:07:33.649164+00:00",
+        "ms": 2054.471,
+        "capture": false,
+        "pdh": {
+          "samples": 3,
+          "covered_seconds_approx": 2.05,
+          "system_pages_input_s_mean": 3749.37,
+          "system_pages_input_s_peak": 4119.903,
+          "system_page_reads_s_mean": 340.61,
+          "system_page_reads_s_peak": 460.765,
+          "system_available_mib_min": 856.0
+        }
+      },
+      {
+        "end_ordinal": 7324,
+        "end_utc": "2026-11-27T23:08:11.921851+00:00",
+        "ms": 511.757,
+        "capture": false,
+        "pdh": {
+          "samples": 2,
+          "covered_seconds_approx": 0.51,
+          "system_pages_input_s_mean": 2895.38,
+          "system_pages_input_s_peak": 3320.454,
+          "system_page_reads_s_mean": 221.16,
+          "system_page_reads_s_peak": 252.73,
+          "system_available_mib_min": 1179.0
+        }
+      },
+      {
+        "end_ordinal": 6496,
+        "end_utc": "2026-11-27T23:07:36.278955+00:00",
+        "ms": 481.775,
+        "capture": false,
+        "pdh": {
+          "samples": 2,
+          "covered_seconds_approx": 0.48,
+          "system_pages_input_s_mean": 2253.59,
+          "system_pages_input_s_peak": 4976.751,
+          "system_page_reads_s_mean": 326.06,
+          "system_page_reads_s_peak": 1313.878,
+          "system_available_mib_min": 824.0
+        }
+      }
+    ],
+    "pdh": {
+      "samples": 71,
+      "covered_seconds_approx": 70.0,
+      "system_pages_input_s_mean": 4063.37,
+      "system_pages_input_s_peak": 83395.443,
+      "system_page_reads_s_mean": 321.5,
+      "system_page_reads_s_peak": 6990.696,
+      "system_available_mib_min": 508.0
+    },
+    "distinct_title_tokens": 1613
+  },
+  "successful_dxgi": {
+    "instrumented": true,
+    "status_counts": {
+      "0": 1691
+    },
+    "distinct_successful_present_frames": 1691
+  },
+  "resources": {
+    "ram_available_mib_min": 542.1,
+    "commit_available_mib_min": 1068.8,
+    "game_private_mib_max": 25104.7,
+    "game_rss_mib_max": 16701.2
+  },
+  "device_wide_gpu_samples": {
+    "count": 14,
+    "utilization_percent_median": 58.0,
+    "memory_used_mib_max": 13594.0
+  },
+  "descriptor_recording": {
+    "frames": 1489,
+    "windows": 12,
+    "per_frame": {
+      "pipeline_wait_ms_per_frame": 0.0,
+      "dynamic_requests_per_frame": 12547.362,
+      "dynamic_refusals_per_frame": 0.0,
+      "descriptor_search_all_threads_ms_per_frame": 3.317
+    }
+  },
+  "game_fault_summary": {
+    "inside_sample_periods": 21,
+    "including_edge_periods": 21
+  },
+  "slowest_frames_with_game_fault_samples": [
+    {
+      "end_utc": "2026-11-27T23:07:33.649164+00:00",
+      "ms": 2054.47,
+      "inside_sample_periods": 0,
+      "including_edge_periods": 0
+    },
+    {
+      "end_utc": "2026-11-27T23:08:11.921851+00:00",
+      "ms": 511.76,
+      "inside_sample_periods": 0,
+      "including_edge_periods": 0
+    },
+    {
+      "end_utc": "2026-11-27T23:07:36.278955+00:00",
+      "ms": 481.78,
+      "inside_sample_periods": 0,
+      "including_edge_periods": 0
+    },
+    {
+      "end_utc": "2026-11-27T23:07:36.743619+00:00",
+      "ms": 448.4,
+      "inside_sample_periods": 0,
+      "including_edge_periods": 0
+    }
+  ],
+  "host_cpu_summary": {
+    "windows": 13,
+    "median_of_reported_windows": {
+      "fps": 25.5,
+      "frame_ms": 39.2,
+      "cpu_preparing_ms": 25.8,
+      "copies_ms": 10.4,
+      "copies_MB": 62.8,
+      "textures_ms": 0.9,
+      "textures_MB": 24.1,
+      "cpu_wait_for_gpu_ms": 0.0,
+      "copyback_ms": 12.7,
+      "copyback_MB": 27.6,
+      "draws_per_frame": 5459.0
+    }
+  },
+  "previous_bc7_control": {
+    "fps": 26.014,
+    "median_draws_per_frame": 4116.5
+  },
+  "visual_followup": {
+    "new_images_reviewed": 23,
+    "missing_scene_regression_seen": false,
+    "facial_patches_remain": true,
+    "block_hair_light_artifacts_remain": true,
+    "whole_story_verified": false
+  },
+  "planned_stop": true,
+  "promoted": false,
+  "best_observed_fps_unchanged": 29.2,
+  "stable_30_verified": false,
+  "limitations": [
+    "Camera/draw load and background memory/CPU load vary across launches.",
+    "System paging spikes are observed but do not establish the cause of the FPS regression.",
+    "Game hard-fault counts do not measure blocked time or every kind of kernel/driver paging.",
+    "Reported pipeline-wait counters cover only the complete recording-summary windows.",
+    "Host preparation/copyback/wait values are CPU times, not GPU rendering timestamps.",
+    "NVIDIA utilization and memory samples are whole-device values, not process-exclusive measurements.",
+    "Distinct successful presents do not by themselves prove different picture content.",
+    "All runs here are internal 720p/composed 4K, without DLSS, host frame generation or RT."
+  ]
+}

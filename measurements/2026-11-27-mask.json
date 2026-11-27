@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-27",
+  "author": "66773",
+  "project": "KPort",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "vram_gb": 16,
+    "driver": "617.42",
+    "cpu": "Intel Core Ultra 7 265K",
+    "installed_ram_gb": 32,
+    "os": "Windows 11 Pro",
+    "os_build": 26200
+  },
+  "scene": "Opening prison, same scripted route as earlier short results",
+  "build": "c444b8226ec86eb9023aaa32afe06b31f995b1ae",
+  "build_sha256": "1f486a2e97429994df4abeb3a5c674e135304897680c8800e425b4ac6ea923d7",
+  "change_under_test": "Split-wave console lane index for 64-bit scalar masks on a 32-lane GPU",
+  "internal_pixels": [
+    1280,
+    720
+  ],
+  "output_pixels": [
+    3840,
+    2160
+  ],
+  "title_upscaling": true,
+  "dlss": false,
+  "frame_generation": false,
+  "ray_tracing": false,
+  "duration_s": 70,
+  "successful_distinct_dxgi_presents": 2024,
+  "average_fps": 28.914,
+  "frame_times_ms": {
+    "p50": 33.359,
+    "p95": 42.404,
+    "p99": 65.529,
+    "max": 207.164
+  },
+  "frames_above_150_ms": 4,
+  "frames_above_300_ms": 0,
+  "missing_scripted_inputs": 0,
+  "ending": "Planned benchmark stop",
+  "older_best_same_route_fps": 29.2,
+  "fps_gain_established": false,
+  "stable_30_fps_established": false,
+  "face_fix_established": false,
+  "limitations": [
+    "Single corrected run compared with an older repeat; camera and scene workload differ.",
+    "Successful distinct DXGI presents do not establish a different rendered image on every present.",
+    "GPU mask-test correctness is separate from game graphics and FPS."
+  ]
+}

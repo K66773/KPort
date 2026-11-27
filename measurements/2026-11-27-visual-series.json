@@ -4,9 +4,18 @@
   "project": "KPort",
   "build": "4118bcfeeacf1172b49f39b710db2035605def32",
   "purpose": "Local visual regression review, not an FPS benchmark",
-  "internal_render": [1280, 720],
-  "composed_output": [3840, 2160],
-  "preview_resolution": [1280, 720],
+  "internal_render": [
+    1280,
+    720
+  ],
+  "composed_output": [
+    3840,
+    2160
+  ],
+  "preview_resolution": [
+    1280,
+    720
+  ],
   "dlss": false,
   "frame_generation": false,
   "ray_tracing": false,
@@ -44,8 +53,26 @@
   ],
   "limitations": [
     "No new FPS result from these capture runs",
-    "No stack identifies the failed allocation's owner",
     "Complete later-story coverage has not been established",
     "Split-wave mask fix is not yet established as a game-side graphics or FPS fix"
-  ]
+  ],
+  "follow_up_crash_analysis": {
+    "failure_owner": "victory_gpu::capture PNG output buffer",
+    "stack": [
+      "capture::chunk",
+      "capture::encode",
+      "capture::save_pixels",
+      "capture::save_present_shot",
+      "Host::present_planes"
+    ],
+    "symbol_provenance": "Reconstructed PDB; executable section bytes and addresses, unwind data, data and relocations match the original. Original CodeView ID differs.",
+    "repair_revision": "68eba064e20d376d4ab6696f8bcee62b89ccf9bc",
+    "repair": "Stream PNG file output without a second whole compressed-image buffer; use fallible allocation for pixel/compression buffers",
+    "capture_tests": {
+      "passed": 8,
+      "failed": 0,
+      "ignored": 0
+    },
+    "deliberate_system_memory_exhaustion_test": false
+  }
 }

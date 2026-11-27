@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-27",
+  "author": "66773",
+  "project": "KPort",
+  "build": "4118bcfeeacf1172b49f39b710db2035605def32",
+  "purpose": "Local visual regression review, not an FPS benchmark",
+  "internal_render": [1280, 720],
+  "composed_output": [3840, 2160],
+  "preview_resolution": [1280, 720],
+  "dlss": false,
+  "frame_generation": false,
+  "ray_tracing": false,
+  "process_ram_cap": false,
+  "scheduled_screenshots": 192,
+  "captured_readable_distinct_nonblank_screenshots": 129,
+  "runs": [
+    {
+      "name": "Early scene and prison walk",
+      "screenshots": 96,
+      "ended_as_planned": true,
+      "exit_code": "0x0000000f",
+      "peak_sampled_private_mib": 24944.8,
+      "minimum_sampled_system_commit_available_mib": 724.6,
+      "minimum_sampled_physical_ram_available_mib": 385.5
+    },
+    {
+      "name": "Office conversation and chapter transition",
+      "screenshots": 33,
+      "ended_as_planned": false,
+      "exit_code": "0xc0000409",
+      "last_error": "memory allocation of 1886697 bytes failed",
+      "peak_sampled_private_mib": 24074.6,
+      "minimum_sampled_system_commit_available_mib": 6.7,
+      "minimum_sampled_physical_ram_available_mib": 237.3
+    }
+  ],
+  "confirmed_picture_errors": [
+    "Colored tiles on an early NPC face and neck",
+    "Colored tiles on the guard's forearms"
+  ],
+  "unresolved_picture_reports": [
+    "Dark bands around parts of faces",
+    "Strong or excessive surface highlights"
+  ],
+  "limitations": [
+    "No new FPS result from these capture runs",
+    "No stack identifies the failed allocation's owner",
+    "Complete later-story coverage has not been established",
+    "Split-wave mask fix is not yet established as a game-side graphics or FPS fix"
+  ]
+}

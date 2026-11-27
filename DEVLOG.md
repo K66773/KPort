@@ -35,3 +35,11 @@ I ran my existing KPort build `35f6be1` on the opening prison route for a 250-se
 I used the same RTX 5070 Ti and Series S profile as my short run, with a 720p internal render and 4K composed output. DLSS, frame generation and ray tracing were off. I stopped the benchmark as planned. This extends my evidence for the opening scene. I still need longer tests in other scenes and repairs for the visible lighting artifacts. [Endurance measurements](measurements/2026-11-27-endurance.json)
 
 The last 80 seconds averaged 29.98 FPS, with lower draw counts than the earlier sections. All 18 frames over 150 ms occurred earlier. I'm using the full route to judge sustained performance.
+
+## 2026-11-27 · Visual regression series and a memory failure
+
+I collected **129 new local screenshots** from two private save copies using build `4118bcf`. I checked the early character shots, prison room, corridor, common room, office conversation and several exterior shots. I reproduced colored tiles on an early NPC's face and neck and on the guard's forearms. I also recorded the reported dark face bands and strong highlights, but I haven't established whether their cause is a material channel or the lighting path. The screenshots stay local.
+
+I scheduled 192 captures. The first run completed its 96 captures and ended at my planned stop. The second produced 33 captures before an allocation failure and exit `0xc0000409`. Just before the failure, my sampler recorded only **6.7 MiB of available system commit** and **237.3 MiB of available physical RAM**. The log reports a failed 1,886,697-byte allocation. I have evidence of memory pressure, but no stack identifying whether that allocation belongs to capture, asset streaming or pipeline work. I used no process RAM cap.
+
+These capture runs are **not new FPS measurements** and don't establish complete story coverage. My split-wave mask correction has passed its separate GPU test; its effect on gameplay graphics and FPS still needs a controlled comparison. [Visual-series measurements](measurements/2026-11-27-visual-series.json)

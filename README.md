@@ -9,3 +9,5 @@ My best observed result is **29.2 FPS over 70 seconds of scripted movement in th
 I tested on Windows 11 Pro with a **GeForce RTX 5070 Ti 16 GB**, **Core Ultra 7 265K** and **32 GB of installed RAM**. The faster run's p95 frame time was 39.1 ms and its longest frame was 95.6 ms. These are my local measurements. I still need longer tests, coverage of later scenes and repairs for intermittent face textures and blocky lighting. My next target is sustained 30 FPS with correct graphics before enabling ray tracing.
 
 I keep the [dated diary](DEVLOG.md) and [measured run data](measurements/2026-11-27.json) here. The repository contains documentation and measurements.
+
+I submitted KPort to PortWatch for review. [Tracking request](https://github.com/4lwayz/portwatch-vi/issues/275)

@@ -1,0 +1,218 @@
+{
+  "author": "66773",
+  "date": "2026-11-27",
+  "evidence": "Self-reported local run",
+  "build": "35f6be1",
+  "build_sha256": "0872b27d6b201f588ae8ff482ae0952a222785ac0fef4b3da25fc3fba6522a21",
+  "scene": "Opening prison scene, scripted movement",
+  "hardware_reference": "2026-11-27.json",
+  "internal_pixels": [
+    1280,
+    720
+  ],
+  "output_pixels": [
+    3840,
+    2160
+  ],
+  "title_upscaling": true,
+  "dlss": false,
+  "frame_generation": false,
+  "ray_tracing": false,
+  "duration_s": 250,
+  "route_seconds": [
+    95,
+    345
+  ],
+  "observed_input_spans": 68,
+  "successful_presents": 7062,
+  "average_fps": 28.248,
+  "frame_times_ms": {
+    "p50": 33.458,
+    "p95": 43.649,
+    "p99": 83.172,
+    "max": 411.779
+  },
+  "frames_above_ms": {
+    "150": 18,
+    "300": 3,
+    "1000": 0
+  },
+  "ten_second_windows": [
+    {
+      "route_seconds": [
+        95,
+        105
+      ],
+      "fps": 20.3
+    },
+    {
+      "route_seconds": [
+        105,
+        115
+      ],
+      "fps": 27.9
+    },
+    {
+      "route_seconds": [
+        115,
+        125
+      ],
+      "fps": 30.2
+    },
+    {
+      "route_seconds": [
+        125,
+        135
+      ],
+      "fps": 30.0
+    },
+    {
+      "route_seconds": [
+        135,
+        145
+      ],
+      "fps": 28.6
+    },
+    {
+      "route_seconds": [
+        145,
+        155
+      ],
+      "fps": 29.8
+    },
+    {
+      "route_seconds": [
+        155,
+        165
+      ],
+      "fps": 26.7
+    },
+    {
+      "route_seconds": [
+        165,
+        175
+      ],
+      "fps": 24.9
+    },
+    {
+      "route_seconds": [
+        175,
+        185
+      ],
+      "fps": 25.3
+    },
+    {
+      "route_seconds": [
+        185,
+        195
+      ],
+      "fps": 28.9
+    },
+    {
+      "route_seconds": [
+        195,
+        205
+      ],
+      "fps": 28.5
+    },
+    {
+      "route_seconds": [
+        205,
+        215
+      ],
+      "fps": 25.8
+    },
+    {
+      "route_seconds": [
+        215,
+        225
+      ],
+      "fps": 25.6
+    },
+    {
+      "route_seconds": [
+        225,
+        235
+      ],
+      "fps": 28.2
+    },
+    {
+      "route_seconds": [
+        235,
+        245
+      ],
+      "fps": 29.6
+    },
+    {
+      "route_seconds": [
+        245,
+        255
+      ],
+      "fps": 28.8
+    },
+    {
+      "route_seconds": [
+        255,
+        265
+      ],
+      "fps": 27.3
+    },
+    {
+      "route_seconds": [
+        265,
+        275
+      ],
+      "fps": 30.0
+    },
+    {
+      "route_seconds": [
+        275,
+        285
+      ],
+      "fps": 29.9
+    },
+    {
+      "route_seconds": [
+        285,
+        295
+      ],
+      "fps": 30.0
+    },
+    {
+      "route_seconds": [
+        295,
+        305
+      ],
+      "fps": 30.0
+    },
+    {
+      "route_seconds": [
+        305,
+        315
+      ],
+      "fps": 30.0
+    },
+    {
+      "route_seconds": [
+        315,
+        325
+      ],
+      "fps": 30.0
+    },
+    {
+      "route_seconds": [
+        325,
+        335
+      ],
+      "fps": 30.0
+    },
+    {
+      "route_seconds": [
+        335,
+        345
+      ],
+      "fps": 29.9
+    }
+  ],
+  "ending": "Planned benchmark stop"
+}

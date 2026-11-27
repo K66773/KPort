@@ -27,3 +27,11 @@ I reproduced a shader error on the GPU in a separate test branch. When a console
 | Belobug | A VIctory fork aimed at AMD Radeon. The PortWatch data marks the original repository as removed. [PortWatch source data](https://github.com/4lwayz/portwatch-vi/blob/main/data/tracker.json) | PortWatch reports about 22 FPS on an RX 9070 XT with 64 GB of RAM. That measurement covers a different machine and workload. |
 
 The [run record](measurements/2026-11-27.json) has the original measured values, capture configuration and build identifiers. I add an entry when I have a new result I can tie to a build, scene and measurement window.
+
+## 2026-11-27 · Extended walking test
+
+I ran my existing KPort build `35f6be1` on the opening prison route for a 250-second measurement window. I saw all 68 scripted input spans and counted 7,062 distinct successful presents. I averaged **28.25 FPS**. Across consecutive 10-second windows, I measured **20.3–30.2 FPS**. My p95 frame time was 43.6 ms, p99 was 83.2 ms and the longest frame was 411.8 ms. I recorded 18 frames over 150 ms and 3 over 300 ms.
+
+I used the same RTX 5070 Ti and Series S profile as my short run, with a 720p internal render and 4K composed output. DLSS, frame generation and ray tracing were off. I stopped the benchmark as planned. This extends my evidence for the opening scene. I still need longer tests in other scenes and repairs for the visible lighting artifacts. [Endurance measurements](measurements/2026-11-27-endurance.json)
+
+The last 80 seconds averaged 29.98 FPS, with lower draw counts than the earlier sections. All 18 frames over 150 ms occurred earlier. I'm using the full route to judge sustained performance.

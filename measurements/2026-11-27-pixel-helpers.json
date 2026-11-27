@@ -1,0 +1,79 @@
+{
+  "recorded_utc": "2026-11-27T22:49:36.618499+00:00",
+  "author": "66773",
+  "port": "KPort",
+  "reference_tests": "https://github.com/Marvisak/VIctory/pull/3583",
+  "test_reference_revision": "f0191df0036d46b38595244f561986d54c369536",
+  "hardware": "NVIDIA GeForce RTX 5070 Ti",
+  "software_reference": "Microsoft WARP",
+  "negative_revision": "beb6fd94562e8c197431805442f4266155c5c1b3",
+  "candidate_revision": "0ef347002358ca4031d862d7917de4bfb57013b1",
+  "negative_control": {
+    "quad_discard_failed": true,
+    "lod_discard_failed": true,
+    "triangle_edge_without_discard_passed": true,
+    "WARP_passed": true
+  },
+  "candidate": {
+    "quad_test_passed": true,
+    "lod_test_passed": true,
+    "gather_tests_passed": 2,
+    "complete_pixel_slot_oracles": true,
+    "uniform_all_killed_case_included": true,
+    "mandatory_dxil_validation": true,
+    "hardware_device_required": true,
+    "warp_required": true,
+    "reference_draws": 36,
+    "shader_test_summary": {
+      "passed": 290,
+      "failed": 0,
+      "ignored": 4
+    },
+    "broader_log_has_internal_skips": true
+  },
+  "static_controls": [
+    {
+      "case": "nv-static-mask-only-STG1",
+      "fps": 28.843,
+      "frame_ms": {
+        "p50": 33.685,
+        "p95": 39.656,
+        "p99": 52.005
+      },
+      "median_draws_per_frame": 4349.5
+    },
+    {
+      "case": "nv-static-bc7-STH1",
+      "fps": 28.343,
+      "frame_ms": {
+        "p50": 33.995999999999995,
+        "p95": 41.478,
+        "p99": 55.175000000000004
+      },
+      "median_draws_per_frame": 4346.0
+    }
+  ],
+  "resolution": {
+    "internal": [
+      1280,
+      720
+    ],
+    "composed": [
+      3840,
+      2160
+    ]
+  },
+  "dlss": false,
+  "frame_generation": false,
+  "ray_tracing": false,
+  "gameplay_fix_verified": false,
+  "fps_gain_verified": false,
+  "stable_30_verified": false,
+  "limitations": [
+    "Synthetic cases do not establish repaired retail graphics or faster gameplay.",
+    "Console wave32/wave64 inputs do not establish native hardware wave64 execution.",
+    "WARP and NVIDIA may differ at gather-coordinate boundaries; the exact interior cases pass.",
+    "Broader older tests can skip internally; only the new reference device legs are mandatory.",
+    "Static controls have one run per revision with differing background load and idle poses."
+  ]
+}

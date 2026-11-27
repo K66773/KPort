@@ -59,3 +59,13 @@ I compared two worker configurations on the same immutable build `68eba064`, usi
 I am **not adopting the larger pools**. The scene/camera workload and background scheduling differ between whole runs, and available system commit fell to 1,547.9 MiB in the control and 621.5 MiB in the larger-pool run. Those differences limit attribution. Neither run beats my older 29.2 FPS result. [Worker-pool measurements](measurements/2026-11-27-worker-pools.json)
 
 My new 31-image early-scene check showed the previously tiled NPC face clean in that launch, but Lucia still had strong light and dark skin patches. That does not prove an intermittent material issue fixed. A detailed capture at second 111 instead caught the white cutscene transition and prison courtyard, so I rejected it as evidence about the diner face and am moving that capture earlier.
+
+## 2026-11-27 · Reproduced a pixel-discard error on my NVIDIA card
+
+I brought in the small shader reference cases from [VIctory PR 3583](https://github.com/Marvisak/VIctory/pull/3583), pinned at `f0191df`. I made hardware and WARP execution mandatory, required DXIL validation, checked every covered triangle pixel and added a case that kills every pixel. Before the correction, my RTX 5070 Ti passed the triangle-edge cases but failed quad-neighbour reads and texture LOD after a discard, for both console wave32 and wave64 inputs. WARP passed those same cases.
+
+I traced the emitted DXIL to a per-pixel branch where the console decides for the whole wave. Pixels left before neighbouring pixels finished their quad operations; the terminal null-export path also returned without explicitly discarding. My isolated correction keeps these particular mask branches wave-wide and discards empty waves. The new quad, LOD and gather checks now pass on both devices, including the fully killed case. The broader shader unit-test result is **290 passed, 0 failed, 4 ignored**. Some older checks skip internally, so I do not treat their successful harness result as full device coverage.
+
+This is a reproducible translator correction, **not a verified face fix or an FPS gain yet**. I am checking the early scenes on a separate immutable executable before replacing my preserved gameplay baseline. [Reference measurements](measurements/2026-11-27-pixel-helpers.json)
+
+I also completed the stationary-camera BC7 control: **28.84 versus 28.34 FPS** over 70 seconds, with median drawing loads of 4,349.5 and 4,346 draws per frame. Both used internal 720p / composed 4K, without DLSS, frame generation or ray tracing. This one comparison does not establish a large BC7 slowdown, nor does it prove stable 30 FPS during movement. My best short moving-route result remains 29.2 FPS.

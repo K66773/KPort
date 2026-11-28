@@ -177,3 +177,13 @@ I measured two more complete 70-second prison walks on my RTX 5070 Ti system. Wi
 Both tests used full copy-back, without DLSS, frame generation, ray tracing or a process RAM cap. I kept screenshots outside the measurement window and observed the system for 90 seconds after the planned stop. Camera and NPC differences limit the comparison. The newer output test is not a demonstrated improvement, and a white facial streak remains visible. I have not replaced the preview download or claimed stable 30 FPS. [Run records](measurements/2026-11-28-full-copyback-output.json)
 
 I also added an embedded player for the existing preview.1 gameplay recording to the project page. The footage remains explicitly identified as preview.1 rather than the newer validation builds.
+
+## 2026-11-28 - Later story checkpoint reproduced on NVIDIA
+
+I completed a bounded 20-minute world observation from the prison opening through the interview room, store/escape tutorial scenes and Chapter I to the boat sequence and ordinary boat controls. The run ended at its planned stop without an unexpected crash. I reviewed all 199 original captures. Periodic full-resolution captures make this a coverage and graphics diagnostic, not a clean FPS benchmark; a fully completed mission and whole-story stability remain unverified.
+
+I then reloaded the saved later checkpoint and reproduced the boat conversation and normal boat-control view. A separate 75-second cinematic window with no captures or control inputs delivered 2,080 successful visible presents: **27.73 FPS**, p95 **58.6 ms**, p99 **109.9 ms**, maximum **362.8 ms**, with 14 intervals over 150 ms. This still has stutter and does not establish stable 30 FPS or a causal performance improvement.
+
+Both tests use **1280 x 720 internal rendering with a 3840 x 2160 composite**, without DLSS, frame generation, ray tracing or a process RAM cap. The indirect-light stand-in remains enabled. Facial patches, colored skin tiles and pale/white water remain open. The long run reached 21.3 GiB resident memory while system-available RAM fell to about 704 MiB on this shared 32-GB PC; this alone does not establish a memory leak. The downloadable preview is unchanged. [Measurements and scope](measurements/2026-11-28-story-coverage-and-boat-reload.json)
+
+![Later checkpoint after reload; internal 720p, composed 4K](https://github.com/user-attachments/assets/e1a7c70c-c948-4155-8114-928d8d40c4ad)

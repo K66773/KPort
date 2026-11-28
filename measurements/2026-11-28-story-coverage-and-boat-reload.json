@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-28",
+  "author": "66773",
+  "product": "KPort",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti 16 GB",
+    "cpu": "Intel Core Ultra 7 265K",
+    "system_ram_gb": 32,
+    "os": "Windows 11 Pro"
+  },
+  "story_observation": {
+    "runtime_source_revision": "f37a9297d3bca736838d2da93a0cc0c51b2bed77",
+    "runtime_sha256": "7a648d2a6f6fbf09c7c15b65176abce0c580178ec811f2e87e0742c5b39102f4",
+    "observed_world_seconds": 1215.014,
+    "planned_stop": true,
+    "unexpected_crash_observed": false,
+    "reviewed_original_captures": 199,
+    "capture_interval_seconds": 6,
+    "clean_fps_benchmark": false,
+    "reached": [
+      "Prison opening",
+      "Common room and corridor",
+      "Interview room",
+      "Store and escape tutorial scenes",
+      "Chapter I coastal scenes",
+      "Boat conversation and ordinary boat controls"
+    ],
+    "full_mission_completion_verified": false,
+    "complete_story_coverage_verified": false,
+    "world_memory_summary": {
+      "rss_mib": {
+        "first": 16949.7,
+        "last": 15480.8,
+        "minimum": 15480.8,
+        "maximum": 21853.4
+      },
+      "private_mib": {
+        "first": 24041.8,
+        "last": 27501.4,
+        "minimum": 24041.8,
+        "maximum": 28753.7
+      },
+      "ram_available_mib": {
+        "first": 2756.5,
+        "last": 2655.2,
+        "minimum": 703.5,
+        "maximum": 4929.7
+      },
+      "commit_available_mib": {
+        "first": 3845.7,
+        "last": 4579.5,
+        "minimum": 3180.6,
+        "maximum": 10211.1
+      }
+    }
+  },
+  "later_scene_reload": {
+    "runtime_source_revision": "ad22be9cd7e5080e5885fc782dbf56ed35163f15",
+    "runtime_sha256": "6191031d0329c8aa147df8612071411a8a37eb4dce8ff363a2fa1be039f72819",
+    "later_checkpoint_reload_verified": true,
+    "ordinary_boat_control_response_observed": true,
+    "reviewed_original_captures": 12,
+    "internal_resolution": [
+      1280,
+      720
+    ],
+    "composed_output": [
+      3840,
+      2160
+    ],
+    "capture_free_cinematic_window": {
+      "world_seconds": [
+        30,
+        105
+      ],
+      "measured_seconds": 75,
+      "successful_visible_presents": 2080,
+      "capture_events": 0,
+      "feedback_input_events": 0,
+      "average_fps": 27.733,
+      "frame_times": {
+        "full_intervals": 2079,
+        "full_interval_seconds": 74.9777,
+        "fps_from_full_intervals": 27.728,
+        "p50_ms": 33.024,
+        "p95_ms": 58.601,
+        "p99_ms": 109.865,
+        "max_ms": 362.839,
+        "above_150ms": 14,
+        "above_300ms": 3,
+        "above_1000ms": 0
+      }
+    },
+    "world_memory_summary": {
+      "rss_mib": {
+        "minimum": 16696.5,
+        "maximum": 18519.0
+      },
+      "private_mib": {
+        "minimum": 25073.9,
+        "maximum": 25995.9
+      },
+      "ram_available_mib": {
+        "minimum": 2782.1,
+        "maximum": 4156.8
+      },
+      "commit_available_mib": {
+        "minimum": 8726.4,
+        "maximum": 9627.7
+      }
+    },
+    "screenshot": {
+      "sha256": "7de9b4bbe66ac32837ec89e164e19b52cd01b96dfa8cbc072dc34996821308f3",
+      "scope": "Unedited 3840x2160 composite from internal 1280x720 rendering; not native 4K.",
+      "url": "https://github.com/user-attachments/assets/e1a7c70c-c948-4155-8114-928d8d40c4ad",
+      "media_record": "https://github.com/K66773/KPort/issues/2"
+    }
+  },
+  "dlss": false,
+  "frame_generation": false,
+  "raytracing": false,
+  "process_ram_cap": false,
+  "indirect_lighting_replacement": true,
+  "stable_30_verified": false,
+  "complete_native_shader_correctness_verified": false,
+  "graphics_defects_remain": true,
+  "causal_fps_improvement_verified": false,
+  "download_updated": false,
+  "download_version": "v0.1.0-preview.1",
+  "limitations": [
+    "The long run contains periodic full-resolution captures and is not a clean FPS benchmark.",
+    "The long traversal mixes ordinary controls, cinematic transitions and tutorials; it is not a deterministic route replay.",
+    "The 75-second boat sample contains cinematic camera changes and is not a walking benchmark or a matched before/after test.",
+    "Colored skin tiles, facial patches and pale/white water remain visible in reviewed scenes.",
+    "No mission completion, whole-story stability, native 1080p target or stable 30 FPS is established.",
+    "Memory pressure depends on the shared PC workload; the observations do not establish a memory leak."
+  ]
+}

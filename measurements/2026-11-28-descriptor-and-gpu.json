@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-28",
+  "author": "66773",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti 16 GB",
+    "cpu": "Intel Core Ultra 7 265K",
+    "installed_ram_gib": 32
+  },
+  "settings": {
+    "internal_resolution": [1280, 720],
+    "composed_resolution": [3840, 2160],
+    "dlss": false,
+    "host_frame_generation": false,
+    "ray_tracing": false,
+    "process_ram_cap": false
+  },
+  "fixed_camera_pair": {
+    "seconds_each": 70,
+    "control_revision": "0ef347002358ca4031d862d7917de4bfb57013b1",
+    "candidate_revision": "88788f5e3df09523d2a55df708d1a09e8d020cbc",
+    "control_fps": 29.985714,
+    "candidate_fps": 30.0,
+    "control_p99_ms": 46.056,
+    "candidate_p99_ms": 38.798,
+    "control_median_draws": 4334.5,
+    "candidate_median_draws": 4354.5,
+    "control_descriptor_search_all_threads_ms_per_frame": 2.446123,
+    "candidate_descriptor_search_all_threads_ms_per_frame": 2.284716
+  },
+  "walking_runs": [
+    {
+      "revision": "88788f5e3df09523d2a55df708d1a09e8d020cbc",
+      "gpu_timestamp_diagnostics": false,
+      "seconds": 70,
+      "distinct_successful_dxgi_presents": 1543,
+      "fps": 22.043,
+      "p50_ms": 34.077,
+      "p95_ms": 90.763,
+      "p99_ms": 188.599,
+      "max_ms": 1012.740,
+      "intervals_over_150_ms": 27,
+      "intervals_over_300_ms": 9,
+      "median_draws_per_frame": 4045,
+      "minimum_available_ram_mib_5s_samples": 367.2,
+      "planned_end": true
+    },
+    {
+      "revision": "88788f5e3df09523d2a55df708d1a09e8d020cbc",
+      "gpu_timestamp_diagnostics": true,
+      "seconds": 70,
+      "distinct_successful_dxgi_presents": 1805,
+      "fps": 25.786,
+      "p50_ms": 34.795,
+      "p95_ms": 66.691,
+      "p99_ms": 105.972,
+      "max_ms": 252.798,
+      "intervals_over_150_ms": 6,
+      "intervals_over_300_ms": 0,
+      "median_draws_per_frame": 4370,
+      "minimum_available_ram_mib_5s_samples": 479.6,
+      "graphics_queue_reported_window_medians": {
+        "windows": 68,
+        "submissions_per_frame": 16.0,
+        "inside_submissions_ms_per_frame": 16.5,
+        "between_submissions_ms_per_frame": 21.65,
+        "longest_single_submission_ms": 4.5
+      },
+      "planned_end": true
+    }
+  ],
+  "promoted": false,
+  "stable_30_fps_verified": false,
+  "limitations": [
+    "One stationary pair is not a moving-gameplay stability result; the 30 FPS cap masks mean differences.",
+    "Moving workload and background conditions vary across launches.",
+    "The timestamp run adds diagnostic command lists and is not a patch-gain comparison.",
+    "Graphics-queue timestamps lag by 512 submissions and do not cover independent copy-queue activity.",
+    "Intervals inside submissions can include synchronization; gaps include pacing and waits for other queues.",
+    "Descriptor times sum recording threads; reported-window medians are not per-frame critical-path samples.",
+    "System paging was observed but its causal contribution to each stutter is not established.",
+    "Distinct successful presents do not alone prove different picture content.",
+    "Known face, hair and light artifacts remain; broader story coverage is unverified."
+  ]
+}

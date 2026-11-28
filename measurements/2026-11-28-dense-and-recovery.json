@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-28",
+  "author": "66773",
+  "settings": {
+    "internal_resolution": [
+      1280,
+      720
+    ],
+    "composed_resolution": [
+      3840,
+      2160
+    ],
+    "dlss": false,
+    "host_frame_generation": false,
+    "ray_tracing": false,
+    "process_ram_cap": false
+  },
+  "runs": [
+    {
+      "revision": "0ef347002358ca4031d862d7917de4bfb57013b1",
+      "seconds": 70,
+      "successful_presents": 1804,
+      "fps": 25.771,
+      "frame_ms": {
+        "p50_ms": 34.401,
+        "p95_ms": 64.701,
+        "p99_ms": 98.778,
+        "max_ms": 585.253
+      },
+      "intervals_above_150ms": 5,
+      "intervals_above_300ms": 1,
+      "median_draws_per_frame": 3920.5,
+      "heap_pass_reported_window_medians_ms": {
+        "looking_at_slots": 9.649999999999999,
+        "joining_copy_spans_and_refreshes": 2.6,
+        "textures": 6.15,
+        "wait_at_close": 1.9
+      },
+      "available_ram_mib_min": 1475.0,
+      "private_commit_mib_max": 25717.8,
+      "planned_end": true
+    },
+    {
+      "revision": "b16f7b750f859060311ebe110f5b9c44c99ae395",
+      "seconds": 70,
+      "successful_presents": 1662,
+      "fps": 23.743,
+      "frame_ms": {
+        "p50_ms": 33.724,
+        "p95_ms": 80.671,
+        "p99_ms": 156.376,
+        "max_ms": 848.513
+      },
+      "intervals_above_150ms": 18,
+      "intervals_above_300ms": 5,
+      "median_draws_per_frame": 3670.0,
+      "heap_pass_reported_window_medians_ms": {
+        "looking_at_slots": 9.850000000000001,
+        "joining_copy_spans_and_refreshes": 1.0,
+        "textures": 6.0,
+        "wait_at_close": 1.9
+      },
+      "available_ram_mib_min": 3604.5,
+      "private_commit_mib_max": 24667.2,
+      "planned_end": true
+    }
+  ],
+  "promoted": false,
+  "stable_30_verified": false,
+  "cache_relocation": {
+    "files": 333880,
+    "bytes": 15421184701,
+    "full_sha256_content_comparison": true,
+    "old_path_preserved_by_junction": true,
+    "system_drive_free_before_bytes": 576278528,
+    "system_drive_free_after_bytes": 16388603904
+  },
+  "generation_release_check": {
+    "revision": "cd0f96ef2a7e9ece701ea754e701f3a2b5f0933e",
+    "library_passed": 48,
+    "library_ignored": 1,
+    "strict_nvidia_passed": true,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "vendor": "0x10de",
+    "device": "0x2c05",
+    "title_heap_reuse_and_visual_effects_verified": false,
+    "fps_gain_verified": false,
+    "upstream": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/47747d62369a90bd708840622f13c7f55559a6f3"
+  },
+  "limitations": [
+    "One pair does not isolate all effects of workload, driver warmup or background pressure.",
+    "Median draws differ (3920.5 versus 3670); neither matching scene names nor key schedules prove matching GPU work.",
+    "Host and heap reported-window times are CPU timings, not GPU rendering times.",
+    "Descriptor search sums recording threads, not the critical frame path.",
+    "Both cases ran after the verified default-cache relocation; the earlier control crash has no FPS result.",
+    "Internal 720p/composed 4K without DLSS, FG, RT or a process RAM cap.",
+    "Photos still require visual review; no full face, lighting or story-completion claim.",
+    "The earlier failed control exited with a title-image null read before its gate; it is excluded from FPS statistics.",
+    "Neither low disk space nor RAM exhaustion is proved as the cause of that crash.",
+    "The release-ownership GPU check is isolated; it does not prove all older hardware tests executed their GPU paths.",
+    "No allocator-pool gameplay or texture-retention visual result is claimed in this entry."
+  ]
+}

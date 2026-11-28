@@ -1,0 +1,246 @@
+{
+  "date": "2026-11-28",
+  "author": "66773",
+  "product": "KPort",
+  "revision": "225d1586c6d95d0d2dfb5d2803d31f61f0333b46",
+  "executable_sha256": "153313e2b1b1a6e17fb412d5a9684bbc111c994d6918e48ee0b3d5ce505b052f",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "replacement_indirect_lighting": true,
+  "dlss": false,
+  "frame_generation": false,
+  "raytracing": false,
+  "process_ram_cap": false,
+  "stable_30_verified": false,
+  "causal_fps_gain_claimed": false,
+  "limitations": [
+    "Whole runs differ in title camera/NPC state, workload, caches and background scheduling.",
+    "No source fix for the known remaining face, light or water defects is asserted.",
+    "The immediate fence fix has an isolated native oracle; these settings use unchanged default full comparisons.",
+    "GPU timestamp queries add overhead; rendered-frame accounting is based on distinct successful DXGI presents."
+  ],
+  "runs": [
+    {
+      "case": "nv-native1080-present-offSUE1",
+      "tearing_enabled": false,
+      "continuous": {
+        "ranges_s": [
+          [
+            95,
+            165
+          ]
+        ],
+        "seconds": 70,
+        "presents": 1288,
+        "wall_fps": 18.4,
+        "raw": {
+          "full_intervals": 1287,
+          "full_interval_seconds": 69.3544,
+          "fps_from_full_intervals": 18.557,
+          "p50_ms": 34.937,
+          "p95_ms": 99.017,
+          "p99_ms": 542.789,
+          "max_ms": 1691.694,
+          "above_150ms": 42,
+          "above_300ms": 22,
+          "above_1000ms": 3
+        },
+        "excluding_recorded_captures": {
+          "full_intervals": 1287,
+          "full_interval_seconds": 69.3544,
+          "fps_from_full_intervals": 18.557,
+          "p50_ms": 34.937,
+          "p95_ms": 99.017,
+          "p99_ms": 542.789,
+          "max_ms": 1691.694,
+          "above_150ms": 42,
+          "above_300ms": 22,
+          "above_1000ms": 3
+        },
+        "capture_intervals_removed_ordinal_ms": [],
+        "boundary_straddling_intervals": [
+          {
+            "end_ordinal": 6738,
+            "full_ms": 89.797
+          },
+          {
+            "end_ordinal": 8026,
+            "full_ms": 947.997
+          }
+        ],
+        "slowest_complete": [
+          {
+            "end_ordinal": 7771,
+            "end_utc": "2026-11-28T08:01:51.666815+00:00",
+            "ms": 1691.694,
+            "capture": false,
+            "pdh": {
+              "samples": 2,
+              "covered_seconds_approx": 1.69,
+              "system_pages_input_s_mean": 6170.68,
+              "system_pages_input_s_peak": 6792.133,
+              "system_page_reads_s_mean": 331.22,
+              "system_page_reads_s_peak": 388.721,
+              "system_available_mib_min": 1452.0
+            }
+          },
+          {
+            "end_ordinal": 7884,
+            "end_utc": "2026-11-28T08:02:01.925321+00:00",
+            "ms": 1472.061,
+            "capture": false,
+            "pdh": {
+              "samples": 3,
+              "covered_seconds_approx": 1.47,
+              "system_pages_input_s_mean": 12410.6,
+              "system_pages_input_s_peak": 15633.119,
+              "system_page_reads_s_mean": 857.68,
+              "system_page_reads_s_peak": 1555.818,
+              "system_available_mib_min": 1220.0
+            }
+          },
+          {
+            "end_ordinal": 7685,
+            "end_utc": "2026-11-28T08:01:45.878087+00:00",
+            "ms": 1342.648,
+            "capture": false,
+            "pdh": {
+              "samples": 3,
+              "covered_seconds_approx": 1.34,
+              "system_pages_input_s_mean": 28896.6,
+              "system_pages_input_s_peak": 135891.036,
+              "system_page_reads_s_mean": 1188.54,
+              "system_page_reads_s_peak": 4663.222,
+              "system_available_mib_min": 330.0
+            }
+          }
+        ],
+        "pdh": {
+          "samples": 71,
+          "covered_seconds_approx": 70.02,
+          "system_pages_input_s_mean": 8816.56,
+          "system_pages_input_s_peak": 135891.036,
+          "system_page_reads_s_mean": 510.98,
+          "system_page_reads_s_peak": 4663.222,
+          "system_available_mib_min": 330.0
+        },
+        "distinct_title_tokens": 1192
+      },
+      "all_seven_photo_poses_complete": true,
+      "all_scripted_inputs_observed": true,
+      "planned_end": true
+    },
+    {
+      "case": "nv-native1080-present-onSUF1",
+      "tearing_enabled": true,
+      "continuous": {
+        "ranges_s": [
+          [
+            95,
+            165
+          ]
+        ],
+        "seconds": 70,
+        "presents": 1560,
+        "wall_fps": 22.286,
+        "raw": {
+          "full_intervals": 1559,
+          "full_interval_seconds": 69.933,
+          "fps_from_full_intervals": 22.293,
+          "p50_ms": 38.894,
+          "p95_ms": 80.559,
+          "p99_ms": 140.683,
+          "max_ms": 1446.33,
+          "above_150ms": 13,
+          "above_300ms": 4,
+          "above_1000ms": 1
+        },
+        "excluding_recorded_captures": {
+          "full_intervals": 1559,
+          "full_interval_seconds": 69.933,
+          "fps_from_full_intervals": 22.293,
+          "p50_ms": 38.894,
+          "p95_ms": 80.559,
+          "p99_ms": 140.683,
+          "max_ms": 1446.33,
+          "above_150ms": 13,
+          "above_300ms": 4,
+          "above_1000ms": 1
+        },
+        "capture_intervals_removed_ordinal_ms": [],
+        "boundary_straddling_intervals": [
+          {
+            "end_ordinal": 5648,
+            "full_ms": 42.171
+          },
+          {
+            "end_ordinal": 7208,
+            "full_ms": 63.096
+          }
+        ],
+        "slowest_complete": [
+          {
+            "end_ordinal": 6997,
+            "end_utc": "2026-11-28T08:09:49.351024+00:00",
+            "ms": 1446.33,
+            "capture": false,
+            "pdh": {
+              "samples": 3,
+              "covered_seconds_approx": 1.44,
+              "system_pages_input_s_mean": 1209.78,
+              "system_pages_input_s_peak": 2466.746,
+              "system_page_reads_s_mean": 153.28,
+              "system_page_reads_s_peak": 290.734,
+              "system_available_mib_min": 890.0
+            }
+          },
+          {
+            "end_ordinal": 6894,
+            "end_utc": "2026-11-28T08:09:42.649487+00:00",
+            "ms": 679.917,
+            "capture": false,
+            "pdh": {
+              "samples": 2,
+              "covered_seconds_approx": 0.68,
+              "system_pages_input_s_mean": 11169.31,
+              "system_pages_input_s_peak": 15296.103,
+              "system_page_reads_s_mean": 667.42,
+              "system_page_reads_s_peak": 834.133,
+              "system_available_mib_min": 350.0
+            }
+          },
+          {
+            "end_ordinal": 6302,
+            "end_utc": "2026-11-28T08:09:16.917086+00:00",
+            "ms": 417.433,
+            "capture": false,
+            "pdh": {
+              "samples": 1,
+              "covered_seconds_approx": 0.42,
+              "system_pages_input_s_mean": 10602.16,
+              "system_pages_input_s_peak": 10602.161,
+              "system_page_reads_s_mean": 1972.61,
+              "system_page_reads_s_peak": 1972.611,
+              "system_available_mib_min": 402.0
+            }
+          }
+        ],
+        "pdh": {
+          "samples": 71,
+          "covered_seconds_approx": 70.0,
+          "system_pages_input_s_mean": 5239.91,
+          "system_pages_input_s_peak": 94350.112,
+          "system_page_reads_s_mean": 550.71,
+          "system_page_reads_s_peak": 3000.589,
+          "system_available_mib_min": 237.0
+        },
+        "distinct_title_tokens": 1479
+      },
+      "all_seven_photo_poses_complete": true,
+      "all_scripted_inputs_observed": true,
+      "planned_end": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="320" viewBox="0 0 1440 320" role="img" aria-labelledby="title desc">
+  <title id="title">KPort</title><desc id="desc">Windows and NVIDIA compatibility runtime. Experimental preview.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07121f"/><stop offset="1" stop-color="#142b38"/></linearGradient><linearGradient id="accent" x2="1" y2="1"><stop stop-color="#60f5cb"/><stop offset="1" stop-color="#42bce9"/></linearGradient></defs>
+  <rect width="1440" height="320" rx="24" fill="url(#bg)"/>
+  <path d="M1120 0 800 320M1280 0 960 320M1440 0 1120 320M1600 0 1280 320" stroke="#244658" stroke-width="1"/>
+  <path d="M76 78h32v70l62-70h43l-73 79 77 85h-44l-65-74v74H76z" fill="url(#accent)"/>
+  <text x="256" y="174" fill="#f3fafc" font-family="Segoe UI,Arial,sans-serif" font-size="100" font-weight="700" letter-spacing="-4">KPort</text>
+  <text x="261" y="224" fill="#9cb9c8" font-family="Segoe UI,Arial,sans-serif" font-size="25">Windows / NVIDIA compatibility runtime</text>
+  <rect x="1118" y="132" width="246" height="48" rx="24" fill="#183c45" stroke="#35646d"/>
+  <circle cx="1147" cy="156" r="5" fill="#60f5cb"/>
+  <text x="1165" y="163" fill="#bdede5" font-family="Segoe UI,Arial,sans-serif" font-size="18">EXPERIMENTAL PREVIEW</text>
+</svg>

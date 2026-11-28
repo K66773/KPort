@@ -1,0 +1,1668 @@
+{
+  "runtime_source_revision": "225d1586c6d95d0d2dfb5d2803d31f61f0333b46",
+  "files": [
+    {
+      "path": ".cargo/config.toml",
+      "public_path": ".cargo/config.toml",
+      "sha256": "716b49c90c25aeeebc4b0359b111a62927d166a1d7f02c4fe83b89d55fb74887",
+      "imported_git_blob_oid": "9741f113e7d9232f8ce681fe876bc3f6105d81ad"
+    },
+    {
+      "path": ".gitattributes",
+      "public_path": ".gitattributes",
+      "sha256": "392d0056e0d65bd59cdf8808e8985e6dd515d2189eb47134100ef97da2567dd9",
+      "imported_git_blob_oid": "e06f16ef008a43b57b474be764a79d564a7a30a2"
+    },
+    {
+      "path": ".githooks/pre-commit",
+      "public_path": ".githooks/pre-commit",
+      "sha256": "78d3cca48a7a5aa326a19af11c2533b83959ec095914aec501b303e496861205",
+      "imported_git_blob_oid": "1b89c975a8f8973bda0171289bd7ccb871001205"
+    },
+    {
+      "path": ".gitignore",
+      "public_path": ".gitignore",
+      "sha256": "a6f496b31d0719705f1d79a734dda4566bcb643f067563c772c93b6a8a2129c2",
+      "imported_git_blob_oid": "ac9edc3adc5f7670cf87134b9792f9987df4d45f"
+    },
+    {
+      "path": ".victory-root",
+      "public_path": ".victory-root",
+      "sha256": "00ffb8eac43b1113ebbaec77541d731ec55b46a5f296bfb5962075029741421e",
+      "imported_git_blob_oid": "b4827501d71b2e3add61a5fc405db060f2711bae"
+    },
+    {
+      "path": "Cargo.lock",
+      "public_path": "Cargo.lock",
+      "sha256": "5678486bb03416bff8b4216843a09b17e9688942e4943f238f85bfa364150599",
+      "imported_git_blob_oid": "de7367a4f92e340dfafa7ab61c3626df2ef0dfec"
+    },
+    {
+      "path": "Cargo.toml",
+      "public_path": "Cargo.toml",
+      "sha256": "b0c40b80765986e0a8e5bcc678e88bd06ad9d74a7096a3576803d8eee743790e",
+      "imported_git_blob_oid": "4e21b692d66103d990003164b6f1e4f700bc4086"
+    },
+    {
+      "path": "LICENSE",
+      "public_path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "imported_git_blob_oid": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    {
+      "path": "README.md",
+      "public_path": "UPSTREAM.md",
+      "sha256": "ad933f9b9d2a64717f88132020de7f1d81cf5e51532c903a24afa96a48ea758b",
+      "imported_git_blob_oid": "3370edd8129d7abb60f3e00c600f206dcfed7688"
+    },
+    {
+      "path": "README.pt-BR.md",
+      "public_path": "README.pt-BR.md",
+      "sha256": "fcfada87fb25aee94223af6155504b24ba685f3d52fbb365520d3247e24e27ea",
+      "imported_git_blob_oid": "a4226d92be1ea19daeea96969ee99e9d3c1ec4f4"
+    },
+    {
+      "path": "apps/victory/Cargo.toml",
+      "public_path": "apps/victory/Cargo.toml",
+      "sha256": "e8add44697cfed294a9d5360209d386e4d39b08d86eaf5bfe1d2bf7a9684de6b",
+      "imported_git_blob_oid": "5fddd5b226721a3046e2c8ed8fc2c10403ee2925"
+    },
+    {
+      "path": "apps/victory/src/census.rs",
+      "public_path": "apps/victory/src/census.rs",
+      "sha256": "e99e51cd48b93f865d8ff900d6eed6f6913b25c3eb8cb2cd4a094321b8149899",
+      "imported_git_blob_oid": "6520bb678f1e397d00a2b65936fbcf134a2d5844"
+    },
+    {
+      "path": "apps/victory/src/inspect.rs",
+      "public_path": "apps/victory/src/inspect.rs",
+      "sha256": "e122b68c0f7f7de9cea5893b916ef4b0dc928b5daea21b1d01b044c7b900d047",
+      "imported_git_blob_oid": "15a7ff7d94bf000c74d165bf9428569ed40f3508"
+    },
+    {
+      "path": "apps/victory/src/main.rs",
+      "public_path": "apps/victory/src/main.rs",
+      "sha256": "d615be4a04d3e145319b77c0ad9981961d8a7686ab0b2b45598852093dd4493e",
+      "imported_git_blob_oid": "3b047e9a406f8a0756c3f7f4cfafeddc609a27bb"
+    },
+    {
+      "path": "apps/victory/src/replay.rs",
+      "public_path": "apps/victory/src/replay.rs",
+      "sha256": "924faf4fe303d77e92388e3f666cbe5bc86885c3447c0d2f4173437b82b58e4f",
+      "imported_git_blob_oid": "38af935bc23c1633714fddad607cd08635aebc19"
+    },
+    {
+      "path": "apps/victory/src/run.rs",
+      "public_path": "apps/victory/src/run.rs",
+      "sha256": "f4a16759e6edeb9b2c0c155541171ba89ca1c98dbe3367e4f38501bf3710ae4c",
+      "imported_git_blob_oid": "c8f3571beee7894f7bec9f3977a1d6dc171763f5"
+    },
+    {
+      "path": "apps/victory/src/shader.rs",
+      "public_path": "apps/victory/src/shader.rs",
+      "sha256": "ba41e93be2050a16bed804b6d371877d0b8077cc0cdca1d77b857920d76b86a8",
+      "imported_git_blob_oid": "1c2028546e2980625fd10d105eff5e540f2750ce"
+    },
+    {
+      "path": "apps/victory/src/title_patch.rs",
+      "public_path": "apps/victory/src/title_patch.rs",
+      "sha256": "23577f021fc8469cdba4bcb88a1e874a3fc77e59d4f01782af0bc7477e544f5c",
+      "imported_git_blob_oid": "53dbce64963da8d2f6fc1a464e4275f008b6c058"
+    },
+    {
+      "path": "apps/victory/src/translate.rs",
+      "public_path": "apps/victory/src/translate.rs",
+      "sha256": "cdc9cab9dbf9fc56eeffc9fb1f503a0c84a8360fa1a841edc7b5be9c2c9fcab8",
+      "imported_git_blob_oid": "faa68c1206487fa96c4356ce4eb45a17930b4ec7"
+    },
+    {
+      "path": "apps/victory/src/warm.rs",
+      "public_path": "apps/victory/src/warm.rs",
+      "sha256": "4da166a526c7e8a9dce949e7e14210adb2c845363980e2cb91fdb5cbc1e01918",
+      "imported_git_blob_oid": "d14eccac2db344ab5b2ac886a264212e9324749d"
+    },
+    {
+      "path": "apps/victory/tests/census.rs",
+      "public_path": "apps/victory/tests/census.rs",
+      "sha256": "8fa041617cd675a20b6bad4d2e5e95a8570b9d543c954530589a3c2b947318b3",
+      "imported_git_blob_oid": "8a2bdae598cece00bdb8220da1a40c42d1a733e5"
+    },
+    {
+      "path": "crates/victory-core/Cargo.toml",
+      "public_path": "crates/victory-core/Cargo.toml",
+      "sha256": "8d375b3d7d6e39603e3490733e2524cb06dea71f0b7d3ef30127a2e9db495a1a",
+      "imported_git_blob_oid": "da92e2e23fca50176f40e0d5a98cf2d3a37e6c53"
+    },
+    {
+      "path": "crates/victory-core/src/config.rs",
+      "public_path": "crates/victory-core/src/config.rs",
+      "sha256": "a71837d6d2a16be4070c463d14148174f0df34bc56fe272a086c0fc448004d45",
+      "imported_git_blob_oid": "eb2d85e2b6f2050c3b284dac23857a06b696675c"
+    },
+    {
+      "path": "crates/victory-core/src/lib.rs",
+      "public_path": "crates/victory-core/src/lib.rs",
+      "sha256": "37d24803eb0ae982dcb0bcb7b775f995a993488ecba609951a6ba0b878daa372",
+      "imported_git_blob_oid": "011df7e121ad65d453c0168da90c19be94f1433e"
+    },
+    {
+      "path": "crates/victory-core/src/logging.rs",
+      "public_path": "crates/victory-core/src/logging.rs",
+      "sha256": "a753d35532b283f5f2bc85aae2f3c4a06093e589b1c1d6136d5215b1a5e8b605",
+      "imported_git_blob_oid": "ed642220cb76652e7b2644af11bb7f98300e3a35"
+    },
+    {
+      "path": "crates/victory-core/src/policy.rs",
+      "public_path": "crates/victory-core/src/policy.rs",
+      "sha256": "bdb13251747165194de8a184d62655d4c0f14207572de65fb8cea603c5d93a88",
+      "imported_git_blob_oid": "d49acc494c03223f0cb2c2a833a18ed9019a1357"
+    },
+    {
+      "path": "crates/victory-formats/Cargo.toml",
+      "public_path": "crates/victory-formats/Cargo.toml",
+      "sha256": "776d5b33d8dd70db15c88cdacd29349bebe746f89c86616338c725aad36e1cf3",
+      "imported_git_blob_oid": "6f3efd957875a75872711b064ce670774da53303"
+    },
+    {
+      "path": "crates/victory-formats/examples/texture_layout_bench.rs",
+      "public_path": "crates/victory-formats/examples/texture_layout_bench.rs",
+      "sha256": "424785e450d8ab20f478c8a0e8a9fa61c900a84bd6702e0bdd24d81095d5968c",
+      "imported_git_blob_oid": "53c3936d9d5b0a00e8575a3cccaaefabe61ae5d1"
+    },
+    {
+      "path": "crates/victory-formats/src/bcpack-tables.bin",
+      "public_path": "crates/victory-formats/src/bcpack-tables.bin",
+      "sha256": "1f1d4760419202bb5672f0c428ce51e456b5d08fbaec8f371d043fd94e01c36b",
+      "imported_git_blob_oid": "1e548501764588b06e2ed47aa7fed263cd797f3b"
+    },
+    {
+      "path": "crates/victory-formats/src/bcpack.rs",
+      "public_path": "crates/victory-formats/src/bcpack.rs",
+      "sha256": "f1c465903d786d13013a9dc8e6e4c1a3e533c6c0da0cf50dd746d489b444ed20",
+      "imported_git_blob_oid": "11dada0f9648299a4ed67e67322177a393cd4ea1"
+    },
+    {
+      "path": "crates/victory-formats/src/lib.rs",
+      "public_path": "crates/victory-formats/src/lib.rs",
+      "sha256": "554e8a22f2ccef7959b97643732c4f0120be26541e1fcca392311c4ba1cc2b63",
+      "imported_git_blob_oid": "f3641779fe4580d3ce3232dc26e985e26a95d392"
+    },
+    {
+      "path": "crates/victory-formats/src/texture.rs",
+      "public_path": "crates/victory-formats/src/texture.rs",
+      "sha256": "82e83ed2d7d704007aea63ac7e2d762481a78013b03ed703f4eb41e446dd3ac8",
+      "imported_git_blob_oid": "2128cc9ef5f9a77c23c47a8ec9346f9c51abe19e"
+    },
+    {
+      "path": "crates/victory-formats/src/xma.rs",
+      "public_path": "crates/victory-formats/src/xma.rs",
+      "sha256": "438390fa7686eb3528fba473724f357470a14dfcb5213a0831239868b9a620dc",
+      "imported_git_blob_oid": "02c01bd4e4fdda0693a36e7c877aad19de9ecd87"
+    },
+    {
+      "path": "crates/victory-formats/src/xma/tables.rs",
+      "public_path": "crates/victory-formats/src/xma/tables.rs",
+      "sha256": "ac46f6c89b1ecf954e96e17a1531c8909a70da255c683defdeb98289f016e511",
+      "imported_git_blob_oid": "bf8fc43f4c3dec014c072a161982ce220e88ae8a"
+    },
+    {
+      "path": "crates/victory-game/Cargo.toml",
+      "public_path": "crates/victory-game/Cargo.toml",
+      "sha256": "2f43334d588024c721ff8afdfecd84c9c37d819f4fce59fc3d8cf39bd2b5c802",
+      "imported_git_blob_oid": "92170b42fd1b55d3486ef5853c1a423b6c67e86d"
+    },
+    {
+      "path": "crates/victory-game/src/lib.rs",
+      "public_path": "crates/victory-game/src/lib.rs",
+      "sha256": "7d813c20290a3406fc5c81118b7a66e1fe0d5d1032f7cb66913c0a7d8dd07be9",
+      "imported_git_blob_oid": "affa682b483c9faa6f46ce102315ef3132ae43fc"
+    },
+    {
+      "path": "crates/victory-game/src/sgd5.rs",
+      "public_path": "crates/victory-game/src/sgd5.rs",
+      "sha256": "c9dcbf4c6aa11b0146ecf35b44e32e69094e2ff8cfe35c23c045e96475c941dd",
+      "imported_git_blob_oid": "5605b516228e4348189c332446ef50c1c04e8480"
+    },
+    {
+      "path": "crates/victory-gpu/Cargo.toml",
+      "public_path": "crates/victory-gpu/Cargo.toml",
+      "sha256": "faba1fda6466c394d42e52820ca32ff01a2291ceee4adf60ed9767b50396c8f8",
+      "imported_git_blob_oid": "ad04e0521e366e903cf95ac7cf1b85ff1df332eb"
+    },
+    {
+      "path": "crates/victory-gpu/build.rs",
+      "public_path": "crates/victory-gpu/build.rs",
+      "sha256": "f8d8c784d789ce265f46325971d2f3ea1cc93796e5f748e5e4ee55700b1a14f9",
+      "imported_git_blob_oid": "9dcfa610025756d08939d13ee9cc50ce977fb58c"
+    },
+    {
+      "path": "crates/victory-gpu/src/ab.rs",
+      "public_path": "crates/victory-gpu/src/ab.rs",
+      "sha256": "a27aad49d747013b1a2931658b389124e7e1a30993ea62ec774562faab529479",
+      "imported_git_blob_oid": "56922e4f087a45a5866d8957f45300ffdd84bbc7"
+    },
+    {
+      "path": "crates/victory-gpu/src/ambient.rs",
+      "public_path": "crates/victory-gpu/src/ambient.rs",
+      "sha256": "bf4adf96053eb80b906a7feae1d3d258615ed930f15d14f127f0c6cf478ff086",
+      "imported_git_blob_oid": "174ce26443773d4d70aeba282b99d112ad0f967b"
+    },
+    {
+      "path": "crates/victory-gpu/src/book.rs",
+      "public_path": "crates/victory-gpu/src/book.rs",
+      "sha256": "43e05f795cfb2d7576511034adee8176a8f48f611f15cc779d1c07ff0ef8273b",
+      "imported_git_blob_oid": "4e86cbf535069c8e971849a4543e5f0bf86f82be"
+    },
+    {
+      "path": "crates/victory-gpu/src/capture.rs",
+      "public_path": "crates/victory-gpu/src/capture.rs",
+      "sha256": "0833e207c0b67dab9d112d848b2c12a152fa4e48b55ee936affaadb32eb016b1",
+      "imported_git_blob_oid": "4de07cb3892696e8cb40e054e4e96f517359c1b6"
+    },
+    {
+      "path": "crates/victory-gpu/src/capture/shots.rs",
+      "public_path": "crates/victory-gpu/src/capture/shots.rs",
+      "sha256": "d9c7f991fbf99b28fd402898872903c63b65a03c991b580d0c94a5e6b6921eea",
+      "imported_git_blob_oid": "af449d1dc305ad430a2571cc98907bee2faff832"
+    },
+    {
+      "path": "crates/victory-gpu/src/console.rs",
+      "public_path": "crates/victory-gpu/src/console.rs",
+      "sha256": "d2d0a008d0e26112b481b90272058cb07f6a83b8f654673aab160d6f77294a0f",
+      "imported_git_blob_oid": "ab7252c576deb431de078510ed9c4782b0d47726"
+    },
+    {
+      "path": "crates/victory-gpu/src/copystat.rs",
+      "public_path": "crates/victory-gpu/src/copystat.rs",
+      "sha256": "46b9dba81b2119de62e7c5079f8117f1fbabac3c72d381db4676d42b135ee2df",
+      "imported_git_blob_oid": "a4d954b82185e9aee04757d0bdbea41a31695ec0"
+    },
+    {
+      "path": "crates/victory-gpu/src/cores.rs",
+      "public_path": "crates/victory-gpu/src/cores.rs",
+      "sha256": "6a6842e0d181967d9f9cf52aaac79d05077d1ed9a159bd73f975be4d7739fb0d",
+      "imported_git_blob_oid": "4d51fc889c2148096833c5fb5c8bc89befa7dc55"
+    },
+    {
+      "path": "crates/victory-gpu/src/descriptor.rs",
+      "public_path": "crates/victory-gpu/src/descriptor.rs",
+      "sha256": "4129a745c6dc0beac23d5d440d53790aac715e4e835f3a8c7822e9c9fed593c1",
+      "imported_git_blob_oid": "de2809b11542315ad4817d2f5441d4efbefc296e"
+    },
+    {
+      "path": "crates/victory-gpu/src/descriptor/host.rs",
+      "public_path": "crates/victory-gpu/src/descriptor/host.rs",
+      "sha256": "f862f2400868ed9fdcaf6fa282009b6463ac33aaa926f3faa30248b679a68273",
+      "imported_git_blob_oid": "a41dea9b3c12ebafec4995cb351332bd0baa0311"
+    },
+    {
+      "path": "crates/victory-gpu/src/device.rs",
+      "public_path": "crates/victory-gpu/src/device.rs",
+      "sha256": "5a7ceef22e135ecca2606c9b25b8d61d6f57f5cbc7efa99b7f6bc91aac475aa4",
+      "imported_git_blob_oid": "569bafda701b2318963daf8c029fe23de191b827"
+    },
+    {
+      "path": "crates/victory-gpu/src/draw.rs",
+      "public_path": "crates/victory-gpu/src/draw.rs",
+      "sha256": "ec6d18520d8c392c97650224acca61801957a24cf40422ac9cdae73cd5295101",
+      "imported_git_blob_oid": "cb374d5c4112003ec2d516250dbc71ee32fce255"
+    },
+    {
+      "path": "crates/victory-gpu/src/dxc.rs",
+      "public_path": "crates/victory-gpu/src/dxc.rs",
+      "sha256": "0f0f522ae9bf9bf5a08d065925c08fae01ce8f1e8008b75c0557d5db25e3a0c8",
+      "imported_git_blob_oid": "d9d540a8f7d501f2224a4ee5f15a5cbf6ae56431"
+    },
+    {
+      "path": "crates/victory-gpu/src/dxgi.rs",
+      "public_path": "crates/victory-gpu/src/dxgi.rs",
+      "sha256": "7cf520c543b7cde42ea5ba61460defe4b0199720ad9e33d41c106ba1057282ab",
+      "imported_git_blob_oid": "5dfb2180f05e5a1f404146c8b017945428bc1687"
+    },
+    {
+      "path": "crates/victory-gpu/src/faultbook.rs",
+      "public_path": "crates/victory-gpu/src/faultbook.rs",
+      "sha256": "aac1a42b9b836e71ef131f430e30369045c9803a9c7fa080416724c7e8c5df83",
+      "imported_git_blob_oid": "1b0db43af51c52cc03d64e01cb35e7ce5a70c1f5"
+    },
+    {
+      "path": "crates/victory-gpu/src/fence.rs",
+      "public_path": "crates/victory-gpu/src/fence.rs",
+      "sha256": "18f3d2894bc0815398c46504db6594d832c4ac939fa949eb72308c68027ac80d",
+      "imported_git_blob_oid": "8af8d31246594752cf77d729d8e89fc89a0cd67f"
+    },
+    {
+      "path": "crates/victory-gpu/src/frame.rs",
+      "public_path": "crates/victory-gpu/src/frame.rs",
+      "sha256": "7eefdc38a026fc89a2e8a3fcbde0035d4dbdb18b5bcf49b88ac29355adaa014d",
+      "imported_git_blob_oid": "7413abc8acdc67c1d3ef1b034c3f42ed4434bca3"
+    },
+    {
+      "path": "crates/victory-gpu/src/host.rs",
+      "public_path": "crates/victory-gpu/src/host.rs",
+      "sha256": "f8263ee13eae2240281d9b525c6d0510d5ca23b42219b661a0d7a0290ecd6370",
+      "imported_git_blob_oid": "0ab764c3f18a28757143074837a5a95d80af266e"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/aside.rs",
+      "public_path": "crates/victory-gpu/src/host/aside.rs",
+      "sha256": "0f26304f53020d0a2cf57b5c5528d3b003fa5afd2933c29e8d02c752388b06f7",
+      "imported_git_blob_oid": "b46cf61aaa2027387dea128752a620fe82941038"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/awake.rs",
+      "public_path": "crates/victory-gpu/src/host/awake.rs",
+      "sha256": "bc9856e36064cf513af6713b8befd143c9eda1d5d504fe483e4e084f5bc1c4de",
+      "imported_git_blob_oid": "14f6ea5b74ffab67aa64418a6898f8fb92b3d81e"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/card_steps.rs",
+      "public_path": "crates/victory-gpu/src/host/card_steps.rs",
+      "sha256": "b3911f76f277ed42ab7242401a5798120a7136454a6816c361ee7c37849f80cc",
+      "imported_git_blob_oid": "166addd3013a61fdfc7d347083d734babb52d4ad"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/heat.rs",
+      "public_path": "crates/victory-gpu/src/host/heat.rs",
+      "sha256": "f7373c4278c2bd6fcc058060a0a3a74d963330f0dc09ee8f5a8cf2684d219858",
+      "imported_git_blob_oid": "d0e05e607168fd6cfe62d14970b9d45b59117b53"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/indirects.rs",
+      "public_path": "crates/victory-gpu/src/host/indirects.rs",
+      "sha256": "46e2088b7b16b235ca748b3e0d725b24659e4b3b1c9c0a722533e9abe3bdf710",
+      "imported_git_blob_oid": "2c2cbba82d66be538537a46d1b6071b1ccb4da46"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/panel.rs",
+      "public_path": "crates/victory-gpu/src/host/panel.rs",
+      "sha256": "716180253085da759620412a86f4d4986a4635abe525e3f2f4a88c8bfb30dd3c",
+      "imported_git_blob_oid": "a3d2f9b71e633d88aa06c6aa1f1d766f301d39eb"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/place.rs",
+      "public_path": "crates/victory-gpu/src/host/place.rs",
+      "sha256": "d0bd495f2d5c5f27e4a5559f8cf083c9cb51042650fca68bd39b97b398e037e7",
+      "imported_git_blob_oid": "b5a7bb7638cb58f727f519ca9ec80bcd2645a9d6"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/prelude_pool.rs",
+      "public_path": "crates/victory-gpu/src/host/prelude_pool.rs",
+      "sha256": "3752faa7d706ad42596ab9f33ba8fbfde80699a0948930e2bbe8177b1fb3c260",
+      "imported_git_blob_oid": "8b8456b6b84fe088753623a447e81c9dfef104d4"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/send.rs",
+      "public_path": "crates/victory-gpu/src/host/send.rs",
+      "sha256": "4fe3f225d5fcb25fbcc031cc09433bba649aa21975ca8a1a3996b96816dc8d08",
+      "imported_git_blob_oid": "68e99672defa653c3d0e9108f7339b2347707f24"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/spans.rs",
+      "public_path": "crates/victory-gpu/src/host/spans.rs",
+      "sha256": "e4dc6b1d0b7ebe62a77c1729600dd59ee7fb875586ca88b6cf50806320917789",
+      "imported_git_blob_oid": "e8bd804905addfa9ca13c1e80ef810c045dda4fc"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/stamps.rs",
+      "public_path": "crates/victory-gpu/src/host/stamps.rs",
+      "sha256": "30d6c0ccca2bbeccd2e48498c88c53e7a8b4294b3f3b3a5bbe43a2c4089466c2",
+      "imported_git_blob_oid": "6abbcfb3912aeea001c46cf5c35ae57a1b73dc93"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/torn.rs",
+      "public_path": "crates/victory-gpu/src/host/torn.rs",
+      "sha256": "a225d198fc1e8101c8fa3bb279cba4c9539014641f1cefc390b20c2ab28b7a26",
+      "imported_git_blob_oid": "087b2aeb23bbdfe4e1d00f2de23e0e47966b68f9"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/traffic.rs",
+      "public_path": "crates/victory-gpu/src/host/traffic.rs",
+      "sha256": "90b229466ee49057faaf6a01f8fc1e7b8945dbc728bd1e32d27d8f123567d734",
+      "imported_git_blob_oid": "f74c6ef549d88dd96046d74810a5d5e417a33e7b"
+    },
+    {
+      "path": "crates/victory-gpu/src/host/upcheck.rs",
+      "public_path": "crates/victory-gpu/src/host/upcheck.rs",
+      "sha256": "5e85b0daf5d23c693ba89d2e65b2049280e425b4412b42265aa15ad09fab575c",
+      "imported_git_blob_oid": "f33eaa4422e575340e359aea4793a488f5258cae"
+    },
+    {
+      "path": "crates/victory-gpu/src/indirect.rs",
+      "public_path": "crates/victory-gpu/src/indirect.rs",
+      "sha256": "cb0ff9a77b849d5c266e30d585d5639925e9d237d7f3130607b47954f7348339",
+      "imported_git_blob_oid": "15eb47803a44710ce11015f09eb0672cd4be603e"
+    },
+    {
+      "path": "crates/victory-gpu/src/indirect/batch.rs",
+      "public_path": "crates/victory-gpu/src/indirect/batch.rs",
+      "sha256": "9d5222029ae47e7ef9d84a10c051964d83c2190cbeb629499b0568366ab6fcfe",
+      "imported_git_blob_oid": "d4f192d1e6d4fa8fd462568ec35d31c049b6638e"
+    },
+    {
+      "path": "crates/victory-gpu/src/indirect/bench.rs",
+      "public_path": "crates/victory-gpu/src/indirect/bench.rs",
+      "sha256": "c73db93d9b42c392d1b946447411141d9ec6a5ac62ae743a3c62ab4ec1cf854e",
+      "imported_git_blob_oid": "061be69f53cce3a1bea7e97029ceddf019af7613"
+    },
+    {
+      "path": "crates/victory-gpu/src/inplace.rs",
+      "public_path": "crates/victory-gpu/src/inplace.rs",
+      "sha256": "5569fbbddf4ef6778df92831efa9ac52422cd36642a0ec8188188d9dffe91130",
+      "imported_git_blob_oid": "4bb00c4b0a02313b84766a3112a888c2192bb9c9"
+    },
+    {
+      "path": "crates/victory-gpu/src/land.rs",
+      "public_path": "crates/victory-gpu/src/land.rs",
+      "sha256": "476652badc3bf94ce7f1e129118c7e8903c698c8eb1653f6dff89b6ea31eea09",
+      "imported_git_blob_oid": "c9fe9367feab2e6d7999150960d2d53f2e72bfa5"
+    },
+    {
+      "path": "crates/victory-gpu/src/land/tests.rs",
+      "public_path": "crates/victory-gpu/src/land/tests.rs",
+      "sha256": "4fba2845e7daaf8e9810f12f2ae80ac4c0bebaec9abcbeb3d006abe7028d4eb2",
+      "imported_git_blob_oid": "dc93e36d08adcfeb5e2b2182ab061579daa1d450"
+    },
+    {
+      "path": "crates/victory-gpu/src/lib.rs",
+      "public_path": "crates/victory-gpu/src/lib.rs",
+      "sha256": "54113b954bd200de3191a3803c10f996c6c7598ec7bc67c0bd36f719a8c15f7c",
+      "imported_git_blob_oid": "5a1e7fae8d465f2815e2488af4d8c6669a59e1c1"
+    },
+    {
+      "path": "crates/victory-gpu/src/list.rs",
+      "public_path": "crates/victory-gpu/src/list.rs",
+      "sha256": "ee5b5d517adab7632aca7770431a661b469ebb106bcd8f4f47067d4e4680d667",
+      "imported_git_blob_oid": "bfeb6479bd2fc481854b5903586bb2e4bd222f71"
+    },
+    {
+      "path": "crates/victory-gpu/src/list/thin.rs",
+      "public_path": "crates/victory-gpu/src/list/thin.rs",
+      "sha256": "d654dad12810c3a9270cb5814d17cf47621caf34d793e3b70bc07a74039f47c5",
+      "imported_git_blob_oid": "677e450716733c1c94067e5c54e27b4d403800aa"
+    },
+    {
+      "path": "crates/victory-gpu/src/memory.rs",
+      "public_path": "crates/victory-gpu/src/memory.rs",
+      "sha256": "7b2ae2fba5a1b421f96dd23bfb2d6a68099af01b8755849bd350b1a56e744d14",
+      "imported_git_blob_oid": "b0300943538efc0320735ca5966bcad10656c114"
+    },
+    {
+      "path": "crates/victory-gpu/src/object.rs",
+      "public_path": "crates/victory-gpu/src/object.rs",
+      "sha256": "7de081f18d34ea493214401e3d33eb36dd38002c23b75b382fa92a021755a190",
+      "imported_git_blob_oid": "6671d4b2e4f0e3ad92038087d9ef15ff701737ce"
+    },
+    {
+      "path": "crates/victory-gpu/src/picked.rs",
+      "public_path": "crates/victory-gpu/src/picked.rs",
+      "sha256": "bf1ad29dcff84d66faf598cfb4903b029fc1114f5c8c07d27d2acd8a5ba8cbb3",
+      "imported_git_blob_oid": "3c9dd208599c64e94a2d7579b70478d5484dd30d"
+    },
+    {
+      "path": "crates/victory-gpu/src/pipeline.rs",
+      "public_path": "crates/victory-gpu/src/pipeline.rs",
+      "sha256": "5e426fe49270320c9cadeef47d3cec2b87581b6c59de7c10fbfe91cf5356b20d",
+      "imported_git_blob_oid": "ecdfba53ec7227cc6fe8d191eacdd0564eedf4e3"
+    },
+    {
+      "path": "crates/victory-gpu/src/pipeline/host.rs",
+      "public_path": "crates/victory-gpu/src/pipeline/host.rs",
+      "sha256": "7b1998497591204288a82c07f7350f424f17e300e21dcc66e0bf04a28061acef",
+      "imported_git_blob_oid": "b50ed422e127951d821c76b0d2f7345dc29af70c"
+    },
+    {
+      "path": "crates/victory-gpu/src/pipeline/known.rs",
+      "public_path": "crates/victory-gpu/src/pipeline/known.rs",
+      "sha256": "e795791702f732a7cc6a721e661935c79e338b211e052d5c6a7f007af4aeb8bf",
+      "imported_git_blob_oid": "798f6919fa56eb22fdd49b66e5c9acb6247d4e7c"
+    },
+    {
+      "path": "crates/victory-gpu/src/pipeline/library.rs",
+      "public_path": "crates/victory-gpu/src/pipeline/library.rs",
+      "sha256": "15b7e8f3da67c46bf629e4adbf4715b835a2a33679c8cbfa3e46dfa2fb55f6b5",
+      "imported_git_blob_oid": "75f681b6e13486e7d3906d1ca30cbf51960c5743"
+    },
+    {
+      "path": "crates/victory-gpu/src/pipeline/make.rs",
+      "public_path": "crates/victory-gpu/src/pipeline/make.rs",
+      "sha256": "dba74258d70a1f41ceab14d455d76c94251dd20d8634109fb1a3e0ff13c0441b",
+      "imported_git_blob_oid": "364d7c95d94c06a7571d9ecd2e83162f6b5df16b"
+    },
+    {
+      "path": "crates/victory-gpu/src/pool.rs",
+      "public_path": "crates/victory-gpu/src/pool.rs",
+      "sha256": "8410c56d5b6b667582f55ea2ffc9c66473d42a1768d84f29a7e2886e2f0c1d6e",
+      "imported_git_blob_oid": "4d6a92d64a11784af1c044c3eedcf1767871d1fa"
+    },
+    {
+      "path": "crates/victory-gpu/src/popwatch.rs",
+      "public_path": "crates/victory-gpu/src/popwatch.rs",
+      "sha256": "d17beaa5020b873593276f60914a01ef17ad76d82a2067a5b544e5c71bc3fe38",
+      "imported_git_blob_oid": "4e4410f108ad68a365a0ccf7330782186398682b"
+    },
+    {
+      "path": "crates/victory-gpu/src/port.rs",
+      "public_path": "crates/victory-gpu/src/port.rs",
+      "sha256": "38933a6459bc2591ec565225797f449752d67219ed6386bf352eabbddc35feb8",
+      "imported_git_blob_oid": "8e6ab805683141bc2bb99c7805cc62e4914cd861"
+    },
+    {
+      "path": "crates/victory-gpu/src/port_journal.rs",
+      "public_path": "crates/victory-gpu/src/port_journal.rs",
+      "sha256": "8d0536adf0c6416290459ad3551ca673677bb0c896bd6c23b9acf01508d4c0c0",
+      "imported_git_blob_oid": "b245fc185824f2fbade6ac95566b74724a247e91"
+    },
+    {
+      "path": "crates/victory-gpu/src/primitive.rs",
+      "public_path": "crates/victory-gpu/src/primitive.rs",
+      "sha256": "0b7ce909748aa4deb3b1dbac9d531e94254d89f3cc6f5cb05e9812741050ade1",
+      "imported_git_blob_oid": "2eea1bbfff5511f87ba715ef3c3361d265b24d55"
+    },
+    {
+      "path": "crates/victory-gpu/src/query.rs",
+      "public_path": "crates/victory-gpu/src/query.rs",
+      "sha256": "b4e44a86ce4cd740a831fcacc156092a9d85851f742d192d6d88ddb9f793da02",
+      "imported_git_blob_oid": "749859a569d112a5dc10b3a4dfc54da3a47b7336"
+    },
+    {
+      "path": "crates/victory-gpu/src/queue.rs",
+      "public_path": "crates/victory-gpu/src/queue.rs",
+      "sha256": "0c174e284dcdacefd163a9f83840e190d10d91da1e4eeb19b09019ce60f5f15d",
+      "imported_git_blob_oid": "1372228252e0e26217f4feb7ebb14e2cbbf0b773"
+    },
+    {
+      "path": "crates/victory-gpu/src/queue/behind.rs",
+      "public_path": "crates/victory-gpu/src/queue/behind.rs",
+      "sha256": "b1dc3dfe76d16cb8655fcde98ca1ba672abf452dddbef4d670e10a1c83d7d8dc",
+      "imported_git_blob_oid": "696149b2b78e76934ea3743873518f059c2d1cde"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/edit.rs",
+      "public_path": "crates/victory-gpu/src/replay/edit.rs",
+      "sha256": "7f4c980294390f9e9d3f70f8fa8ce1f0adad080965d95adc70b61f75e66cb42b",
+      "imported_git_blob_oid": "e4f1f984578bf12d01bb4c4a2479ce8190dadc15"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/gpu.rs",
+      "public_path": "crates/victory-gpu/src/replay/gpu.rs",
+      "sha256": "71aa1c39dba228510203d2dca2caf6c8003e200418018ec28eaf8dfdbe459384",
+      "imported_git_blob_oid": "97ff62ef3cba77c1a45c0957b4384892c3716220"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/hook.rs",
+      "public_path": "crates/victory-gpu/src/replay/hook.rs",
+      "sha256": "d9265c329da1f1a7d77815c1d68425ba689ca23009785fa26090f5ddf1205569",
+      "imported_git_blob_oid": "e18c3c386e741de71dd59427a95e0a02c608156b"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/mod.rs",
+      "public_path": "crates/victory-gpu/src/replay/mod.rs",
+      "sha256": "16c81dc01271a44dfbd2b924bf682efa5c37c3daa0412e1fa80a4677ca5402c5",
+      "imported_git_blob_oid": "5fd0b0632deeccf9da20a26918d636f5644ca687"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/play.rs",
+      "public_path": "crates/victory-gpu/src/replay/play.rs",
+      "sha256": "c29e2afd2179115c6c1153ac3f6256956c3c51876757d2d1b864d722f615739c",
+      "imported_git_blob_oid": "56d38ad437c2ef9f89f8ab8e5d06c9643b2b29cd"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/play/diverge.rs",
+      "public_path": "crates/victory-gpu/src/replay/play/diverge.rs",
+      "sha256": "3ca71c0661d9a790c57c3dbbcf86416b2de1f40aaa72927a1183aa6c38724a8a",
+      "imported_git_blob_oid": "a8c6fc85965068903c5a0d6cc9f31d6810ab5a82"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/play/look.rs",
+      "public_path": "crates/victory-gpu/src/replay/play/look.rs",
+      "sha256": "6bca5a9e14a56b4a2bddc2c65673706cdceac36de874d3d953ee2b3bc9e3c751",
+      "imported_git_blob_oid": "62df3bc82d189b02c3a2b65036d296934e9b8542"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/play/merge.rs",
+      "public_path": "crates/victory-gpu/src/replay/play/merge.rs",
+      "sha256": "4db51e64d6da0233cd7053e623684cbd3be6a75325490c92b63a5372de673d36",
+      "imported_git_blob_oid": "f30d73f7cc51c298d8df48496a024d7188bbe546"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/play/pixel.rs",
+      "public_path": "crates/victory-gpu/src/replay/play/pixel.rs",
+      "sha256": "a88d2f58b766f9d594bfe7f8e5764f025eaef3f16186d8c9f247e5a4fd4369cf",
+      "imported_git_blob_oid": "03172f291c85445d89ca301788b9b24885dd31c5"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/play/upcopies.rs",
+      "public_path": "crates/victory-gpu/src/replay/play/upcopies.rs",
+      "sha256": "9228db01bb212a8c2893e52aa244cf7f1e3a5585ac8716f7804f9f90b8f790f3",
+      "imported_git_blob_oid": "e2a9cba904f470b70e1459fc63fbde0f46e34b0d"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/pso.rs",
+      "public_path": "crates/victory-gpu/src/replay/pso.rs",
+      "sha256": "3c2a5ba1091d07f47df48646a58aab1c8c22d2524e26a5ee18b245f0bc054628",
+      "imported_git_blob_oid": "aec3fbc89df1f73b8d744197a1b9bc5760c7265c"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/record.rs",
+      "public_path": "crates/victory-gpu/src/replay/record.rs",
+      "sha256": "2d11bb41f3345b611dabb60378c5f283b4a3b3eda8286d6215c441763269880d",
+      "imported_git_blob_oid": "70a1fa48dfa84937f5f5c5193cd8737845fbf378"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/snap.rs",
+      "public_path": "crates/victory-gpu/src/replay/snap.rs",
+      "sha256": "1a06455344f1a94fbb0124cc6be298f5b97a73e5468956881cecf5e137936e8a",
+      "imported_git_blob_oid": "6c69042ac21bee509bc818339be7a025a9abbe9d"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/states.rs",
+      "public_path": "crates/victory-gpu/src/replay/states.rs",
+      "sha256": "91beed7c8e60e7c308e49df911e04531b5ef400c5730524be6b052525356f77c",
+      "imported_git_blob_oid": "b7379f4620a14fb94369d0d77541770d74dcd13d"
+    },
+    {
+      "path": "crates/victory-gpu/src/replay/wire.rs",
+      "public_path": "crates/victory-gpu/src/replay/wire.rs",
+      "sha256": "766e0483918ae2f40e7be86097212a9c7920ebdfc2c1cdb8639b176d1c603731",
+      "imported_git_blob_oid": "a5623c24f1462cf4d3e25728aa95616b78c6f99f"
+    },
+    {
+      "path": "crates/victory-gpu/src/resource.rs",
+      "public_path": "crates/victory-gpu/src/resource.rs",
+      "sha256": "37bfc1b8655478676a167f116d77e56227258cf85b43bd8236f5a3c889fd549b",
+      "imported_git_blob_oid": "782d43b8a04424c5da8ebd67602d2befc9ad0a79"
+    },
+    {
+      "path": "crates/victory-gpu/src/root.rs",
+      "public_path": "crates/victory-gpu/src/root.rs",
+      "sha256": "ab761c7c70c697b7a8322a9434ee76876ad696195ee7ed1ca6785ff914f2ae22",
+      "imported_git_blob_oid": "116f93b15ea6b47a724b2c38516174e689273d44"
+    },
+    {
+      "path": "crates/victory-gpu/src/safecopy.rs",
+      "public_path": "crates/victory-gpu/src/safecopy.rs",
+      "sha256": "35f5b60cfc1c336bab9af7567dc2bbbbc64895d0fea873e873b88b18abfcf6ac",
+      "imported_git_blob_oid": "66bb68ad1edb670eadf9469cb8c5d7cb3e72db86"
+    },
+    {
+      "path": "crates/victory-gpu/src/sampler.rs",
+      "public_path": "crates/victory-gpu/src/sampler.rs",
+      "sha256": "398b83ced77371e39379683310473a53a14afa8741c8a1c5a556fb982e415112",
+      "imported_git_blob_oid": "2132273d9ffbe4a17a2a5f2c12617a2e6ec6d7d8"
+    },
+    {
+      "path": "crates/victory-gpu/src/shader_cache.rs",
+      "public_path": "crates/victory-gpu/src/shader_cache.rs",
+      "sha256": "652d6eec1ba8b1694640f6911b9dbe557eadfc33bc2b96c9a8fcad55f495a525",
+      "imported_git_blob_oid": "409559831274f54b3ae27a96d71b5224f4ca8e00"
+    },
+    {
+      "path": "crates/victory-gpu/src/shadow.rs",
+      "public_path": "crates/victory-gpu/src/shadow.rs",
+      "sha256": "b9d12c621d804a88738273f33d3b536b24d0b2fa2c61d32b347f3bf1987f13b5",
+      "imported_git_blob_oid": "f2a4ed2d32efe1eb08eb25bc893f3de2eac92274"
+    },
+    {
+      "path": "crates/victory-gpu/src/signature.rs",
+      "public_path": "crates/victory-gpu/src/signature.rs",
+      "sha256": "304fe984f0649ebbd2db807f31b35d161a919e3bd02f1f4d77470d6b1c4eaf9f",
+      "imported_git_blob_oid": "e8ba49ba89f1d02f70a29f1261e645038b768faa"
+    },
+    {
+      "path": "crates/victory-gpu/src/switch.rs",
+      "public_path": "crates/victory-gpu/src/switch.rs",
+      "sha256": "174d3f4279d3261ef89b150802b98249474f7a00d8028852e07ab2c4c8e5ba67",
+      "imported_git_blob_oid": "b5ef27715d27954fbfd97b560c444571771c07a7"
+    },
+    {
+      "path": "crates/victory-gpu/src/tdr.rs",
+      "public_path": "crates/victory-gpu/src/tdr.rs",
+      "sha256": "5b53e067c587e1a63d7935f7fe26bbbab716801f5e655c3a132596c476062335",
+      "imported_git_blob_oid": "de0509b0a3a1d653d002ab04e44f60849069e316"
+    },
+    {
+      "path": "crates/victory-gpu/src/texback.rs",
+      "public_path": "crates/victory-gpu/src/texback.rs",
+      "sha256": "bac5c304d134704834e5434ca76aaf0f66a58cab36c861e61bac1af7242e50b9",
+      "imported_git_blob_oid": "cf7b0e32648dbed653202c048048a9b0ded76c10"
+    },
+    {
+      "path": "crates/victory-gpu/src/texture.rs",
+      "public_path": "crates/victory-gpu/src/texture.rs",
+      "sha256": "a57a166fa2f82f68e7ce57767c3295bca265008bfa98737c26401e3f2a43ed52",
+      "imported_git_blob_oid": "49289e0e15b686b131a28e82988045816f1c6bff"
+    },
+    {
+      "path": "crates/victory-gpu/src/texture/ahead.rs",
+      "public_path": "crates/victory-gpu/src/texture/ahead.rs",
+      "sha256": "493ccdaaa3718edf389b3dbef2f8c460b1006f0f08d8e54ff229d79ee8ea11ab",
+      "imported_git_blob_oid": "4474435314ea0eb535ea24cf69c1b42b218414cf"
+    },
+    {
+      "path": "crates/victory-gpu/src/tiles.rs",
+      "public_path": "crates/victory-gpu/src/tiles.rs",
+      "sha256": "b76cc9737307622b34815f61c1f87918db1844113250fb11174bd62c557ce030",
+      "imported_git_blob_oid": "6d3c3d8daab6dccf68734759aa175a093e2e1c4e"
+    },
+    {
+      "path": "crates/victory-gpu/src/timeline.rs",
+      "public_path": "crates/victory-gpu/src/timeline.rs",
+      "sha256": "845368ba9b2ca0ca1dd086288681411b0cd7bf18187fa159fac673f897ff4744",
+      "imported_git_blob_oid": "3bdbcf7513d9546f230f7636fc129c0fb0ab5905"
+    },
+    {
+      "path": "crates/victory-gpu/src/timeline/hooks.rs",
+      "public_path": "crates/victory-gpu/src/timeline/hooks.rs",
+      "sha256": "207df7dd1d7bcef4c142b399cd7d355ec4172ab3d1910bbfb17cc368c5212e65",
+      "imported_git_blob_oid": "83afa26cc4d7054eb9874e428bae9e5d0d5282e5"
+    },
+    {
+      "path": "crates/victory-gpu/src/timeline/record.rs",
+      "public_path": "crates/victory-gpu/src/timeline/record.rs",
+      "sha256": "7dc8182a71693ccb7535520726a75792d91a81ada480b0e24636fdeda8504582",
+      "imported_git_blob_oid": "fb3b517cac65cdf3ae755e13ecbf1ba5b6f50a35"
+    },
+    {
+      "path": "crates/victory-gpu/src/timeline/report.rs",
+      "public_path": "crates/victory-gpu/src/timeline/report.rs",
+      "sha256": "fb4130cb59a5dbc485340d39379f566f4a8384af2977c1ab60bd608a121a6831",
+      "imported_git_blob_oid": "d07a5e8b50c36d9870d17d0e1a570d00e8ab0327"
+    },
+    {
+      "path": "crates/victory-gpu/src/titletime.rs",
+      "public_path": "crates/victory-gpu/src/titletime.rs",
+      "sha256": "d030aefb54d6f53963a2dc6b93a818d11e61bef75b20a939927c6e261130d40b",
+      "imported_git_blob_oid": "0b1ad0aa7507eea842263919fdca3df3437ae85a"
+    },
+    {
+      "path": "crates/victory-gpu/src/titlewrite.rs",
+      "public_path": "crates/victory-gpu/src/titlewrite.rs",
+      "sha256": "b4c0a80840174f5f5c89fed64a832e42b8ff499c0f6855df18c26b50ad2531e3",
+      "imported_git_blob_oid": "946fa88102abcf84fce2847829b14964593221ca"
+    },
+    {
+      "path": "crates/victory-gpu/src/titlewrite/decode.rs",
+      "public_path": "crates/victory-gpu/src/titlewrite/decode.rs",
+      "sha256": "6957651ae46a284db27ad6669ae14da290fad04dd39c2c4c46eafdc77520149d",
+      "imported_git_blob_oid": "c6f984df526e43ee729e957cf1c9e43a6383e108"
+    },
+    {
+      "path": "crates/victory-gpu/src/upload.rs",
+      "public_path": "crates/victory-gpu/src/upload.rs",
+      "sha256": "cb30b6ea2b950cbe345372acabfbd0a1db57d2cad3546b162f9dfa91e90dd201",
+      "imported_git_blob_oid": "d6f60e55a9ca901c23a9f6401eb580d85677c8ff"
+    },
+    {
+      "path": "crates/victory-gpu/src/watch.rs",
+      "public_path": "crates/victory-gpu/src/watch.rs",
+      "sha256": "33bd02f15e25f81e8a4d6d7916261027333b55dd9746d5f741a2405ffb717b05",
+      "imported_git_blob_oid": "e323f596037bc5e016ec4ca83036fc41cf48ce35"
+    },
+    {
+      "path": "crates/victory-gpu/tests/replay.rs",
+      "public_path": "crates/victory-gpu/tests/replay.rs",
+      "sha256": "794cf93311106805ae656e354a62b2737b8c51348251c6b9d14dec86e2f5664e",
+      "imported_git_blob_oid": "9f80bc945504e3212d819df46bedaf511b65fe70"
+    },
+    {
+      "path": "crates/victory-gpu/tests/replay_big.rs",
+      "public_path": "crates/victory-gpu/tests/replay_big.rs",
+      "sha256": "05f29d69a45b4903a3717383cd5d4f66939046126c7487217e25913bf1232300",
+      "imported_git_blob_oid": "9f6039962fb9491b48dd29561cdf190bf55a2eba"
+    },
+    {
+      "path": "crates/victory-hle/Cargo.toml",
+      "public_path": "crates/victory-hle/Cargo.toml",
+      "sha256": "97160fb9efd5761773d9ac08562cdb15d59a58f68a970ca4d106c1a448226a80",
+      "imported_git_blob_oid": "d91f14fe2b80bc354f6b2f81ff750dad53efb88f"
+    },
+    {
+      "path": "crates/victory-hle/src/host.rs",
+      "public_path": "crates/victory-hle/src/host.rs",
+      "sha256": "c8295640b5f7b2db671f0299df6747f8b86b8c9d50b79a7340db997276c9065d",
+      "imported_git_blob_oid": "783f997dc71ee295e1aa1aee01278fb5edb09b92"
+    },
+    {
+      "path": "crates/victory-hle/src/image_watch.rs",
+      "public_path": "crates/victory-hle/src/image_watch.rs",
+      "sha256": "e5b72464ab19d4e40f75e0a5c1f2a0d1b1431f4b6192ecdadd23d0b31d5c32f2",
+      "imported_git_blob_oid": "e5d6856fdafa7b9939392e20acd2899ad1c39e7a"
+    },
+    {
+      "path": "crates/victory-hle/src/lib.rs",
+      "public_path": "crates/victory-hle/src/lib.rs",
+      "sha256": "0b46aa04ef0cb064f01884afdee63b390734adc5f448195712a08d526dfe2f15",
+      "imported_git_blob_oid": "638ddfb4a163c40d65d8c1a0129fed0552275076"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/apu.rs",
+      "public_path": "crates/victory-hle/src/modules/apu.rs",
+      "sha256": "da2cfcd7620c1d7fafa1bf4453c6a133d11024ef68d378ecd8d89a46b1b84dcc",
+      "imported_git_blob_oid": "9027da0a4592504e133117905f49b50b4d5a54b2"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/audio.rs",
+      "public_path": "crates/victory-hle/src/modules/audio.rs",
+      "sha256": "ac3f03e198155c380388b856bfea58d945089fdb7ea96246e740e5b265d80f57",
+      "imported_git_blob_oid": "8da3346846ee2d83054746fe319d310f99b1bfe7"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/audio/capture.rs",
+      "public_path": "crates/victory-hle/src/modules/audio/capture.rs",
+      "sha256": "b434a751981d18ff89c42275f0f5b7ec76255862a8ad3874c84aac50aa8dad14",
+      "imported_git_blob_oid": "f39bb3daec4a154a9e681c565698b4148630977d"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/d3d12x.rs",
+      "public_path": "crates/victory-hle/src/modules/d3d12x.rs",
+      "sha256": "a732ab133004ed8ca00efd3fe4e1b76d3e0419283b2faa8d297a53b52bb8e1e8",
+      "imported_git_blob_oid": "a5de7c41d3f25e0f7a39ad25bd22d4b3ac96d414"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/display.rs",
+      "public_path": "crates/victory-hle/src/modules/display.rs",
+      "sha256": "0420bcf17983d6942ac77370ca38b3a9dbce932989961dc663cf195a0d17462e",
+      "imported_git_blob_oid": "527b7dc56dcb23266de4f87046ae73d16cc4c59e"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/dsp.rs",
+      "public_path": "crates/victory-hle/src/modules/dsp.rs",
+      "sha256": "924b6d0acce19b9cd8c52d6416fb8cd2159e83b038af6ceed0a2d2fd7b589b37",
+      "imported_git_blob_oid": "87c456aed3ff25ecc7b3244bde7ff1eaee359231"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/dstorage.rs",
+      "public_path": "crates/victory-hle/src/modules/dstorage.rs",
+      "sha256": "a304bfabd3326bc06e7b4c85cccb5c2f41156f0190e7a800f538c56418439cc8",
+      "imported_git_blob_oid": "6d586eee74a18d3762f4ef48bb1b18736a832ab6"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/files.rs",
+      "public_path": "crates/victory-hle/src/modules/files.rs",
+      "sha256": "8ec8d73a97f94d2bac1454d3bd0fd9c3d5dd87476b06bdb6cced9bbd0dfb33f2",
+      "imported_git_blob_oid": "1dacc107e7f8be26f6433b1d052b0b7378ad44c4"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/gameinput.rs",
+      "public_path": "crates/victory-hle/src/modules/gameinput.rs",
+      "sha256": "dd16c0846b54ab7106d4d1e85f91dbef7b404d604b9a7a36ebca8af106119756",
+      "imported_git_blob_oid": "0b18221690b0f57912cb3d70afe103af4f0299c9"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/gameinput/route.rs",
+      "public_path": "crates/victory-hle/src/modules/gameinput/route.rs",
+      "sha256": "2b1b293a4158da3a21c7253120d742f4e770e450bb7aee4cf8a9b0d49812be92",
+      "imported_git_blob_oid": "e173caa5155501e816202e9a20bf908da23d49d9"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/kernel.rs",
+      "public_path": "crates/victory-hle/src/modules/kernel.rs",
+      "sha256": "4b5213347c467931e51e49d37c01edb072434d241c35ef9487316362e52a4ab1",
+      "imported_git_blob_oid": "5b8fb20d8781179c1585080082f2c8c14e91a6bd"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/lifecycle.rs",
+      "public_path": "crates/victory-hle/src/modules/lifecycle.rs",
+      "sha256": "313132a3a6ab129af59fb7aa5fe094f4876a229b7bfdf03dec81fd60c7a0cd47",
+      "imported_git_blob_oid": "2d1725a8d0d45144bb9e666864d8d7f8361b9f5e"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/media.rs",
+      "public_path": "crates/victory-hle/src/modules/media.rs",
+      "sha256": "bbf6c7a32a0778e9eca02682f8a60ffa5712f1deef1fb14198c5a4e878b11347",
+      "imported_git_blob_oid": "9e63092aff6036b2b12cf30fe1f34bf33675464b"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/mod.rs",
+      "public_path": "crates/victory-hle/src/modules/mod.rs",
+      "sha256": "7dc7a3363cdcf3a10d89093c94888f7a52f088e3a1da2c049ab4303c863742ea",
+      "imported_git_blob_oid": "7f8a9310feafcf3da395484345edb347d7bbbd51"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/net.rs",
+      "public_path": "crates/victory-hle/src/modules/net.rs",
+      "sha256": "f9ef92371fd5f2e717b436298cfaf9114c653f56bd0f43914e4a57b367989673",
+      "imported_git_blob_oid": "d7360c51f54edbea82bea3ccc5d5e23f0d4dcc8e"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/rpcrt4.rs",
+      "public_path": "crates/victory-hle/src/modules/rpcrt4.rs",
+      "sha256": "218c53100b5e6e7b89847081ad3ad1b16ec2e784a75d7e62af8af174c1382d60",
+      "imported_git_blob_oid": "ca9eac0443a89247b65b63b644b90e0501d1b94f"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/speech.rs",
+      "public_path": "crates/victory-hle/src/modules/speech.rs",
+      "sha256": "e2f0e03544836420f4218733fd0bdfafdf9ccd3e517bcd00019c4dfae2d35491",
+      "imported_git_blob_oid": "15e8eca869662fbcc72733bc417dad1e0295a428"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/storage.rs",
+      "public_path": "crates/victory-hle/src/modules/storage.rs",
+      "sha256": "e830d4617df63797fd0658d3b835f5097dd8c7ae7126bdf14c904e7eac69e37a",
+      "imported_git_blob_oid": "600cbad97c0586d5d125895d968f81824dd5450d"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/xasync.rs",
+      "public_path": "crates/victory-hle/src/modules/xasync.rs",
+      "sha256": "0ae219d299bf8463ab9f58195fbdee3cfdb5bfa84f52c5578aedab5d9a13af23",
+      "imported_git_blob_oid": "d08d4f6bf1b44e1668ca2c6353e271cdedf7a569"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/xg.rs",
+      "public_path": "crates/victory-hle/src/modules/xg.rs",
+      "sha256": "139ddb3627b6fa309517394c125787926cb068d2d534304327234e601501d81e",
+      "imported_git_blob_oid": "eb78ec58bea2183cb75adb2409e0de78607324a5"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/xgame.rs",
+      "public_path": "crates/victory-hle/src/modules/xgame.rs",
+      "sha256": "87475a847a3302e569afb97773dba4a7108d3eccf72d8e71c1ce5a47f50a82de",
+      "imported_git_blob_oid": "e1bc885eae4ab52d534b36b8cf469e8c22c79f4c"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/xgameruntime.rs",
+      "public_path": "crates/victory-hle/src/modules/xgameruntime.rs",
+      "sha256": "4763cfe40edf54904a59a4bd4fd9bded7de736b29f694f01834e84353b82bb5b",
+      "imported_git_blob_oid": "b3f5963fce980cfde3df233e46bc3aea4f30aef4"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/xgamesave.rs",
+      "public_path": "crates/victory-hle/src/modules/xgamesave.rs",
+      "sha256": "3684e7f1c550f96293f281511bafeec886b8dc767d0b448607cc3e3dd6130314",
+      "imported_git_blob_oid": "29db201987d10563f005d3f4fde8e00134cb2216"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/xgameui.rs",
+      "public_path": "crates/victory-hle/src/modules/xgameui.rs",
+      "sha256": "55c813ec13ffe8ffea752bc96ef58c05ee65751b3173cefad13f45309bb26e98",
+      "imported_git_blob_oid": "f93fa1b0d5b012c0e042600fa17dfde1d45762df"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/xmem.rs",
+      "public_path": "crates/victory-hle/src/modules/xmem.rs",
+      "sha256": "a7ab521c6ef30e77b2494bcd53fb468f76a1af104aad4011f7f30531c859c2ef",
+      "imported_git_blob_oid": "d010ceb5c3fd8166e6020782f2e89df29a49278d"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/xnetworking.rs",
+      "public_path": "crates/victory-hle/src/modules/xnetworking.rs",
+      "sha256": "f8164be01a9728c61f9320d56d984495518640fd7b6f7626d25e9ed83ff1493d",
+      "imported_git_blob_oid": "01bc552a1707ce357238392c5643e27a1602e93f"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/xpackage.rs",
+      "public_path": "crates/victory-hle/src/modules/xpackage.rs",
+      "sha256": "b19dbbaa36c6b18d550f1949325dd6b73a4b464e0b6d8af6e9dd0647d5d0d156",
+      "imported_git_blob_oid": "9fad9a30f5271e76b9c5e312b0482de36f3f96ec"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/xstore.rs",
+      "public_path": "crates/victory-hle/src/modules/xstore.rs",
+      "sha256": "6e943eeef871ed5d597de14411e1cb61cd8a2b1f1790422ae754a862f3823373",
+      "imported_git_blob_oid": "4cb6eb56b11081bec9c675a76b5e81fa8a14df87"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/xsystem.rs",
+      "public_path": "crates/victory-hle/src/modules/xsystem.rs",
+      "sha256": "4e474a28d10905a7218944dc0e7974f1677ad82807322adaef0109f9468163d4",
+      "imported_git_blob_oid": "bf091eb4e885f6a8116908e186f19571ebd6eefc"
+    },
+    {
+      "path": "crates/victory-hle/src/modules/xuser.rs",
+      "public_path": "crates/victory-hle/src/modules/xuser.rs",
+      "sha256": "6234c9f1debacf9aa182a387fda5c80651a043f5d3f0c71040734c737dc84e49",
+      "imported_git_blob_oid": "60193815942717b2f436b7f39953f043d3ae44b0"
+    },
+    {
+      "path": "crates/victory-hle/src/registry.rs",
+      "public_path": "crates/victory-hle/src/registry.rs",
+      "sha256": "21db26ea9b63720600c14aaf4243cff066e7a07ef89fba102d6895642d35d0ec",
+      "imported_git_blob_oid": "e8744b48e784f9a467598d4b618fbf9fce373354"
+    },
+    {
+      "path": "crates/victory-hle/src/runtime.rs",
+      "public_path": "crates/victory-hle/src/runtime.rs",
+      "sha256": "20c69d20e8ee0f0f4c480d1841bd4f362bfd15babe7cb4470d5aeea1d7ab3321",
+      "imported_git_blob_oid": "b4f8dbea7eaf0216283be3a6f65d9ae1fe7379bc"
+    },
+    {
+      "path": "crates/victory-hle/tests/no_dll_planting.rs",
+      "public_path": "crates/victory-hle/tests/no_dll_planting.rs",
+      "sha256": "773ebe9e22bb8cabd12b711850569fde35cc81eea3f2187d2f804291cd224e2f",
+      "imported_git_blob_oid": "4018ee31433951cb5814d553da270376f1c8a90d"
+    },
+    {
+      "path": "crates/victory-loader/Cargo.toml",
+      "public_path": "crates/victory-loader/Cargo.toml",
+      "sha256": "11e57d7ae630dc71962928f30cdba187607e0e74b3b305ad10b742c2be1d5966",
+      "imported_git_blob_oid": "0f3497b00e2cd929c3e155a10bcf27a762252d98"
+    },
+    {
+      "path": "crates/victory-loader/src/console_insn.rs",
+      "public_path": "crates/victory-loader/src/console_insn.rs",
+      "sha256": "47b4a79828737449e879a959bcd618c7166c5ab43c8bf491b3d0d53f832476c1",
+      "imported_git_blob_oid": "4df1ce96286135210eb2f96db5316ef7108742e4"
+    },
+    {
+      "path": "crates/victory-loader/src/console_insn_decode.rs",
+      "public_path": "crates/victory-loader/src/console_insn_decode.rs",
+      "sha256": "5169dd2713df660a5ece71c9598c70f6bcd9b994ac0504c78935c5660d86b4ce",
+      "imported_git_blob_oid": "08142f8b7373960659abc0f986bb767b6422f63c"
+    },
+    {
+      "path": "crates/victory-loader/src/crash.rs",
+      "public_path": "crates/victory-loader/src/crash.rs",
+      "sha256": "b291bebfeba974e5ff7316733509442e6a6251118d99546bcaa0b8181866c54b",
+      "imported_git_blob_oid": "f22dbabc13e66a7a52457229ab2f1951d1da8da9"
+    },
+    {
+      "path": "crates/victory-loader/src/hooks.rs",
+      "public_path": "crates/victory-loader/src/hooks.rs",
+      "sha256": "3084614a3fed23195d4eb3d1b7cfdda70fc8b9d4c8c191a3752af2ec1c70c074",
+      "imported_git_blob_oid": "2a4261a510bd6d5b3a862cbfb09969290abddee2"
+    },
+    {
+      "path": "crates/victory-loader/src/lib.rs",
+      "public_path": "crates/victory-loader/src/lib.rs",
+      "sha256": "e08e66ba1086e6c64fbb868cb36086cd9736404c0d920f2d6be37e0b02d27d00",
+      "imported_git_blob_oid": "688bdd8d366455598f47bbb8b56e95f4b0cc7fe7"
+    },
+    {
+      "path": "crates/victory-loader/src/output_1080.rs",
+      "public_path": "crates/victory-loader/src/output_1080.rs",
+      "sha256": "1294777af437f33f3b130e108904cbeb45d37dfbabeaad9707307ee63f0b0abe",
+      "imported_git_blob_oid": "dbaa29260e4b48c8f0307d1583683f93b03ef211"
+    },
+    {
+      "path": "crates/victory-loader/src/patch.rs",
+      "public_path": "crates/victory-loader/src/patch.rs",
+      "sha256": "59d3596d6aee9386749b048afb27f3f1d693a868f7c1d3360d7689858c600194",
+      "imported_git_blob_oid": "4a29a6161af466f76b3f24df9c86d1bb1e68254d"
+    },
+    {
+      "path": "crates/victory-loader/src/prepare.rs",
+      "public_path": "crates/victory-loader/src/prepare.rs",
+      "sha256": "e618c2a3d6d8d2f3c0ee96206d8527e1586c43611efd4f990054e75ab2425d4c",
+      "imported_git_blob_oid": "c8935081bf0a661a2a6d343629e4bc67c19e565a"
+    },
+    {
+      "path": "crates/victory-loader/src/profile.rs",
+      "public_path": "crates/victory-loader/src/profile.rs",
+      "sha256": "9b1a664d21682775eca82ad260d632342bf3c15ddd886cf7cf0181b9e0c31bd2",
+      "imported_git_blob_oid": "d9142dbe3e6a5e4dcbc779164834a7756f146607"
+    },
+    {
+      "path": "crates/victory-loader/src/publish.rs",
+      "public_path": "crates/victory-loader/src/publish.rs",
+      "sha256": "78303a8fd4c5788b56704c752dab88f2bc314b645ca21a225cc22d80a10b2f5a",
+      "imported_git_blob_oid": "b1f7896c6cafda551f6d630de2d944262b4aee8d"
+    },
+    {
+      "path": "crates/victory-loader/src/resolve.rs",
+      "public_path": "crates/victory-loader/src/resolve.rs",
+      "sha256": "ba9a26fb3eaa7e6f9099104f4868177def7a31c00d401c30d5d9eb909059c856",
+      "imported_git_blob_oid": "2da129176f5532f4c82477fe59cdc8fffcf78611"
+    },
+    {
+      "path": "crates/victory-loader/src/stacks.rs",
+      "public_path": "crates/victory-loader/src/stacks.rs",
+      "sha256": "0797a180d64826ef6c1760c706d3483238146d314aa28314a3a9bd2cbfde9b4a",
+      "imported_git_blob_oid": "2e2b727b737b14e024a9b3e4cc67be3592dec31c"
+    },
+    {
+      "path": "crates/victory-loader/src/threads.rs",
+      "public_path": "crates/victory-loader/src/threads.rs",
+      "sha256": "ac216ed5dde889504301c2c983574d5579e40b30f73187d22ac35a7bf398b068",
+      "imported_git_blob_oid": "903aebd4cffc7e4a9a05b12f98068697a972f6f3"
+    },
+    {
+      "path": "crates/victory-loader/src/thunks.rs",
+      "public_path": "crates/victory-loader/src/thunks.rs",
+      "sha256": "26e9a8367002288d42dda2cf0d8a19a710e94da2b5f19098cd52617d8e00910e",
+      "imported_git_blob_oid": "48a799823ce5a434093272a6dadeb2f3cdb698f0"
+    },
+    {
+      "path": "crates/victory-loader/src/tls.rs",
+      "public_path": "crates/victory-loader/src/tls.rs",
+      "sha256": "8e0c0c0ac6ed74181cf1beab6d36032c2d20df0cb5ae3d7222f015e4cd1603ff",
+      "imported_git_blob_oid": "3f65dd2306d7ee146250c8a4c2388129e3000cf8"
+    },
+    {
+      "path": "crates/victory-loader/src/windows.rs",
+      "public_path": "crates/victory-loader/src/windows.rs",
+      "sha256": "6ca22d840a80b4d7e0bb6eade94b7729baf38e44731523b931c600c55d65378c",
+      "imported_git_blob_oid": "d44115fb96096ad38466b2ec7e141caadc6ce752"
+    },
+    {
+      "path": "crates/victory-loader/src/write_sites.rs",
+      "public_path": "crates/victory-loader/src/write_sites.rs",
+      "sha256": "f5848cad02c480ca24a157f1ed620365062aaf51b925482bbbacdf234fe43f73",
+      "imported_git_blob_oid": "b7566a34f9147ca67b8d7fdf72e50814cfb595f2"
+    },
+    {
+      "path": "crates/victory-loader/tests/load_probe.rs",
+      "public_path": "crates/victory-loader/tests/load_probe.rs",
+      "sha256": "5609afdd6ebe046a7331ce5648bb0bb274c40398853ee8bab25d90799828672d",
+      "imported_git_blob_oid": "cf1111bda1668869164642525a40f2145cb86c8a"
+    },
+    {
+      "path": "crates/victory-loader/tests/title_dlls.rs",
+      "public_path": "crates/victory-loader/tests/title_dlls.rs",
+      "sha256": "aa0e985800ec7d8d30476f5648a7636528c9a7184d5ba283acbdf21b2a4c37fe",
+      "imported_git_blob_oid": "49101bf8cc8832cdfe3a8f5c0f6e71429c265dc5"
+    },
+    {
+      "path": "crates/victory-pe/Cargo.toml",
+      "public_path": "crates/victory-pe/Cargo.toml",
+      "sha256": "32e889f8bb8cdd3cadce516cd457b93abd48daa8f60187b5661edb73367b2c3c",
+      "imported_git_blob_oid": "0f7c457eed8037776e8c5f2213adf7f9d5560951"
+    },
+    {
+      "path": "crates/victory-pe/src/image.rs",
+      "public_path": "crates/victory-pe/src/image.rs",
+      "sha256": "66d89f37a24f010a875f91dde5a13869926cfddee107a760938abbe3bee1b3f8",
+      "imported_git_blob_oid": "b22808bfba0ce59ab1e9d1e6110d1d0251bf4707"
+    },
+    {
+      "path": "crates/victory-pe/src/implib.rs",
+      "public_path": "crates/victory-pe/src/implib.rs",
+      "sha256": "002e0a2497b972d90e4fb685427752056a1534261483b3e3b9f4dc06d124b17c",
+      "imported_git_blob_oid": "d56c66e35f3b7033e8f7dfa279421ad9917f9a31"
+    },
+    {
+      "path": "crates/victory-pe/src/layout.rs",
+      "public_path": "crates/victory-pe/src/layout.rs",
+      "sha256": "365b33b06e34e61f668295ce3d821dfd5826fba2339607a9fdd527d0235a6fd0",
+      "imported_git_blob_oid": "3960fdbb8a0e03812065c46f463fb2a8d74fce2e"
+    },
+    {
+      "path": "crates/victory-pe/src/lib.rs",
+      "public_path": "crates/victory-pe/src/lib.rs",
+      "sha256": "5708f3a48858633dbce59f09ec7da5b1ab256dd692a39f41397a8742cd21c2ac",
+      "imported_git_blob_oid": "89cd915536e39a19363c8677dfcebc8a4f463f81"
+    },
+    {
+      "path": "crates/victory-pipeline/Cargo.toml",
+      "public_path": "crates/victory-pipeline/Cargo.toml",
+      "sha256": "eec2ac125dc2842f19086e528436e906a026821dc5c5ae2dfdf292a1913cf042",
+      "imported_git_blob_oid": "f5d5ccb338b8e7c157bdddf5206058e3588674fb"
+    },
+    {
+      "path": "crates/victory-pipeline/src/cache.rs",
+      "public_path": "crates/victory-pipeline/src/cache.rs",
+      "sha256": "d7a4487380c6630c3976143cfc98cc76d74fddc9463e92d3e2dbaa616f73b33e",
+      "imported_git_blob_oid": "9692d2935d7b4a95eac3ed39f22476c39114d8ec"
+    },
+    {
+      "path": "crates/victory-pipeline/src/lib.rs",
+      "public_path": "crates/victory-pipeline/src/lib.rs",
+      "sha256": "b87504b07e2095829ae5d667e7059e4efc88a54c9011c6946d0c51d619e324f3",
+      "imported_git_blob_oid": "c417e5c1a6142558de11ba840ab18997d331d2b2"
+    },
+    {
+      "path": "crates/victory-shader/Cargo.toml",
+      "public_path": "crates/victory-shader/Cargo.toml",
+      "sha256": "dac0f4f5bf0420c770c52e883b984eadb5d9d2cda980a0c635d77d56b5d4d714",
+      "imported_git_blob_oid": "0c03ffaaabb900ef6d6527aa1f36c60d0d22aa1c"
+    },
+    {
+      "path": "crates/victory-shader/benches/guard_runs.rs",
+      "public_path": "crates/victory-shader/benches/guard_runs.rs",
+      "sha256": "fbfca3b41bee5a653366bd08b6438f6c466f7d76bfb7bd60972c9387e39a2413",
+      "imported_git_blob_oid": "ae0149251f1b1320329c3554048c10cf74831efd"
+    },
+    {
+      "path": "crates/victory-shader/build.rs",
+      "public_path": "crates/victory-shader/build.rs",
+      "sha256": "257dfa8eca0d8d7d8cc37d9c90d88cacd73a52186da45a913653d48a72d8211f",
+      "imported_git_blob_oid": "b10212507580930db77c14d9757f942bb6b3e09c"
+    },
+    {
+      "path": "crates/victory-shader/src/bvh.rs",
+      "public_path": "crates/victory-shader/src/bvh.rs",
+      "sha256": "eda3ab7e1f596f7ed510cf81c26e67090996cd8a21014fc71ec20b0d68e71d63",
+      "imported_git_blob_oid": "3f79f8220195a1c6c406a8708d255e932fa051d1"
+    },
+    {
+      "path": "crates/victory-shader/src/dxbc.rs",
+      "public_path": "crates/victory-shader/src/dxbc.rs",
+      "sha256": "413b1cbc40544681a3d04da534648661e630c583c45d05b3ef23b60fb7e7e2cc",
+      "imported_git_blob_oid": "8d5bd73ee2c4cf30aaa62b147605f30d9cfb3484"
+    },
+    {
+      "path": "crates/victory-shader/src/dxil.rs",
+      "public_path": "crates/victory-shader/src/dxil.rs",
+      "sha256": "958d40e3cdc789f4239cefd806574e30a7de492082526bcd2ce6af5fb4987700",
+      "imported_git_blob_oid": "8c7a71ce62bc023cd7d21671754029ca76e2a106"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/bitcode.rs",
+      "public_path": "crates/victory-shader/src/emit/bitcode.rs",
+      "sha256": "6e023ff1cac230e35df87caaf1887a09b176b5bde5224ce3bbb1d1f646d86503",
+      "imported_git_blob_oid": "18e0a31d7aa28a283ae9a11df74943daca5bf7ec"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/bitcode/census.rs",
+      "public_path": "crates/victory-shader/src/emit/bitcode/census.rs",
+      "sha256": "fcc7bd24f44aedc86cec758be7045b1a503e1fd795b20d856a96a491cdb5302a",
+      "imported_git_blob_oid": "03eeccfd7bf1681fc642af57e2335d2ef3e406d8"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/bitcode/opt.rs",
+      "public_path": "crates/victory-shader/src/emit/bitcode/opt.rs",
+      "sha256": "f0e83397968287da9ba3278587b5087271e502c07ba1be9e86bd76fc54d6be6d",
+      "imported_git_blob_oid": "d3ce5cd3ad44b09528379de542d8b73a5fc9749d"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/container.rs",
+      "public_path": "crates/victory-shader/src/emit/container.rs",
+      "sha256": "4757e29846daf7d3931f138e3be28cd626e10f623c5debf452d22516f3aedc4f",
+      "imported_git_blob_oid": "9ed2b78bd017f5c6243fc9561b2ea152b216ab99"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/cube_lod_tests.rs",
+      "public_path": "crates/victory-shader/src/emit/cube_lod_tests.rs",
+      "sha256": "ec6d07ede7607cd55568afc7275487e08faa523b7dc957e02c10445f33cec31e",
+      "imported_git_blob_oid": "96c79a3878b38bf2058be32f7d7712123b7ec163"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/diff_tests.rs",
+      "public_path": "crates/victory-shader/src/emit/diff_tests.rs",
+      "sha256": "d2bcb63b6aa3fca8113e9cc28e1fc017d24876db8ad602ce0d99e79e78d00fae",
+      "imported_git_blob_oid": "8d097007843cf633aafe3ff15590a2a92bbef1b4"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/gather_tests.rs",
+      "public_path": "crates/victory-shader/src/emit/gather_tests.rs",
+      "sha256": "ffc69efbc27047bf35ebd707bc6a2d2d79291e75d194cd33778b941a85eebe93",
+      "imported_git_blob_oid": "311077266d24884b467db0738cf4f6463cdac5f7"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/halves.rs",
+      "public_path": "crates/victory-shader/src/emit/halves.rs",
+      "sha256": "f1d3fe8c35e9b836b4811c15997702223b28531248d06321fe757cffca0e748c",
+      "imported_git_blob_oid": "adf296975be8a9511316a94759dfae4739458bfe"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/host.rs",
+      "public_path": "crates/victory-shader/src/emit/host.rs",
+      "sha256": "a30f9f9091cf100a003ecb025944f1b7a5866a74eee08199be2baab4e5b6dbb7",
+      "imported_git_blob_oid": "3fbc2b9bb6de6e1662190e41bd629f6cbd2a40e4"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/intersect.rs",
+      "public_path": "crates/victory-shader/src/emit/intersect.rs",
+      "sha256": "d1fd3958a32eb9b4bc3a7af03729275d0e9acb9aab611c5d108f9e0d2266f35b",
+      "imported_git_blob_oid": "8eff8638ba23847e78ce17750720a8c1eecf3c00"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/intersect_tests.rs",
+      "public_path": "crates/victory-shader/src/emit/intersect_tests.rs",
+      "sha256": "0c124fbf0de9aebc48229bf26c1d1a5aab72a5b52aafa525c812ae5925055a1c",
+      "imported_git_blob_oid": "91143f6457cf1c598fb2c16a57a02f8da35be989"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/lod_tests.rs",
+      "public_path": "crates/victory-shader/src/emit/lod_tests.rs",
+      "sha256": "82c82801a0acd6855ebbf36af9ab43054b74f682da3d40434af7f9dcc23eab9a",
+      "imported_git_blob_oid": "24d0caf152c2eb29abf13ed8c4d6025e637bccb3"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/lower.rs",
+      "public_path": "crates/victory-shader/src/emit/lower.rs",
+      "sha256": "adea922d117fe2babe87f116a056f2fc3cc092b81e567ae9247c23481848485f",
+      "imported_git_blob_oid": "df5e428e42d8c4df03317cdbaaf4058e5075877c"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/mod.rs",
+      "public_path": "crates/victory-shader/src/emit/mod.rs",
+      "sha256": "65996a3dc4274c67f2efc38e2d0546704c1439344d392abbcbabde56e8c6ca5c",
+      "imported_git_blob_oid": "da1dd71cd8bd018bbe8cf98bc1ca5949e88ff515"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/own_bits.rs",
+      "public_path": "crates/victory-shader/src/emit/own_bits.rs",
+      "sha256": "bb6d947a211292f190924f7f25f54b35924be4f40813e5bc909ea9c1e61f6fe4",
+      "imported_git_blob_oid": "64aaba8f5602bbd595432e7ab8f62bd1d9391891"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/permlane_tests.rs",
+      "public_path": "crates/victory-shader/src/emit/permlane_tests.rs",
+      "sha256": "acfcfd29ff85fcceddf104f6c30059cb2083bf842d3a3ea220d2516448dc21d8",
+      "imported_git_blob_oid": "a72b559d9f5543ff0a90559fbc4ecbabeb8dc8de"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/probe_tests.rs",
+      "public_path": "crates/victory-shader/src/emit/probe_tests.rs",
+      "sha256": "865dd6c6c4b5fc4c0c0e2d3b9ff502045b18db7fcc853fa893cfd1c20975eaea",
+      "imported_git_blob_oid": "c12009dd49f314717c7e9eac9e6ff24967e6012c"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/quad_read_tests.rs",
+      "public_path": "crates/victory-shader/src/emit/quad_read_tests.rs",
+      "sha256": "44c643d0ead9bd842ecf7c0c5979aef179882dfa7ca88652ff8262638e092533",
+      "imported_git_blob_oid": "0537e2a06fe936db8fb8d82e1744f790996f9ee3"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/rect.rs",
+      "public_path": "crates/victory-shader/src/emit/rect.rs",
+      "sha256": "e75d07244e61f4551c02e1bafcdb7963a03365e50bdbc05c3991d399ec13c5fa",
+      "imported_git_blob_oid": "ba2f4b9a05041677a03c58c2c7eca7937447c406"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/reference_test_hosts.rs",
+      "public_path": "crates/victory-shader/src/emit/reference_test_hosts.rs",
+      "sha256": "2c77389960e4d406fc41e385057fe448465ba8a9eb014c1602cfc283afb23f58",
+      "imported_git_blob_oid": "b128851ad0ef2e5c95da1482b00757596b174f26"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/sampler.rs",
+      "public_path": "crates/victory-shader/src/emit/sampler.rs",
+      "sha256": "c3c2ecb7e5d9aaf8d876c3bfdc28edd352d380076a6b90193058084f882f3838",
+      "imported_git_blob_oid": "ca010e593d55f5fed31cfbe76c192744ab4fa8e3"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/shader.rs",
+      "public_path": "crates/victory-shader/src/emit/shader.rs",
+      "sha256": "5b0805a25e4fe183ff886b72296ab540527abaaff69ca5113588429591c29a89",
+      "imported_git_blob_oid": "1f6585fd9cfc37676968883360d55116b143004c"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/size_tests.rs",
+      "public_path": "crates/victory-shader/src/emit/size_tests.rs",
+      "sha256": "3f6c6ce20d3a0399e06ccaa82cf86b52a4a62d1e0ec67d1bc651652196e4a449",
+      "imported_git_blob_oid": "391e48dfcb74a92488bb1ee522108f9095849780"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/threading.rs",
+      "public_path": "crates/victory-shader/src/emit/threading.rs",
+      "sha256": "2432eb8c9de3683d16c12a156e5d6cb39d349011c7b8d90e1bf1b0a3fcbba384",
+      "imported_git_blob_oid": "01bd4febafaf9bcdcab831da0821ce4e16a68dfb"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/validator.rs",
+      "public_path": "crates/victory-shader/src/emit/validator.rs",
+      "sha256": "91fb47d57af8cb4c9f4e7b5acf8ae8e22f2877b20767dd95a1cfed4d7fab05cc",
+      "imported_git_blob_oid": "32171c748b2c129a1b4f35b0a33580cfc88ed793"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/valu_tests.rs",
+      "public_path": "crates/victory-shader/src/emit/valu_tests.rs",
+      "sha256": "16806e530de11499603d6470b1897b20d522d1c108988bf9ba1db44a180dc078",
+      "imported_git_blob_oid": "a8aba4a84e63e82dd16ed44a79eb06dbababf457"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/waterfall_tests.rs",
+      "public_path": "crates/victory-shader/src/emit/waterfall_tests.rs",
+      "sha256": "e9ac97e1c3d6d8ed23c380fcf1f965e410ee592e1a737f23771dadcb12a6241b",
+      "imported_git_blob_oid": "b25f684e94fc1f2c62d65d6b6fed10131bc8b86c"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/wave.rs",
+      "public_path": "crates/victory-shader/src/emit/wave.rs",
+      "sha256": "8e1b8e1e7d78ce1af163cd9ba26d6a854e87744b7d3a63bfd2ada5f4545a40a5",
+      "imported_git_blob_oid": "56f981bde7bddc25bf32abf51f82f4c9b82b272b"
+    },
+    {
+      "path": "crates/victory-shader/src/emit/wave64_tests.rs",
+      "public_path": "crates/victory-shader/src/emit/wave64_tests.rs",
+      "sha256": "7ae5434c8edec51149d4e7ff3a9b18a22f84ecc32e201e1757d85be78316d196",
+      "imported_git_blob_oid": "7767834b9102fcc5541d80697313f6378da4650f"
+    },
+    {
+      "path": "crates/victory-shader/src/gfx10/fields.rs",
+      "public_path": "crates/victory-shader/src/gfx10/fields.rs",
+      "sha256": "55495572f662e620646f4ad1eb40f095061885f679954ba35b11c9fdabd9b979",
+      "imported_git_blob_oid": "bcc0dd3e36eba7849f5d3ade38c684491e57cf1a"
+    },
+    {
+      "path": "crates/victory-shader/src/gfx10/mod.rs",
+      "public_path": "crates/victory-shader/src/gfx10/mod.rs",
+      "sha256": "1c38b8820cf244ed44a63dd0ac9fe3acd6bd467e1de473d77483a9f6f8198e32",
+      "imported_git_blob_oid": "719b346ff131dcd7b30d25a29e7ce5edb61c4122"
+    },
+    {
+      "path": "crates/victory-shader/src/gfx10/opcodes.rs",
+      "public_path": "crates/victory-shader/src/gfx10/opcodes.rs",
+      "sha256": "1ee1228584a611b26cae949efb248fe00fd5e835a550353cc1d33c2f7c262acc",
+      "imported_git_blob_oid": "d1ba275aac7d832ca2e2feefe5a3f671f6c797b7"
+    },
+    {
+      "path": "crates/victory-shader/src/gfx10/sp3.rs",
+      "public_path": "crates/victory-shader/src/gfx10/sp3.rs",
+      "sha256": "b3d2978fe3da9aff4fafe121e4a15b4942c6e4cddef7ae851b4c7f1755c22238",
+      "imported_git_blob_oid": "6f0795f12e2c52ceb96e71796754616e2f3b1213"
+    },
+    {
+      "path": "crates/victory-shader/src/io.rs",
+      "public_path": "crates/victory-shader/src/io.rs",
+      "sha256": "41a52dc647a7b9e8e2540a998fbe916348dea0c78a3b478ef5dff85b664987ce",
+      "imported_git_blob_oid": "ba53eb0591d04fbf7bea9a77421d7beaef88d1e7"
+    },
+    {
+      "path": "crates/victory-shader/src/ir.rs",
+      "public_path": "crates/victory-shader/src/ir.rs",
+      "sha256": "1e3a882e91c21ab24bce1abc8ec1638d90f8a9f282cd8bd4538ff636ba07789d",
+      "imported_git_blob_oid": "15a533a6e64770aa74400e70fb5ec399f999d24a"
+    },
+    {
+      "path": "crates/victory-shader/src/lib.rs",
+      "public_path": "crates/victory-shader/src/lib.rs",
+      "sha256": "f73c7168fc4e22679f6b33fb17c948c178995eeab35b98677e459bb42cd82181",
+      "imported_git_blob_oid": "30b195262ecc61a3bf8372c956f5269f1c7045f7"
+    },
+    {
+      "path": "crates/victory-shader/src/native.rs",
+      "public_path": "crates/victory-shader/src/native.rs",
+      "sha256": "16db605d769d5c02c6f39a3cd6b3520bd03b2b42899c8b156deb786296f481be",
+      "imported_git_blob_oid": "0dee3613491c859f1ad677b3b0e4ef59341bb032"
+    },
+    {
+      "path": "crates/victory-shader/src/resource.rs",
+      "public_path": "crates/victory-shader/src/resource.rs",
+      "sha256": "f4c15bd579c061d6dd10afb9b463779a37c31fc3008543747a80985f29d66b24",
+      "imported_git_blob_oid": "f3631dfe1e4ba1dcb90ed9a921f736f28a36f01d"
+    },
+    {
+      "path": "crates/victory-shader/src/spill.rs",
+      "public_path": "crates/victory-shader/src/spill.rs",
+      "sha256": "1ade618eaa227b893a723ffc14622a8782daa99c1dcb27a7d18830b83cade5c1",
+      "imported_git_blob_oid": "a0feb6aeb38795a4218a137505b2842a7172569d"
+    },
+    {
+      "path": "crates/victory-shader/src/structure.rs",
+      "public_path": "crates/victory-shader/src/structure.rs",
+      "sha256": "1fac153d7414e3a410b8608542246eb9227c4fa081aa874cfa4ccec969e4c13d",
+      "imported_git_blob_oid": "719805d84a9ded2a488cdaea5ba9b7496f2e8d19"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "public_path": "docs/BENCHMARKS.md",
+      "sha256": "de8970ea4eb0ee12809476413e153ed893926cb8dc437bc063446ef4cf156dfd",
+      "imported_git_blob_oid": "8a1acd0bfa90314e0019aea2d577f6fd1d666370"
+    },
+    {
+      "path": "docs/README-fxceless.md",
+      "public_path": "docs/README-fxceless.md",
+      "sha256": "ea8becc9d7fd8c9c63c720639c436c457e514a8927b38f55ece7728d860c8626",
+      "imported_git_blob_oid": "44885da0fad46fd0302280843340a172d68827c7"
+    },
+    {
+      "path": "docs/architecture.md",
+      "public_path": "docs/architecture.md",
+      "sha256": "01f1f107d3e73f01374ad2b3046cda946e21a95674820ca12d5022c4b7b39e60",
+      "imported_git_blob_oid": "12a69549b482ae786e9159fe6942027e1599fabe"
+    },
+    {
+      "path": "docs/asset-policy.md",
+      "public_path": "docs/asset-policy.md",
+      "sha256": "e036456f77ab12ed4d334d16c9019ee66f5f7843b82b607732126ade96e3c862",
+      "imported_git_blob_oid": "e895aade40fa26890ac1c80aee6727530a779ec1"
+    },
+    {
+      "path": "docs/benchmarks-4060-laptop-8gb.md",
+      "public_path": "docs/benchmarks-4060-laptop-8gb.md",
+      "sha256": "104871f9520a6b96af3f16dcf0c95e78d43e4f4f073fa1372a1d710255c7ba68",
+      "imported_git_blob_oid": "e965202b89c32952f467384b7497ac0694b496ff"
+    },
+    {
+      "path": "docs/ci.md",
+      "public_path": "docs/ci.md",
+      "sha256": "6e35b08c36b317c306b30b629d3e224926e6748a1d1f158ae7c206e8a62140a4",
+      "imported_git_blob_oid": "0173aec5a8714960d91f3769557d6269d1129b99"
+    },
+    {
+      "path": "docs/findings.md",
+      "public_path": "docs/findings.md",
+      "sha256": "b76952d39e773124b884f483683825130f13dc209a08a15f9a28a2c794960476",
+      "imported_git_blob_oid": "a21dc4ad7ec50e1ba6d5b7ba3af855db2dc91d7a"
+    },
+    {
+      "path": "docs/fork-ray-tracing.md",
+      "public_path": "docs/fork-ray-tracing.md",
+      "sha256": "cb79c38655871b9bcbb46c7acae9a7ad660c3fa4b97abfbe2ecbad385d4c8f7d",
+      "imported_git_blob_oid": "bbca8717c66ad7d28da6ac2f272f222403908d89"
+    },
+    {
+      "path": "docs/img/fps-prisao-async.svg",
+      "public_path": "docs/img/fps-prisao-async.svg",
+      "sha256": "11e0dfac686f05601249886bf775e42a509d6f0b7f759afb940580a5aa31fccf",
+      "imported_git_blob_oid": "6576bca907206db65afcf08abf659b457f77d1e7"
+    },
+    {
+      "path": "docs/img/fps-prisao-main.svg",
+      "public_path": "docs/img/fps-prisao-main.svg",
+      "sha256": "b4076a471824684ce99306b476a3ca09c7e072b6d33421cce72b14ebfe87cfce",
+      "imported_git_blob_oid": "f94c9a1c2494a722d8387a19c839ea2ad08a02ee"
+    },
+    {
+      "path": "docs/replay.md",
+      "public_path": "docs/replay.md",
+      "sha256": "47c83acc77ba09d2872af5ed448f90beafe9ff4926becfefff2f3f80fb8cd2a9",
+      "imported_git_blob_oid": "11c01d65f397753e6231603116efc853871cf78a"
+    },
+    {
+      "path": "rust-toolchain.toml",
+      "public_path": "rust-toolchain.toml",
+      "sha256": "8acc19cc0cfc3ea88541de758d7f1a877c282d656174373c35d96dbd0dacd77c",
+      "imported_git_blob_oid": "080921b01e3424fe578ea90aaea25d16c70af919"
+    },
+    {
+      "path": "rustfmt.toml",
+      "public_path": "rustfmt.toml",
+      "sha256": "450b6d2991f1516233ff1d17723ef182920ba47b51b8c07713f648f9cdd047d2",
+      "imported_git_blob_oid": "8d1691c59ec3a8442ab9b1df3090a2a505e1f72e"
+    },
+    {
+      "path": "scripts/bc-png.mjs",
+      "public_path": "scripts/bc-png.mjs",
+      "sha256": "485e13376b0cad4069c302f3d4ca13b298c7f2874d495c69656201aa6f4b788a",
+      "imported_git_blob_oid": "a38d56f7aeb90fe85f229c2fecdbb50165c5a3a9"
+    },
+    {
+      "path": "scripts/play.ps1",
+      "public_path": "scripts/play.ps1",
+      "sha256": "5d92193d186dc5ca5b1c482220d370c59ad9466cfbee8f36bd756e04631c7e4f",
+      "imported_git_blob_oid": "88e3d29275de7d026e0033e2e48cd14fdcf258fb"
+    },
+    {
+      "path": "tests/fixtures/hle-probe/Cargo.lock",
+      "public_path": "tests/fixtures/hle-probe/Cargo.lock",
+      "sha256": "2d87ca14929b3cf85f145055ba9b748eb4ca1ed433295496d8aeb5b79233b139",
+      "imported_git_blob_oid": "354c81d8f1c395ff66a0538729d21399e3306671"
+    },
+    {
+      "path": "tests/fixtures/hle-probe/Cargo.toml",
+      "public_path": "tests/fixtures/hle-probe/Cargo.toml",
+      "sha256": "4d158948f66acb5710cfbd7ed817b47a71eb1f0c042b093ba43dfaba83bff133",
+      "imported_git_blob_oid": "6c7f87b22102bee1c7895465fadb18426bcce2c9"
+    },
+    {
+      "path": "tests/fixtures/hle-probe/build.rs",
+      "public_path": "tests/fixtures/hle-probe/build.rs",
+      "sha256": "c9a86019187489643d61f6f9d4350cc8d6e191c5c113e7f60d19a134908b3478",
+      "imported_git_blob_oid": "45ab457ed05885bb4e07afd182c0b1b108cf33c6"
+    },
+    {
+      "path": "tests/fixtures/hle-probe/src/lib.rs",
+      "public_path": "tests/fixtures/hle-probe/src/lib.rs",
+      "sha256": "de2d6eef5cc8facaa979e01247c43cb7cc29309c53ac1d62583c646c740f9d1b",
+      "imported_git_blob_oid": "1eca794ce381242c400aa966da4a57192c1df74e"
+    },
+    {
+      "path": "victory.example.toml",
+      "public_path": "victory.example.toml",
+      "sha256": "359fb1233eacdb60e94922b1560365a434c4e31329196ecd822c0cf2072448e8",
+      "imported_git_blob_oid": "6aa1afe4662ba8ca2e6c011097de75b23b592b9e"
+    },
+    {
+      "path": "xtask/Cargo.toml",
+      "public_path": "xtask/Cargo.toml",
+      "sha256": "cde8dafe9f6383b1a84b93a4ca9ffa73f00a9f7ba5b4d83b5804d78cc3f2da76",
+      "imported_git_blob_oid": "5f496f04c750dda79b7fd5b16b07a2bb79dc83d9"
+    },
+    {
+      "path": "xtask/src/doc_links.rs",
+      "public_path": "xtask/src/doc_links.rs",
+      "sha256": "0cdeeadf322ad2b9ab2309d6ecf0554b9e77a3272a94ab24f7c0d039177fdacd",
+      "imported_git_blob_oid": "6bd2511f32f61d0598eca256b740b165785e818c"
+    },
+    {
+      "path": "xtask/src/english.rs",
+      "public_path": "xtask/src/english.rs",
+      "sha256": "c366bbce7e715b542e71595eebb4abcbf703e3589ee8e845d9cf55ee9aa069c2",
+      "imported_git_blob_oid": "03c365c182ca7f6774f7f0d5ad04d05e8db93794"
+    },
+    {
+      "path": "xtask/src/main.rs",
+      "public_path": "xtask/src/main.rs",
+      "sha256": "a175a008ff5bdba2c50ee6365e1600e00e6d794dda4b66919bdd89a601afb38b",
+      "imported_git_blob_oid": "042bc000348888ffebfcb1887e07bf1697e28ddc"
+    },
+    {
+      "path": "xtask/src/manifests.rs",
+      "public_path": "xtask/src/manifests.rs",
+      "sha256": "b7dc59f11634bd8fca7deef799e543bdb5789fc883cc90fd923ae45126ff7b16",
+      "imported_git_blob_oid": "3b1802b6e7794c5f1be7030d1ad70761c0bd1c21"
+    },
+    {
+      "path": "xtask/src/policy.rs",
+      "public_path": "xtask/src/policy.rs",
+      "sha256": "695b4d5a5e04f575cd0bc02badf456c9b7502fe17a45d90cd976bb1a093f98f5",
+      "imported_git_blob_oid": "c26f99f817858985655a162dcc5293de36f77394"
+    },
+    {
+      "path": "xtask/src/rules.rs",
+      "public_path": "xtask/src/rules.rs",
+      "sha256": "9dc6b89d5f243409e7259ee9fdda9979effae7a1e848522969872b0ee30b83e8",
+      "imported_git_blob_oid": "c18e0cc041b5f4052c883295b5397f2d949740df"
+    },
+    {
+      "path": "xtask/src/rust_text.rs",
+      "public_path": "xtask/src/rust_text.rs",
+      "sha256": "0d6478bd3b404ac9cd8f175ffa067916bea27e4b2d181e0c7d0f2e56a06f9fae",
+      "imported_git_blob_oid": "d5a3acee7ff9e10b58cd741a25f7084c1d7b8b5c"
+    },
+    {
+      "path": "xtask/src/switches.rs",
+      "public_path": "xtask/src/switches.rs",
+      "sha256": "015112dbf83aaeb04bd81806076d56f69c7ce9bbdd5f87e5c5fe23e51ef250ff",
+      "imported_git_blob_oid": "fa5609ee45cd1a9ef49115bcfcdadd15117de993"
+    }
+  ],
+  "executable_sha256": "153313e2b1b1a6e17fb412d5a9684bbc111c994d6918e48ee0b3d5ce505b052f",
+  "title_assets_included": false,
+  "game_dumps_included": false,
+  "original_readme": "UPSTREAM.md",
+  "upstream": "https://github.com/edsuuu/VI-BR-PORT",
+  "upstream_base": "94e5841537daed4596fa7126cbda714fe550925b",
+  "limitations": [
+    "Media, launchers and repository presentation are added separately.",
+    "The upstream format-table licence exception is preserved in docs/asset-policy.md."
+  ],
+  "hash_scope": "SHA-256 records the original imported worktree bytes; Git blob IDs identify canonical imported content before checkout line-ending conversion.",
+  "compiled_source_and_manifests_match_tested_snapshot": true,
+  "compiled_input_files_checked": 255
+}

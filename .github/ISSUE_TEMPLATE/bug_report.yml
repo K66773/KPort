@@ -1,0 +1,29 @@
+name: Bug or graphics problem
+description: Report a repeatable KPort preview issue.
+body:
+  - type: input
+    id: release
+    attributes:
+      label: KPort release or source revision
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware and Windows version
+      description: GPU, VRAM, driver, CPU and system RAM.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Scene and reproduction steps
+      description: Include what happened and what you expected. State custom settings and whether shaders were already warm.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log excerpt
+      description: Remove personal paths. Keep game files, saves, dumps and extracted shaders private.
+      render: text

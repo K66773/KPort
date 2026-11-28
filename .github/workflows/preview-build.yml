@@ -1,0 +1,22 @@
+name: Manual Windows build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install the pinned Rust toolchain
+        run: rustup toolchain install 1.98.1 --profile minimal --target x86_64-pc-windows-msvc
+      - name: Check source asset policy
+        run: cargo +1.98.1 run -p xtask --locked -- policy
+      - name: Build the diagnostics preview
+        run: cargo +1.98.1 build -p victory --features diagnostics --profile diag --locked -j 1
+      - name: Explain coverage
+        run: Write-Output 'Compilation only. Native NVIDIA execution and game performance require separate local checks.'

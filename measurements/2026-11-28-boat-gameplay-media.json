@@ -1,0 +1,55 @@
+{
+  "product": "KPort",
+  "runtime_source_revision": "aa89da26fc2afd3074e0fffe2840f7e7850703bb",
+  "runtime_sha256": "36a9cd0557ff8b7ebf0ce52d9c057a0722e34b9b6d4527c87b041cf50a749749",
+  "source_recording_sha256": "9d75d8c365b6a645780082b67b8c6763f2d8e3ae1d1b2ebf49d5bd8b3baa7dba",
+  "source_recording_seconds": 18,
+  "source_selection_seconds": [
+    4.5,
+    11.5
+  ],
+  "actual_duration_seconds": 6.966992,
+  "captured_frames": 179,
+  "capture_resolution": [
+    1818,
+    992
+  ],
+  "internal_resolution": [
+    1280,
+    720
+  ],
+  "composed_output": [
+    3840,
+    2160
+  ],
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "clip_sha256": "a8ab6aa7e248fbd7f100ec1de7c9db116c2c09f041f671a994d7ed18957183d9",
+  "clip_bytes": 4442468,
+  "continuous_excerpt": true,
+  "source_timestamps_preserved_within_ms": 1,
+  "largest_capture_interval_ms": 66.66700000000026,
+  "capture_rate_is_not_game_fps": true,
+  "motion_interpolation": false,
+  "speed_changed": false,
+  "frame_insertion": false,
+  "all_frames_decoded": true,
+  "dlss": false,
+  "frame_generation": false,
+  "raytracing": false,
+  "process_ram_cap": false,
+  "original_indirect_light_replaced": true,
+  "known_white_water_visible": true,
+  "stable_30_verified": false,
+  "source_same_as_download": false,
+  "download_version": "v0.1.0-preview.1",
+  "recording_is_fps_benchmark": false,
+  "visually_reviewed": true,
+  "one_second_images_reviewed": 7,
+  "observed": "Continuous open-water boat travel; no wall segment or bank landing in the selected excerpt.",
+  "desktop_or_other_application_visible": false,
+  "date": "2026-11-28",
+  "author": "66773",
+  "media_url": "https://github.com/user-attachments/assets/a71b87ea-b1f7-4b29-bbc2-a5176c52328b",
+  "media_record": "https://github.com/K66773/KPort/issues/2#issuecomment-7242390784"
+}

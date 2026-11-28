@@ -45,9 +45,9 @@ The download remains **v0.1.0-preview.1**, runtime **`225d1586`**. The newer 29.
 
 ## See it running
 
-https://github.com/user-attachments/assets/055c94f0-8779-4e50-af19-b6644177e4ec
+https://github.com/user-attachments/assets/a71b87ea-b1f7-4b29-bbc2-a5176c52328b
 
-This existing 25-second recording shows **v0.1.0-preview.1** in real time, without interpolation or speed changes. The scene renders at 1920 × 1080; the captured window client is 1818 × 992. The recording's frame rate is not the rendered game FPS. [Recording details](measurements/2026-11-28-preview-release.json) · [Download video](https://github.com/K66773/KPort/releases/download/v0.1.0-preview.1/KPort-prison-preview.mp4)
+A selected seven-second continuous boat ride from **unreleased validation build `aa89da26`**, at **1280 x 720 internal rendering / 3840 x 2160 composite**. Only the 1818 x 992 KPort window is recorded. The excerpt preserves original timing, without interpolation or speed changes. White water and other graphics defects remain. **The recording is not an FPS benchmark**, and it is not the downloadable preview. [Capture details](measurements/2026-11-28-boat-gameplay-media.json) · [Earlier native-1080p preview.1 recording](https://github.com/K66773/KPort/releases/download/v0.1.0-preview.1/KPort-prison-preview.mp4)
 
 ## Measured performance
 

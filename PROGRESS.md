@@ -36,7 +36,7 @@ The saved later checkpoint was then reloaded successfully. A capture-free, input
 
 RTX 5070 Ti 16 GB, Core Ultra 7 265K, 32 GB system RAM, Windows 11 Pro. This is a shared PC; background activity and cache state can affect comparisons. The long observation reached 21.3 GiB resident memory and about 704 MiB system-available RAM at its lowest; this does not establish a memory leak.
 
-The public download remains v0.1.0-preview.1, runtime `225d1586`, with corresponding source and notices. Newer validation executables and their results are identified separately and have not replaced that release. The existing embedded video demonstrates preview.1, not the newer candidate.
+The public download remains v0.1.0-preview.1, runtime `225d1586`, with corresponding source and notices. Newer validation executables and their results are identified separately and have not replaced that release. The embedded seven-second gameplay excerpt shows the newer `aa89da26` validation build at internal 720p. The earlier native-1080p preview.1 recording remains available with the release. Neither video is an FPS benchmark.
 
 ## Next milestones
 

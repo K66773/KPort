@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-28",
+  "author": "66773",
+  "product": "KPort",
+  "parent_oracle_revision": "0e348c361f66b65a36009fd76ad294345e650b09",
+  "fixed_revision": "050d912b869479c4c9201729b65aea8838364c92",
+  "reproduced_defect": "With CARD_COMPARE_EVERY=30, a cold GPU output remained zero in CPU memory after settle_for_fence returned.",
+  "prior_policy_results": {
+    "full": {
+      "exit_code": 0,
+      "passed": true,
+      "stale_write_assertion": false,
+      "vendor_verified": true,
+      "every": 0,
+      "hot": 0
+    },
+    "delayed": {
+      "exit_code": 101,
+      "passed": false,
+      "stale_write_assertion": true,
+      "vendor_verified": true,
+      "every": 30,
+      "hot": 0
+    },
+    "fence_deferred": {
+      "exit_code": 0,
+      "passed": true,
+      "stale_write_assertion": false,
+      "vendor_verified": true,
+      "every": 0,
+      "hot": 4
+    }
+  },
+  "fixed_policy_results": {
+    "full": {
+      "passed": true,
+      "immediate_writes_verified": 12,
+      "every": 0,
+      "hot": 0,
+      "log_sha256": "d24836ff75e5d561ed9eb3677e826a884dab8c5364d27ef9f4635737970091d6"
+    },
+    "hot4": {
+      "passed": true,
+      "immediate_writes_verified": 12,
+      "every": 0,
+      "hot": 4,
+      "log_sha256": "06440ed2d8878501b4925e9cc4b485b0aa1406f74fa93fa4d34629ce06d392e8"
+    },
+    "legacy30-hot0": {
+      "passed": true,
+      "immediate_writes_verified": 12,
+      "every": 30,
+      "hot": 0,
+      "log_sha256": "125f5234771a1ddee46c75f2632d51f8939e1e365954a9e7326a85ba4da6d4ad"
+    },
+    "legacy30-unset": {
+      "passed": true,
+      "immediate_writes_verified": 12,
+      "every": 30,
+      "hot": null,
+      "log_sha256": "125f5234771a1ddee46c75f2632d51f8939e1e365954a9e7326a85ba4da6d4ad"
+    },
+    "legacy30-hot4-priority": {
+      "passed": true,
+      "immediate_writes_verified": 12,
+      "every": 30,
+      "hot": 4,
+      "log_sha256": "0f7b0acb2d755fe18f8c4b07e925d00945db64ae3c4e15333911ff41b985fdf7"
+    }
+  },
+  "mandatory_nvidia_immediate_write_checks": 60,
+  "mixed_cpu_gpu_ownership_rounds": 40,
+  "scheduling_models": "test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 473 filtered out; finished in 0.06s",
+  "fix": "Route legacy EVERY profiles through the existing owed-range and cover-fence scheduler. A positive HOT takes priority; explicitly setting HOT=0 no longer bypasses the legacy migration. Default full comparisons remain unchanged.",
+  "limits": [
+    "The GPU oracle writes through the renderer shadow/relay path with GPU buffer copies as the writer.",
+    "It does not dispatch complete title shaders or prove game-wide synchronization.",
+    "The guest crash, face-material and water defects are not causally attributed to this policy.",
+    "Game-side source-fix validation is pending. No FPS gain or stable 30 FPS claim."
+  ],
+  "native_controls": [
+    {
+      "profile": "full comparisons, EVERY=0/HOT=0",
+      "fps": 18.771,
+      "seconds": 70,
+      "presents": 1314,
+      "raw": {
+        "full_intervals": 1313,
+        "full_interval_seconds": 69.9506,
+        "fps_from_full_intervals": 18.77,
+        "p50_ms": 39.392,
+        "p95_ms": 114.741,
+        "p99_ms": 245.924,
+        "max_ms": 916.412,
+        "above_150ms": 48,
+        "above_300ms": 10,
+        "above_1000ms": 0
+      },
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "dlss": false,
+      "frame_generation": false,
+      "raytracing": false,
+      "gpu_timestamp_instrumentation": true,
+      "process_ram_cap": false,
+      "planned_end": true,
+      "median_draws_per_frame": 5519.0
+    },
+    {
+      "profile": "covered deferred comparisons, EVERY=0/HOT=4",
+      "fps": 17.743,
+      "seconds": 70,
+      "presents": 1242,
+      "raw": {
+        "full_intervals": 1241,
+        "full_interval_seconds": 69.9338,
+        "fps_from_full_intervals": 17.745,
+        "p50_ms": 36.526,
+        "p95_ms": 141.039,
+        "p99_ms": 527.56,
+        "max_ms": 1238.702,
+        "above_150ms": 57,
+        "above_300ms": 20,
+        "above_1000ms": 3
+      },
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "dlss": false,
+      "frame_generation": false,
+      "raytracing": false,
+      "gpu_timestamp_instrumentation": true,
+      "process_ram_cap": false,
+      "planned_end": true,
+      "median_draws_per_frame": 4075.0
+    }
+  ],
+  "causal_performance_gain_verified": false,
+  "hot4_adopted_as_performance_fix": false,
+  "invalid_uninstrumented_run": {
+    "valid_fps": false,
+    "exit_code": "0xc0000005",
+    "reason": "Guest-image access violation before the complete benchmark window.",
+    "cause_verified": false,
+    "source_shader_candidate_used": false
+  },
+  "known_open_defects": [
+    "intermittent facial and light artifacts",
+    "pale/white water",
+    "some missing native wave64 pipeline support",
+    "long frame-time outliers"
+  ],
+  "images_dumps_saves_or_assets_published": false,
+  "stable_30_verified": false,
+  "promoted": false
+}

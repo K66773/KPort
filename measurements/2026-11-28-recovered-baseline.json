@@ -405,10 +405,5 @@
     "The original delayed-comparison setting has a known cold-output visibility defect and is retained only as a diagnostic control.",
     "The fast profile replaces indirect lighting; all-original shader and lighting correctness is not verified.",
     "Direct sunlight can hide the face fault. Intermittent colored tiles on faces and arms remain reported."
-  ],
-  "priority": [
-    "Clean faces and stable 30 rendered FPS at 720p, preserving the good hair and sun result",
-    "Same texture quality at native 1080p and stable 30 rendered FPS",
-    "Actual GPU ray tracing, corrected and stabilized"
   ]
 }

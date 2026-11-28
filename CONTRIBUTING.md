@@ -2,7 +2,7 @@
 
 Keep changes focused and explain the concrete problem, resulting behavior and validation. Include the base revision, settings, resolution, scene and hardware for performance reports.
 
-Follow the [change acceptance rule](docs/REGRESSION_POLICY.md). A face improvement is insufficient if other graphics, performance, startup, stability or resource behavior regress. Incomplete comparisons remain isolated rather than promoted.
+Changes must preserve overall image correctness, frame delivery, startup, stability and resource behavior. Provide comparable scene and hardware evidence for the improvement and relevant regression checks.
 
 Count rendered frames over a declared interval. Distinguish internal render size from output size, and state DLSS, frame generation, ray tracing and lighting-replacement settings. Separate cold shader preparation from warmed gameplay. A higher average alone does not prove better frame delivery or correctness.
 

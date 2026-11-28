@@ -143,3 +143,9 @@ This is a verified synchronization regression and a tested source correction, **
 I also completed native 1080p controls without changing the executable: full comparisons averaged **18.77 FPS over 70 seconds**, p95 **114.7 ms**, longest frame **916.4 ms**. The fence-covered `HOT=4` comparison averaged **17.74 FPS**, p95 **141.0 ms**, longest frame **1,238.7 ms**. Both completed the route and planned stop. Their camera/NPC state and draw workloads differ, so I do not claim causal speed differences. I am not adopting `HOT=4` as a performance improvement. A separate timestamp-disabled attempt crashed before its full measurement window, so it has no valid FPS result.
 
 The face, lighting and water defects remain open. My best older 29.2 FPS result still uses internal 720p, and stable native 30 FPS has not been achieved. [Results and test scope](measurements/2026-11-28-copyback-fence-contract.json)
+
+## 2026-11-28 · Correction: render resolution and original lighting are separate
+
+I audited the actual settings of my best 720p, endurance and recent 1080p cases. They enable an ambient stand-in that replaces indirect light; the fast profile also adds custom outside, key and air lighting. My earlier descriptions omitted this material qualification. The recorded FPS values remain the observed values, but **native 1080p means render resolution, not fully native graphics**. The older 18.06 FPS profile also explicitly skipped pipelines. I have corrected the front-page description and preserved the raw runs.
+
+Neither 29.2 FPS at 720p nor the later 1080p controls satisfies my target of stable 30 FPS with correct graphics. My new original-lighting probe records an output binding only; its GPU execution and visible correctness still need separate verification. [Audited settings and limits](measurements/2026-11-28-lighting-qualification.json)

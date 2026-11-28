@@ -169,3 +169,11 @@ Validation build `4dae0465` preserves that renderer, texture decoder and shader 
 Faces, intermittent colored face/arm tiles and some lighting artifacts remain unresolved. Directly sunlit face views can look cleaner than shaded views; that is not proof of corrected materials or lighting. Fast-profile indirect lighting is replaced; DLSS, frame generation and actual ray tracing are off.
 
 The published preview remains `225d1586`. The validation binary and replacement media are not yet part of a new download. [Measurement records](measurements/2026-11-28-recovered-baseline.json)
+
+## 2026-11-28 · Full copy-back and verified output dimensions
+
+I measured two more complete 70-second prison walks on my RTX 5070 Ti system. With internal 720p and 4K composition, build `f37a9297` averaged **28.54 FPS**, with p95 **50.41 ms** and a longest frame of **527.65 ms**. The explicit 1080p composition test, `ddb5d446`, averaged **26.69 FPS**, with p95 **64.75 ms** and a longest frame of **665.78 ms**. Its internal rendering remains 720p. I verified the output against the actual swap-chain dimensions and all seven screenshots.
+
+Both tests used full copy-back, without DLSS, frame generation, ray tracing or a process RAM cap. I kept screenshots outside the measurement window and observed the system for 90 seconds after the planned stop. Camera and NPC differences limit the comparison. The newer output test is not a demonstrated improvement, and a white facial streak remains visible. I have not replaced the preview download or claimed stable 30 FPS. [Run records](measurements/2026-11-28-full-copyback-output.json)
+
+I also added an embedded player for the existing preview.1 gameplay recording to the project page. The footage remains explicitly identified as preview.1 rather than the newer validation builds.

@@ -33,17 +33,22 @@ The package includes the runtime, launcher, 1080p settings and notices. Supply y
 
 ## See it running
 
-[![KPort prison-scene preview](https://github.com/K66773/KPort/releases/download/v0.1.0-preview.1/KPort-prison-preview.jpg)](https://github.com/K66773/KPort/releases/download/v0.1.0-preview.1/KPort-prison-preview.mp4)
+https://github.com/user-attachments/assets/055c94f0-8779-4e50-af19-b6644177e4ec
 
-[Watch / download the gameplay recording](https://github.com/K66773/KPort/releases/download/v0.1.0-preview.1/KPort-prison-preview.mp4). This is my own captured test footage. The recording's video frame rate is not a claim about rendered game FPS; recording also adds overhead.
+This 25-second recording shows **v0.1.0-preview.1**, the downloadable preview. It is my own real-time gameplay capture, without motion interpolation or speed changes. The scene renders at 1920 × 1080; the captured window client is 1818 × 992. The video frame rate is not a claim about rendered game FPS. [Recording details](measurements/2026-11-28-preview-release.json) · [Download the video](https://github.com/K66773/KPort/releases/download/v0.1.0-preview.1/KPort-prison-preview.mp4)
 
 ## Latest validation results
 
-The validation build `4dae0465` retains the renderer and shader translator from `35f6be1` and adds title-bar telemetry with visibility-aware frame counting. Its NVIDIA window, minimize/restore and caption checks passed. **The downloadable preview remains `225d1586`; these validation results do not describe a new release package.**
+My latest complete 70-second walking tests measured **28.54 FPS** at **1280 × 720 internal / 3840 × 2160 output**, and **26.69 FPS** at **1280 × 720 internal / 1920 × 1080 output**. The 1080p output dimensions were checked against the actual backbuffer and all seven captured images. This is **not native 1080p rendering**. Both tests used full copy-back and no DLSS, frame generation or ray tracing.
 
-Two 70-second walking controls measured **26.93 and 26.96 FPS** at **1280 × 720 internal rendering**, composed to **3840 × 2160**. An unchanged repeat of the archived 29.20-FPS executable and settings measured **24.60 FPS**. Camera and lighting differ between runs, so these results do not establish a causal speedup or stable 30 FPS. [Measurements and qualifications](measurements/2026-11-28-recovered-baseline.json)
+| Validation build | Average FPS | p95 frame time | Longest frame |
+| --- | ---: | ---: | ---: |
+| `f37a9297`, 720p → 4K | 28.54 | 50.41 ms | 527.65 ms |
+| `ddb5d446`, 720p → 1080p | 26.69 | 64.75 ms | 665.78 ms |
 
-Faces and intermittent colored face/arm tiles remain known issues. Validation targets are correct graphics and stable 30 FPS at 720p, followed by native 1080p with the same texture quality, then ray tracing. Changes must preserve rendering quality, frame delivery and stability.
+Camera and NPC state differ, so the results do not establish a causal speedup. **Neither test achieved stable 30 FPS.** White facial streaks remain visible in the output-size test; part of the indirect lighting is still replaced. These builds have not replaced the download. [Measurements and qualifications](measurements/2026-11-28-full-copyback-output.json)
+
+**The downloadable preview remains `225d1586`, version v0.1.0-preview.1.** Validation targets remain correct graphics and stable 30 FPS at 720p, followed by native 1080p with the same texture quality, then ray tracing. Changes must preserve rendering quality, frame delivery and stability.
 
 ## Measured progress
 

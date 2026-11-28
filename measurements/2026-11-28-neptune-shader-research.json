@@ -1,0 +1,56 @@
+{
+  "upstream": "https://github.com/PossiblyPix/ProjectNeptune",
+  "upstream_revision": "3f5b4d5abf3205e581c5ff47bd660ec9ee2df124",
+  "test_revision": "ea56d089cfccdd80f962b748ce2ec5e36c998b79",
+  "mandatory_paired_gpu_semantics_passed": true,
+  "mandatory_paired_dispatches": 24,
+  "refused_programs_pipeline_creation_passed": true,
+  "native_program_pipelines_created": [
+    "02384a60fda6f2d0",
+    "6b82bc7d22016cb5"
+  ],
+  "native_programs_dispatched": false,
+  "game_run_performed": false,
+  "fps_gain_verified": false,
+  "stable_30_verified": false,
+  "promoted": false,
+  "official_release_identity_verified": false,
+  "limitations": [
+    "Synthetic paired GPU readbacks do not prove complete title behavior.",
+    "Actual local title programs are only translated, DXIL-validated and made into pipelines.",
+    "The source repository has not been authenticated as the announced Traffic/imgone release."
+  ],
+  "library_summary": "test result: ok. 292 passed; 0 failed; 5 ignored; 0 measured; 0 filtered out; finished in 241.84s",
+  "library_optional_gpu_skips_observed": true,
+  "date": "2026-11-28",
+  "author": "66773",
+  "product": "KPort",
+  "hardware_reference": "2026-11-27.json",
+  "baseline_reference_results": {
+    "quad_helpers": false,
+    "lod_after_discard": false,
+    "gather_and_point_sampling": true
+  },
+  "baseline_result_parser_note": "The original aggregate mislabeled the two-test gather group by expecting one pass; its raw log has two passes.",
+  "retained_pixel_fix": {
+    "commits": [
+      "fb19aba3",
+      "0ef34700"
+    ],
+    "strict_native_nvidia_and_warp_groups": [
+      "quad_read_tests",
+      "lod_tests",
+      "gather_tests"
+    ],
+    "all_groups_passed": true
+  },
+  "candidate_integration": "Separate KPort branch; application build and in-game validation still pending.",
+  "local_evidence_sha256": {
+    "neptune-mandatory-paired-nvidia-v3.log": "22ed8c212e7a0593dbf3aff9edcd9ef57c67b09a7e26271d024df26553d9638c",
+    "neptune-local-refused-nvidia-v3.log": "aa356661648ab727f1662626904ecd07774c996e82577c9bc0995a84f503247d",
+    "neptune-preserved-pixel-library.log": "545c8f95f7b6490fcfedcd8323289cc0335bdb1e1d52d8a31cd5a41fc4978770",
+    "neptune-reference-quad_read_tests.log": "77cd4f663fe375c59f4b939c451090a92d6c2a2c20e7e1d866a115f9f669922c",
+    "neptune-reference-lod_tests.log": "71131acd73dbfbf7a23903899fb24f901ad8820be0025652c15b654961f9bb6f",
+    "neptune-reference-gather_tests.log": "b58a115b3d855430f738e91d427b146b6443e076192ce26996828bc70d751be3"
+  }
+}

@@ -149,3 +149,13 @@ The face, lighting and water defects remain open. My best older 29.2 FPS result 
 I audited the actual settings of my best 720p, endurance and recent 1080p cases. They enable an ambient stand-in that replaces indirect light; the fast profile also adds custom outside, key and air lighting. My earlier descriptions omitted this material qualification. The recorded FPS values remain the observed values, but **native 1080p means render resolution, not fully native graphics**. The older 18.06 FPS profile also explicitly skipped pipelines. I have corrected the front-page description and preserved the raw runs.
 
 Neither 29.2 FPS at 720p nor the later 1080p controls satisfies my target of stable 30 FPS with correct graphics. My new original-lighting probe records an output binding only; its GPU execution and visible correctness still need separate verification. [Audited settings and limits](measurements/2026-11-28-lighting-qualification.json)
+
+## 2026-11-28 · Neptune paired-wave research; my pixel fix remains necessary
+
+I inspected a public [ProjectNeptune source snapshot](https://github.com/PossiblyPix/ProjectNeptune/tree/3f5b4d5abf3205e581c5ff47bd660ec9ee2df124). I have not authenticated it as the announced Traffic/imgone release or verified a new downloadable binary. Its compute translator can run a logical 64-lane console wave in paired form on NVIDIA hardware with 32-lane waves.
+
+My hardened checks require NVIDIA, DXIL validation, actual dispatch and matching readbacks. **24 synthetic dispatches pass.** The translator also translates, validates and creates NVIDIA pipelines for two local native programs refused by my previous compiler. That second check does not dispatch those title programs.
+
+The unmodified snapshot fails my strict NVIDIA quad-helper and post-discard LOD checks, while WARP passes; the separate gather and point-sampling group passes both devices. I adapted my existing pixel null-exit correction to this research branch. All three required NVIDIA/WARP reference groups then pass. The resulting library reports **292 passed, 0 failed, 5 ignored**; some other optional GPU cases still report skipped execution, so that summary is not blanket native-GPU coverage. The 24 paired dispatches and two local pipeline checks were explicitly selected and required.
+
+I am integrating only the shader crate into a separate KPort candidate, retaining my renderer and test mode without ray tracing. Application-build, actual binding and game validation remain pending. **No Neptune FPS gain, visible face/water fix or stable 30 FPS result is claimed.** [Evidence scope](measurements/2026-11-28-neptune-shader-research.json)

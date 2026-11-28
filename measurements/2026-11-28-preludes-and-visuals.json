@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-28",
+  "author": "66773",
+  "local_revision": "2d5e7cb54db055370df5b4830bf18800e3dae285",
+  "test_branch_source": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+  "settings": {
+    "internal_resolution": [
+      1280,
+      720
+    ],
+    "composed_resolution": [
+      3840,
+      2160
+    ],
+    "dlss": false,
+    "frame_generation": false,
+    "ray_tracing": false,
+    "process_ram_cap": false
+  },
+  "runs": [
+    {
+      "fps": 25.014,
+      "raw": {
+        "full_intervals": 1750,
+        "full_interval_seconds": 69.9549,
+        "fps_from_full_intervals": 25.016,
+        "p50_ms": 33.487,
+        "p95_ms": 80.108,
+        "p99_ms": 172.583,
+        "max_ms": 462.641,
+        "above_150ms": 25,
+        "above_300ms": 3,
+        "above_1000ms": 0
+      },
+      "private_mib_median": 24688.8,
+      "rss_mib_median": 16771.3,
+      "minimum_observed_ram_mib": 2671.4,
+      "minimum_observed_commit_mib": 9715.5,
+      "resource_samples": 14,
+      "presents": 1751,
+      "label": "legacy-first",
+      "pool_enabled": false,
+      "seconds": 70
+    },
+    {
+      "fps": 24.729,
+      "raw": {
+        "full_intervals": 1730,
+        "full_interval_seconds": 69.9742,
+        "fps_from_full_intervals": 24.723,
+        "p50_ms": 33.385,
+        "p95_ms": 74.535,
+        "p99_ms": 193.008,
+        "max_ms": 420.267,
+        "above_150ms": 29,
+        "above_300ms": 8,
+        "above_1000ms": 0
+      },
+      "private_mib_median": 23670.2,
+      "rss_mib_median": 15858.4,
+      "minimum_observed_ram_mib": 4387.5,
+      "minimum_observed_commit_mib": 13462.3,
+      "resource_samples": 14,
+      "presents": 1731,
+      "label": "pool-on",
+      "pool_enabled": true,
+      "seconds": 70
+    },
+    {
+      "fps": 25.886,
+      "raw": {
+        "full_intervals": 1811,
+        "full_interval_seconds": 69.9483,
+        "fps_from_full_intervals": 25.891,
+        "p50_ms": 34.136,
+        "p95_ms": 69.24,
+        "p99_ms": 102.661,
+        "max_ms": 170.063,
+        "above_150ms": 2,
+        "above_300ms": 0,
+        "above_1000ms": 0
+      },
+      "private_mib_median": 24163.8,
+      "rss_mib_median": 16232.7,
+      "minimum_observed_ram_mib": 2880.0,
+      "minimum_observed_commit_mib": 12048.8,
+      "resource_samples": 14,
+      "presents": 1812,
+      "label": "legacy-repeat",
+      "pool_enabled": false,
+      "seconds": 70
+    }
+  ],
+  "tests": {
+    "revision": "2d5e7cb54db055370df5b4830bf18800e3dae285",
+    "descriptor_passed": 48,
+    "prelude_cpu_passed": 1,
+    "strict_nvidia_generation_passed": true,
+    "strict_nvidia_prelude_passed": true,
+    "dense_performance_change_included": false,
+    "gameplay_verified": false
+  },
+  "visual_captures_reviewed": 100,
+  "promoted": false,
+  "fps_gain_verified": false,
+  "causal_memory_saving_verified": false,
+  "stable_30_verified": false,
+  "observations": [
+    "All three allocator cases reached the planned end and show the prison room/characters.",
+    "Camera positions and visible drawing workload differ despite the same time-based input schedule.",
+    "The first legacy allocator case also shows strongly orange/gold window hair lighting with KEEP_SHOWN=1. The later legacy and pooled cases show darker hair at the starting window. Thus the earlier KEEP_SHOWN pair cannot attribute the hair difference to that setting alone.",
+    "Known window, hair, light/shadow and irregular face shading remain. No full graphics fix is verified."
+  ],
+  "limitations": [
+    "Only 70 seconds of movement per case in the opening prison scene.",
+    "No matched-pose or matched-workload causal comparison; background state can change.",
+    "Process memory samples are approximately five seconds apart, so extrema are observed values only.",
+    "Private commit is not the same as resident physical RAM.",
+    "Normal library tests include optional skipped hardware cases; the two dedicated NVIDIA checks were explicitly selected.",
+    "These results do not prove native 1080p performance or broad mission coverage.",
+    "No game captures, save files, caches, dumps or title code are included."
+  ]
+}

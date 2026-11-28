@@ -100,3 +100,22 @@ I tested the [dense active-buffer proposal](https://github.com/trustno1-coder/VI
 The contacts show substantially different camera positions despite the same timed inputs, and the median drawing loads were 3,920.5 and 3,670 draws per frame. This prevents a clean causal attribution of the FPS difference. Known hair, window and light artifacts remain. Both cases used internal 720p / composed 4K, without DLSS, frame generation, ray tracing or a process RAM cap. My preserved best short result is still 29.2 FPS, not sustained 30 FPS.
 
 I separately checked the [host-heap identity correction](https://github.com/trustno1-coder/VIctory-NVIDIA/commit/47747d62369a90bd708840622f13c7f55559a6f3). The descriptor library reports **48 passed / 0 failed / 1 ignored**. I explicitly selected the dedicated ownership test as a second invocation: it executed on my RTX 5070 Ti and passed, rejecting a stale heap identity while allowing the allocating heap to release its slots. This validates the isolated ownership rule, not an in-game face fix or an FPS gain. Those effects still need a game test.
+
+
+## 2026-11-28 · Allocator reuse: lower sampled memory, no verified FPS gain
+
+I tested a separate VIctory-NVIDIA correctness branch, local revision `2d5e7cb5`. It combines the [heap-generation ownership correction](https://github.com/trustno1-coder/VIctory-NVIDIA/commit/47747d62369a90bd708840622f13c7f55559a6f3) with my opt-in pool for completed state-prelude command allocators and lists. The earlier dense-buffer experiment is excluded. The combined descriptor suite reports **48 passed / 0 failed / 1 ignored**, plus one CPU pool test. I explicitly ran both dedicated NVIDIA checks on my RTX 5070 Ti: stale heap ownership was rejected, and an allocator was reused only after completion/reset while the two GPU copies returned the expected bytes.
+
+I then used the same executable and settings for three 70-second walking windows, keeping the first exposure and warm repeat separate:
+
+| Case | Successful presents | FPS | p95 / p99 frame time | Longest interval |
+| --- | ---: | ---: | ---: | ---: |
+| Legacy allocators, first launch | 1,751 | 25.014 | 80.108 / 172.583 ms | 462.641 ms |
+| Allocator reuse enabled | 1,731 | 24.729 | 74.535 / 193.008 ms | 420.267 ms |
+| Legacy allocators, repeat | 1,812 | 25.886 | 69.240 / 102.661 ms | 170.063 ms |
+
+All three reached their planned ends. The pool was active and repeatedly reused completed allocator/list pairs, with at most 64 idle pairs retained. In the measured windows, its median private commit was **23,670 MiB**, versus **24,689 / 24,164 MiB** for the two legacy cases. Median resident memory was **15,858 MiB**, versus **16,771 / 16,233 MiB**. These are roughly five-second samples. The camera, drawing load and background state differed, so I have not isolated that memory difference as a causal saving. The warm legacy control delivered frames better. **I have not enabled the pool as a default FPS fix.** [Measurements](measurements/2026-11-28-preludes-and-visuals.json)
+
+I also reviewed **100 private captures** from early diner/prison scenes, testing retention of previous textures while new ones load. The pictures show changes in clothes, specular highlights and window/hair lighting. Further controls with the same retention setting also vary between dark and strongly orange hair, so I cannot attribute that appearance difference to the setting alone. I have not promoted the retention change or called the faces fixed. Many pictures show the same stationary window; this is not story-wide coverage. No game images are published here.
+
+These tests remain internal **720p / composed 4K**, without DLSS, frame generation, ray tracing or a process RAM cap. My preserved best short result remains 29.2 FPS; sustained 30 FPS is unverified. I preserved a copy of the save written during my manual playtest and queued a later-scene reload, plus a fresh 1080p render-size probe with graphics-queue timestamps. Their results are still pending.

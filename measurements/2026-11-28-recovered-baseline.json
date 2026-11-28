@@ -1,0 +1,414 @@
+{
+  "date": "2026-11-28",
+  "author": "66773",
+  "product": "KPort",
+  "hardware": {
+    "gpu": "RTX 5070 Ti 16 GB",
+    "cpu": "Core Ultra 7 265K",
+    "ram_gb": 32,
+    "os": "Windows 11 Pro"
+  },
+  "historical_reference": {
+    "revision": "35f6be192bf38eb68f4df80c66ed631f0c45a4cd",
+    "fps": 29.2,
+    "seconds": 70,
+    "internal_resolution": [
+      1280,
+      720
+    ],
+    "composed_output": [
+      3840,
+      2160
+    ]
+  },
+  "local_frontend_revision": "4dae0465011fa64a5cc4142ec8e4dd72f95a92e0",
+  "local_frontend_binary_published": false,
+  "published_preview_revision": "225d1586c6d95d0d2dfb5d2803d31f61f0333b46",
+  "preserved_graphics_source": true,
+  "shader_compiler_and_texture_decoder_unchanged_from_35": true,
+  "native_nvidia_caption_and_minimize_restore_test_passed": true,
+  "runtime_setting_change_in_last_run": {
+    "VICTORY_CARD_COMPARE_EVERY": {
+      "before": "30",
+      "after": "0"
+    }
+  },
+  "replacement_indirect_lighting": true,
+  "dlss": false,
+  "frame_generation": false,
+  "raytracing": false,
+  "process_ram_cap": false,
+  "runs": [
+    {
+      "case": "nv-prison-walk-exactbestSUX1",
+      "revision": "35f6be192bf38eb68f4df80c66ed631f0c45a4cd",
+      "executable_sha256": "0872b27d6b201f588ae8ff482ae0952a222785ac0fef4b3da25fc3fba6522a21",
+      "internal_resolution": [
+        1280,
+        720
+      ],
+      "composed_output": [
+        3840,
+        2160
+      ],
+      "continuous": {
+        "ranges_s": [
+          [
+            95,
+            165
+          ]
+        ],
+        "seconds": 70,
+        "presents": 1722,
+        "wall_fps": 24.6,
+        "raw": {
+          "full_intervals": 1721,
+          "full_interval_seconds": 69.896,
+          "fps_from_full_intervals": 24.622,
+          "p50_ms": 35.323,
+          "p95_ms": 77.324,
+          "p99_ms": 118.348,
+          "max_ms": 207.158,
+          "above_150ms": 8,
+          "above_300ms": 0,
+          "above_1000ms": 0
+        },
+        "excluding_recorded_captures": {
+          "full_intervals": 1721,
+          "full_interval_seconds": 69.896,
+          "fps_from_full_intervals": 24.622,
+          "p50_ms": 35.323,
+          "p95_ms": 77.324,
+          "p99_ms": 118.348,
+          "max_ms": 207.158,
+          "above_150ms": 8,
+          "above_300ms": 0,
+          "above_1000ms": 0
+        },
+        "capture_intervals_removed_ordinal_ms": [],
+        "boundary_straddling_intervals": [
+          {
+            "end_ordinal": 6712,
+            "full_ms": 34.449
+          },
+          {
+            "end_ordinal": 8434,
+            "full_ms": 70.655
+          }
+        ],
+        "slowest_complete": [
+          {
+            "end_ordinal": 8406,
+            "end_utc": "2026-11-28T11:49:28.859272+00:00",
+            "ms": 207.158,
+            "capture": false,
+            "pdh": {
+              "samples": 1,
+              "covered_seconds_approx": 0.21,
+              "system_pages_input_s_mean": 2433.98,
+              "system_pages_input_s_peak": 2433.984,
+              "system_page_reads_s_mean": 131.89,
+              "system_page_reads_s_peak": 131.891,
+              "system_available_mib_min": 1980.0
+            }
+          },
+          {
+            "end_ordinal": 7562,
+            "end_utc": "2026-11-28T11:48:52.442456+00:00",
+            "ms": 184.296,
+            "capture": false,
+            "pdh": {
+              "samples": 1,
+              "covered_seconds_approx": 0.18,
+              "system_pages_input_s_mean": 3249.56,
+              "system_pages_input_s_peak": 3249.564,
+              "system_page_reads_s_mean": 122.87,
+              "system_page_reads_s_peak": 122.87,
+              "system_available_mib_min": 2560.0
+            }
+          },
+          {
+            "end_ordinal": 7911,
+            "end_utc": "2026-11-28T11:49:08.618984+00:00",
+            "ms": 181.183,
+            "capture": false,
+            "pdh": {
+              "samples": 1,
+              "covered_seconds_approx": 0.18,
+              "system_pages_input_s_mean": 397.78,
+              "system_pages_input_s_peak": 397.783,
+              "system_page_reads_s_mean": 93.95,
+              "system_page_reads_s_peak": 93.949,
+              "system_available_mib_min": 1992.0
+            }
+          }
+        ],
+        "pdh": {
+          "samples": 71,
+          "covered_seconds_approx": 69.99,
+          "system_pages_input_s_mean": 1623.4,
+          "system_pages_input_s_peak": 25196.168,
+          "system_page_reads_s_mean": 140.32,
+          "system_page_reads_s_peak": 2300.009,
+          "system_available_mib_min": 1942.0
+        },
+        "distinct_title_tokens": 1523
+      },
+      "pictures_reviewed": true,
+      "graphics_fix_proven": false,
+      "stable_30_verified": false
+    },
+    {
+      "case": "nv-prison-walk-best35frontendSUY1",
+      "revision": "4dae0465011fa64a5cc4142ec8e4dd72f95a92e0",
+      "executable_sha256": "35f3556e7283061532d3c87178ae16714dff5e81d769f10bf82b0a7a08915642",
+      "internal_resolution": [
+        1280,
+        720
+      ],
+      "composed_output": [
+        3840,
+        2160
+      ],
+      "continuous": {
+        "ranges_s": [
+          [
+            95,
+            165
+          ]
+        ],
+        "seconds": 70,
+        "presents": 1885,
+        "wall_fps": 26.929,
+        "raw": {
+          "full_intervals": 1884,
+          "full_interval_seconds": 69.9612,
+          "fps_from_full_intervals": 26.929,
+          "p50_ms": 33.884,
+          "p95_ms": 60.964,
+          "p99_ms": 93.592,
+          "max_ms": 308.776,
+          "above_150ms": 5,
+          "above_300ms": 1,
+          "above_1000ms": 0
+        },
+        "excluding_recorded_captures": {
+          "full_intervals": 1884,
+          "full_interval_seconds": 69.9612,
+          "fps_from_full_intervals": 26.929,
+          "p50_ms": 33.884,
+          "p95_ms": 60.964,
+          "p99_ms": 93.592,
+          "max_ms": 308.776,
+          "above_150ms": 5,
+          "above_300ms": 1,
+          "above_1000ms": 0
+        },
+        "capture_intervals_removed_ordinal_ms": [],
+        "boundary_straddling_intervals": [
+          {
+            "end_ordinal": 6933,
+            "full_ms": 37.273
+          },
+          {
+            "end_ordinal": 8818,
+            "full_ms": 40.722
+          }
+        ],
+        "slowest_complete": [
+          {
+            "end_ordinal": 7440,
+            "end_utc": "2026-11-28T12:16:25.275407+00:00",
+            "ms": 308.776,
+            "capture": false,
+            "pdh": {
+              "samples": 1,
+              "covered_seconds_approx": 0.31,
+              "system_pages_input_s_mean": 261.81,
+              "system_pages_input_s_peak": 261.808,
+              "system_page_reads_s_mean": 57.96,
+              "system_page_reads_s_peak": 57.957,
+              "system_available_mib_min": 2859.0
+            }
+          },
+          {
+            "end_ordinal": 8574,
+            "end_utc": "2026-11-28T12:17:06.249623+00:00",
+            "ms": 292.084,
+            "capture": false,
+            "pdh": {
+              "samples": 1,
+              "covered_seconds_approx": 0.29,
+              "system_pages_input_s_mean": 62.96,
+              "system_pages_input_s_peak": 62.963,
+              "system_page_reads_s_mean": 14.99,
+              "system_page_reads_s_peak": 14.991,
+              "system_available_mib_min": 2490.0
+            }
+          },
+          {
+            "end_ordinal": 7435,
+            "end_utc": "2026-11-28T12:16:24.799270+00:00",
+            "ms": 213.631,
+            "capture": false,
+            "pdh": {
+              "samples": 1,
+              "covered_seconds_approx": 0.21,
+              "system_pages_input_s_mean": 261.81,
+              "system_pages_input_s_peak": 261.808,
+              "system_page_reads_s_mean": 57.96,
+              "system_page_reads_s_peak": 57.957,
+              "system_available_mib_min": 2859.0
+            }
+          }
+        ],
+        "pdh": {
+          "samples": 71,
+          "covered_seconds_approx": 69.99,
+          "system_pages_input_s_mean": 1647.36,
+          "system_pages_input_s_peak": 9757.06,
+          "system_page_reads_s_mean": 295.28,
+          "system_page_reads_s_peak": 3020.373,
+          "system_available_mib_min": 2469.0
+        },
+        "distinct_title_tokens": 1763
+      },
+      "pictures_reviewed": true,
+      "graphics_fix_proven": false,
+      "stable_30_verified": false
+    },
+    {
+      "case": "nv-prison-walk-best35-fullbackSUZ1",
+      "revision": "4dae0465011fa64a5cc4142ec8e4dd72f95a92e0",
+      "executable_sha256": "35f3556e7283061532d3c87178ae16714dff5e81d769f10bf82b0a7a08915642",
+      "internal_resolution": [
+        1280,
+        720
+      ],
+      "composed_output": [
+        3840,
+        2160
+      ],
+      "continuous": {
+        "ranges_s": [
+          [
+            95,
+            165
+          ]
+        ],
+        "seconds": 70,
+        "presents": 1887,
+        "wall_fps": 26.957,
+        "raw": {
+          "full_intervals": 1886,
+          "full_interval_seconds": 69.9831,
+          "fps_from_full_intervals": 26.949,
+          "p50_ms": 33.456,
+          "p95_ms": 62.191,
+          "p99_ms": 105.359,
+          "max_ms": 318.836,
+          "above_150ms": 9,
+          "above_300ms": 1,
+          "above_1000ms": 0
+        },
+        "excluding_recorded_captures": {
+          "full_intervals": 1886,
+          "full_interval_seconds": 69.9831,
+          "fps_from_full_intervals": 26.949,
+          "p50_ms": 33.456,
+          "p95_ms": 62.191,
+          "p99_ms": 105.359,
+          "max_ms": 318.836,
+          "above_150ms": 9,
+          "above_300ms": 1,
+          "above_1000ms": 0
+        },
+        "capture_intervals_removed_ordinal_ms": [],
+        "boundary_straddling_intervals": [
+          {
+            "end_ordinal": 6410,
+            "full_ms": 41.733
+          },
+          {
+            "end_ordinal": 8297,
+            "full_ms": 60.141
+          }
+        ],
+        "slowest_complete": [
+          {
+            "end_ordinal": 8287,
+            "end_utc": "2026-11-28T12:26:49.437080+00:00",
+            "ms": 318.836,
+            "capture": false,
+            "pdh": {
+              "samples": 1,
+              "covered_seconds_approx": 0.32,
+              "system_pages_input_s_mean": 14.99,
+              "system_pages_input_s_peak": 14.986,
+              "system_page_reads_s_mean": 3.0,
+              "system_page_reads_s_peak": 2.997,
+              "system_available_mib_min": 2840.0
+            }
+          },
+          {
+            "end_ordinal": 6582,
+            "end_utc": "2026-11-28T12:25:47.285102+00:00",
+            "ms": 247.13,
+            "capture": false,
+            "pdh": {
+              "samples": 1,
+              "covered_seconds_approx": 0.25,
+              "system_pages_input_s_mean": 40.95,
+              "system_pages_input_s_peak": 40.945,
+              "system_page_reads_s_mean": 4.99,
+              "system_page_reads_s_peak": 4.993,
+              "system_available_mib_min": 3218.0
+            }
+          },
+          {
+            "end_ordinal": 6624,
+            "end_utc": "2026-11-28T12:25:49.003664+00:00",
+            "ms": 231.959,
+            "capture": false,
+            "pdh": {
+              "samples": 1,
+              "covered_seconds_approx": 0.23,
+              "system_pages_input_s_mean": 269.8,
+              "system_pages_input_s_peak": 269.803,
+              "system_page_reads_s_mean": 27.98,
+              "system_page_reads_s_peak": 27.98,
+              "system_available_mib_min": 3198.0
+            }
+          }
+        ],
+        "pdh": {
+          "samples": 71,
+          "covered_seconds_approx": 70.0,
+          "system_pages_input_s_mean": 1241.48,
+          "system_pages_input_s_peak": 15577.537,
+          "system_page_reads_s_mean": 163.78,
+          "system_page_reads_s_peak": 1282.907,
+          "system_available_mib_min": 2713.0
+        },
+        "distinct_title_tokens": 1769
+      },
+      "pictures_reviewed": true,
+      "graphics_fix_proven": false,
+      "stable_30_verified": false
+    }
+  ],
+  "causal_fps_gain_claimed": false,
+  "complete_face_fix_verified": false,
+  "limitations": [
+    "These are internal-720p controls composed to 4K, not native-1080p results.",
+    "Same scripted inputs did not reproduce identical camera/NPC state; illumination differs between face pictures.",
+    "The original delayed-comparison setting has a known cold-output visibility defect and is retained only as a diagnostic control.",
+    "The fast profile replaces indirect lighting; all-original shader and lighting correctness is not verified.",
+    "Direct sunlight can hide the face fault. Intermittent colored tiles on faces and arms remain reported."
+  ],
+  "priority": [
+    "Clean faces and stable 30 rendered FPS at 720p, preserving the good hair and sun result",
+    "Same texture quality at native 1080p and stable 30 rendered FPS",
+    "Actual GPU ray tracing, corrected and stabilized"
+  ]
+}

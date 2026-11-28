@@ -37,6 +37,14 @@ The package includes the runtime, launcher, 1080p settings and notices. Supply y
 
 [Watch / download the gameplay recording](https://github.com/K66773/KPort/releases/download/v0.1.0-preview.1/KPort-prison-preview.mp4). This is my own captured test footage. The recording's video frame rate is not a claim about rendered game FPS; recording also adds overhead.
 
+## Current local recovery
+
+I have rebuilt my earlier graphics snapshot with the newer KPort title-bar telemetry. The shader compiler, texture decoder and rendering implementation remain those of `35f6be1`; the local frontend is `4dae0465`. The new telemetry and real NVIDIA minimize/restore accounting test pass. **This local binary is not in the download above yet; the published preview remains `225d1586`.**
+
+The recovered renderer completed two capture-free 70-second walks at **26.93 and 26.96 FPS**, internally **1280 × 720**, composed to **3840 × 2160**. These are not native-1080p measurements. A fully unchanged repeat of the archived 29.20-FPS executable and settings returned **24.60 FPS**. Camera and lighting differ between attempts, so I claim no causal speedup. Faces remain faulty; occasional colored face/arm tiles and some lighting artifacts remain reported. [Detailed controls](measurements/2026-11-28-recovered-baseline.json)
+
+My order is now **clean faces and stable 30 FPS at 720p → native 1080p with the same texture quality and stable 30 FPS → ray tracing**. I am testing individual changes against the recovered renderer. A face improvement is not accepted if other graphics, frame delivery, startup, stability or memory behavior regress. Incomplete comparisons stay isolated. [Change acceptance rule](docs/REGRESSION_POLICY.md)
+
 ## Measured progress
 
 My test PC: **RTX 5070 Ti 16 GB · Core Ultra 7 265K · 32 GB RAM · Windows 11 Pro**. These results count distinct successful DXGI presents, without DLSS, frame generation or ray tracing.

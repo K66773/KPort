@@ -1,0 +1,116 @@
+{
+  "date": "2026-11-28",
+  "author": "66773",
+  "product": "KPort",
+  "gameplay_revision": "2d5e7cb54db055370df5b4830bf18800e3dae285",
+  "internal_resolution": [
+    1920,
+    1080
+  ],
+  "output_resolution": [
+    1920,
+    1080
+  ],
+  "dlss": false,
+  "frame_generation": false,
+  "raytracing": false,
+  "process_ram_cap": false,
+  "gpu_timestamp_instrumentation": true,
+  "runs": [
+    {
+      "fps": 16.686,
+      "seconds": 70,
+      "successful_presents": 1168,
+      "raw": {
+        "full_intervals": 1167,
+        "full_interval_seconds": 69.9642,
+        "fps_from_full_intervals": 16.68,
+        "p50_ms": 40.812,
+        "p95_ms": 161.505,
+        "p99_ms": 318.434,
+        "max_ms": 588.67,
+        "above_150ms": 69,
+        "above_300ms": 15,
+        "above_1000ms": 0
+      },
+      "standard_seven_photo_poses": false,
+      "gpu_submission_ms_median": 25.1,
+      "between_graphics_submissions_ms_median": 30.7,
+      "process_private_mib_median": 26848.25,
+      "process_rss_mib_median": 19304.9,
+      "sampled_minimum_free_ram_mib": 840.1
+    },
+    {
+      "fps": 18.657,
+      "seconds": 70,
+      "successful_presents": 1306,
+      "raw": {
+        "full_intervals": 1305,
+        "full_interval_seconds": 69.7162,
+        "fps_from_full_intervals": 18.719,
+        "p50_ms": 36.625,
+        "p95_ms": 131.343,
+        "p99_ms": 369.335,
+        "max_ms": 1166.912,
+        "above_150ms": 50,
+        "above_300ms": 18,
+        "above_1000ms": 2
+      },
+      "standard_seven_photo_poses": true,
+      "gpu_submission_ms_median": 23.6,
+      "between_graphics_submissions_ms_median": 19.5,
+      "process_private_mib_median": 27676.15,
+      "process_rss_mib_median": 18502.85,
+      "sampled_minimum_free_ram_mib": 545.4
+    }
+  ],
+  "causal_fps_gain_claimed": false,
+  "stable_30_verified": false,
+  "limitations": [
+    "Timestamp queries add command-list overhead and lag by 512 submissions.",
+    "Different photo schedules and title camera/NPC/cache/background states. Median draws/frame differ.",
+    "Submission gaps can include pacing and other queues; they do not establish whole-GPU idle time.",
+    "CPU preparation, transfers and GPU work overlap; their medians are not additive critical-path times.",
+    "The first diagnostic was explicitly reanalyzed with its actual three-photo schedule after the standard seven-photo analyzer rejected it."
+  ],
+  "later_scene_check": {
+    "original_images": 50,
+    "unique_previews": 49,
+    "observed_scenes": [
+      "diner arrest",
+      "counseling/interview room",
+      "Chapter I title",
+      "coast and pool sequence",
+      "boat scene titled ANGELTOUR"
+    ],
+    "mission_completion_verified": false,
+    "comparable_fps_measurement": false,
+    "visible_defects_open": true,
+    "issues": [
+      "pale/white water",
+      "multicolored beard/neck pixels",
+      "low-detail geometry"
+    ],
+    "images_or_assets_published": false
+  },
+  "experimental_shader_test": {
+    "revision": "7bc80f19d76681b52748861236106208d49c09e0",
+    "default_enabled": false,
+    "library_harness": "test result: ok. 291 passed; 0 failed; 5 ignored; 0 measured; 0 filtered out; finished in 243.13s",
+    "mandatory_nvidia_3d_dispatches": 88,
+    "real_title_shader_dispatch_verified": false,
+    "live_visual_fix_verified": false,
+    "fps_gain_verified": false,
+    "promoted": false,
+    "caveat": "The preserved current translator lacks the old NaN scrub; an earlier NVIDIA format probe preserved all 16 tested patterns through float stores too."
+  },
+  "storage": {
+    "native_asset_bytes_moved": 8297921520,
+    "sha256_equal": true,
+    "original_paths_preserved_with_directory_junction": true,
+    "c_free_bytes_after": 8754274304,
+    "other_projects_or_driver_cache_changed": false,
+    "post_relocation_game_launch_verified": false,
+    "causal_fps_gain_claimed": false
+  }
+}

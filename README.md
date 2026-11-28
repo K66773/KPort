@@ -1,10 +1,10 @@
-<p align="center"><img src="docs/media/kport-banner.svg" alt="KPort — Windows / NVIDIA compatibility runtime" width="900"></p>
+<p align="center"><img src="docs/media/kport-banner.svg" alt="KPort - Windows / NVIDIA compatibility runtime" width="900"></p>
 
 <p align="center">
   <a href="https://github.com/K66773/KPort/releases/tag/v0.1.0-preview.1">Download preview</a> ·
   <a href="docs/QUICKSTART.md">Getting started</a> ·
+  <a href="PROGRESS.md">Progress report</a> ·
   <a href="docs/BUILD.md">Build from source</a> ·
-  <a href="DEVLOG.md">Development diary</a> ·
   <a href="https://github.com/K66773/KPort/issues">Report a problem</a>
 </p>
 
@@ -15,9 +15,21 @@
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/runtime-GPL--3.0--or--later-64748b"></a>
 </p>
 
-KPort is an experimental Windows compatibility runtime for Xbox Series graphics on NVIDIA. I'm **66773**. I maintain this fork, its downloadable preview and the measurements published here.
+**KPort is an experimental Xbox Series compatibility runtime for Windows and NVIDIA, currently tested with Grand Theft Auto VI (GTA VI).** Maintained by **66773**.
 
-The loader and system API layer run the console executable; `victory_gpu` translates graphics calls to D3D12, and the shader translator converts console GFX10 programs to DXIL. This repository includes runtime source, launcher, configuration, build instructions and test records.
+The loader runs the console executable on the host CPU and supplies the system APIs it calls. The `victory_gpu` backend translates graphics calls to Direct3D 12, while the shader translator converts console GFX10 programs to DXIL. Source, launcher, configuration, preview downloads and measured validation results are available here.
+
+## Current capabilities
+
+| Capability | Verified scope |
+| --- | --- |
+| Start and enter the 3D world | Opening prison scene on the NVIDIA test PC |
+| Move and interact | Opening traversal; later validation reaches normal boat controls |
+| Reload a later story checkpoint | Boat conversation and subsequent gameplay reproduced after a fresh launch |
+| Native 1080p rendering | Downloadable preview: 22.29 FPS in one complete 70-second walk |
+| Near-30 FPS at internal 720p | Unreleased candidate: 29.50 FPS over 70 seconds; stutter remains |
+
+**Stable 30 FPS, complete story compatibility and correct graphics throughout the game are not yet verified.** Facial patches, colored skin tiles, lighting errors and pale/white water remain. The fast profiles replace part of the original indirect lighting. [Progress report](PROGRESS.md) · [Known issues](docs/KNOWN_ISSUES.md)
 
 ## Download and run
 
@@ -27,54 +39,41 @@ The loader and system API layer run the console executable; `victory_gpu` transl
 2. Double-click **KPort.cmd** and select your own `game_scarlett_master.exe`.
 3. Let the first launch prepare shaders. Later launches reuse the cache.
 
-The package includes the runtime, launcher, 1080p settings and notices. Supply your own game files. No installer or administrator access is needed. See [Getting started](docs/QUICKSTART.md) for cache locations, controller use and launching a source build.
+The package includes the runtime, launcher, 1080p settings and notices. Supply your own game files. No installer or administrator access is needed. See [Getting started](docs/QUICKSTART.md) for cache locations and controller use.
 
-**This is a test release. Stable 30 FPS and correct graphics throughout the story have not been achieved.** Faces, hair, lighting and water still have visible defects; movement can stutter and some attempts have crashed. [Known issues](docs/KNOWN_ISSUES.md)
+The download remains **v0.1.0-preview.1**, runtime **`225d1586`**. The newer 29.50 FPS validation candidate is not included in that release.
 
 ## See it running
 
 https://github.com/user-attachments/assets/055c94f0-8779-4e50-af19-b6644177e4ec
 
-This 25-second recording shows **v0.1.0-preview.1**, the downloadable preview. It is my own real-time gameplay capture, without motion interpolation or speed changes. The scene renders at 1920 × 1080; the captured window client is 1818 × 992. The video frame rate is not a claim about rendered game FPS. [Recording details](measurements/2026-11-28-preview-release.json) · [Download the video](https://github.com/K66773/KPort/releases/download/v0.1.0-preview.1/KPort-prison-preview.mp4)
+This existing 25-second recording shows **v0.1.0-preview.1** in real time, without interpolation or speed changes. The scene renders at 1920 × 1080; the captured window client is 1818 × 992. The recording's frame rate is not the rendered game FPS. [Recording details](measurements/2026-11-28-preview-release.json) · [Download video](https://github.com/K66773/KPort/releases/download/v0.1.0-preview.1/KPort-prison-preview.mp4)
 
-## Latest validation results
+## Measured performance
 
-My latest complete 70-second walking tests measured **28.54 FPS** at **1280 × 720 internal / 3840 × 2160 output**, and **26.69 FPS** at **1280 × 720 internal / 1920 × 1080 output**. The 1080p output dimensions were checked against the actual backbuffer and all seven captured images. This is **not native 1080p rendering**. Both tests used full copy-back and no DLSS, frame generation or ray tracing.
+Test PC: **RTX 5070 Ti 16 GB · Core Ultra 7 265K · 32 GB RAM · Windows 11 Pro**. Listed measurements use no DLSS, frame generation, ray tracing or process RAM cap.
 
-| Validation build | Average FPS | p95 frame time | Longest frame |
-| --- | ---: | ---: | ---: |
-| `f37a9297`, 720p → 4K | 28.54 | 50.41 ms | 527.65 ms |
-| `ddb5d446`, 720p → 1080p | 26.69 | 64.75 ms | 665.78 ms |
+| Build and scene | Internal / output | Duration | Average FPS | p95 | Longest frame |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Resource-description candidate, prison walk | 720p / 4K | 70 s | **29.50** | 38.9 ms | 138.9 ms |
+| Fresh unchanged-renderer control, prison walk | 720p / 4K | 70 s | **27.23** | 53.6 ms | 601.4 ms |
+| Later-checkpoint validation, boat cinematic | 720p / 4K | 75 s | **27.73** | 58.6 ms | 362.8 ms |
+| Downloadable preview, Present option on | Native 1080p internally | 70 s | **22.29** | 80.6 ms | 1,446.3 ms |
 
-Camera and NPC state differ, so the results do not establish a causal speedup. **Neither test achieved stable 30 FPS.** White facial streaks remain visible in the output-size test; part of the indirect lighting is still replaced. These builds have not replaced the download. [Measurements and qualifications](measurements/2026-11-28-full-copyback-output.json)
+The candidate had no frame above 150 ms in its measured window. **This does not establish stable 30 FPS.** Camera, lighting and NPC state differ visibly from the fresh control, so a reproducible causal gain is not yet verified. All seven views from each prison run were reviewed; facial defects remain. The 720p scene composed to 4K is not native 4K rendering.
 
-**The downloadable preview remains `225d1586`, version v0.1.0-preview.1.** Validation targets remain correct graphics and stable 30 FPS at 720p, followed by native 1080p with the same texture quality, then ray tracing. Changes must preserve rendering quality, frame delivery and stability.
+[Candidate/control records](measurements/2026-11-28-resource-padding-comparison.json) · [Boat and story coverage](measurements/2026-11-28-story-coverage-and-boat-reload.json) · [Preview measurements](measurements/2026-11-28-present-preview.json) · [Lighting qualification](measurements/2026-11-28-lighting-qualification.json)
 
-## Measured progress
+## Development priorities
 
-My test PC: **RTX 5070 Ti 16 GB · Core Ultra 7 265K · 32 GB RAM · Windows 11 Pro**. These results count distinct successful DXGI presents, without DLSS, frame generation or ray tracing.
+1. Correct faces and native textures/shaders, preserving startup and rendering quality; stabilize 30 FPS at 720p.
+2. Preserve that quality and stabilize 30 FPS at native 1080p.
+3. Enable and verify GPU ray tracing after the non-RT target is stable.
 
-| Test | Render resolution | Duration | Measured FPS | What it establishes |
-| --- | --- | ---: | ---: | --- |
-| Best earlier prison walk | 1280 × 720, composed to 4K | 70 s | **29.20** | Best short result; older executable |
-| Earlier endurance walk | 1280 × 720, composed to 4K | 250 s | **28.25** | 10-second windows varied from 20.3 to 30.2 FPS |
-| Current preview, Present option off | 1920 × 1080 | 70 s | **18.40** | Complete measured route; substantial stalls remain |
-| Current preview, Present option on | 1920 × 1080 | 70 s | **22.29** | Complete measured route; still not stable 30 FPS |
+A bounded 20-minute observation reached later story scenes without an unexpected crash, and the boat checkpoint can be reloaded. A completed mission, whole-story compatibility and sustained 30 FPS remain unverified. [Current progress](PROGRESS.md) · [Validation history](DEVLOG.md) · [Measurements](measurements/)
 
-**Graphics qualification:** these fast profiles replace part of the game's indirect lighting. “Native 1080p” describes render resolution, not complete original lighting or verified shader correctness. The older 18.06 FPS profile also skipped pipelines and is not a complete-graphics baseline. [Audited settings](measurements/2026-11-28-lighting-qualification.json)
+## Source and credits
 
-The two current-preview cases used the same executable but differed in camera/NPC state, caches, workload and background activity. Their difference is not an isolated causal FPS gain. A short average does not establish sustained performance. [Current-preview measurements](measurements/2026-11-28-present-preview.json) · [Endurance data](measurements/2026-11-27-endurance.json)
+KPort builds on [VI-BR-PORT](https://github.com/edsuuu/VI-BR-PORT), extending [Marvisak's VIctory](https://github.com/Marvisak/VIctory). Work focuses on shader correctness, resource ownership, CPU/GPU transfers, synchronization and actual frame delivery. [Build instructions](docs/BUILD.md) · [Contributing](CONTRIBUTING.md) · [Credits and provenance](docs/CREDITS.md) · [Upstream README](UPSTREAM.md)
 
-## Source and development
-
-KPort builds on [VI-BR-PORT](https://github.com/edsuuu/VI-BR-PORT), extending [Marvisak's VIctory](https://github.com/Marvisak/VIctory). My work focuses on shader correctness, resource ownership, CPU/GPU transfers, synchronization and measuring real frame delivery. [Credits and provenance](docs/CREDITS.md) · [Upstream README](UPSTREAM.md)
-
-The preview uses tested renderer snapshot `225d1586`. A separate Neptune shader experiment passes useful compatibility checks but is **not included in this download**. [Research results](measurements/2026-11-28-neptune-shader-research.json)
-
-My next target is sustained 30 FPS with correct graphics, before adding ray tracing. I keep the [dated diary](DEVLOG.md) and [measurement records](measurements/) alongside the code. Later-scene loading has been observed, but story-wide completion and performance have not been verified.
-
-## Contribute
-
-See [BUILD.md](docs/BUILD.md) and [CONTRIBUTING.md](CONTRIBUTING.md). For bugs, include the release, GPU/driver, CPU, RAM, scene and whether the issue repeats after shaders have warmed. Keep game files and extracted data out of issues and pull requests.
-
-The runtime is **GPL-3.0-or-later**. Preserve the [license](LICENSE), source and attribution when redistributing it. The upstream format-table exception is documented in [the asset policy](docs/asset-policy.md). KPort is not affiliated with the game's developer or publisher.
+The runtime is **GPL-3.0-or-later**. Preserve the [license](LICENSE), corresponding source and attribution when redistributing it. The format-table exception is documented in the [asset policy](docs/asset-policy.md). Game files and extracted assets are not distributed. KPort is not affiliated with the game's developer or publisher.

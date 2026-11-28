@@ -1,4 +1,6 @@
-# KPort development diary
+# KPort validation history
+
+Historical run records and qualifications. See the [progress report](PROGRESS.md) for current capabilities, release scope and remaining work.
 
 ## 2026-11-27 · First benchmark entry
 

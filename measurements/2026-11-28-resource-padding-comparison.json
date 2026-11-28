@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-28",
+  "author": "66773",
+  "product": "KPort",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti 16 GB",
+    "cpu": "Intel Core Ultra 7 265K",
+    "system_ram_gb": 32,
+    "os": "Windows 11 Pro"
+  },
+  "measurement": "Successful visible DXGI presents in the complete 70-second prison-walk window; captures outside the measured window.",
+  "runs": [
+    {
+      "role": "Resource-description padding candidate",
+      "runtime_source_revision": "aa89da26fc2afd3074e0fffe2840f7e7850703bb",
+      "runtime_sha256": "36a9cd0557ff8b7ebf0ce52d9c057a0722e34b9b6d4527c87b041cf50a749749",
+      "internal_resolution": [
+        1280,
+        720
+      ],
+      "composed_output": [
+        3840,
+        2160
+      ],
+      "measured_seconds": 70,
+      "successful_visible_presents": 2065,
+      "average_fps": 29.5,
+      "frame_times": {
+        "full_intervals": 2064,
+        "full_interval_seconds": 69.9716,
+        "fps_from_full_intervals": 29.498,
+        "p50_ms": 33.28,
+        "p95_ms": 38.865,
+        "p99_ms": 60.919,
+        "max_ms": 138.875,
+        "above_150ms": 0,
+        "above_300ms": 0,
+        "above_1000ms": 0
+      },
+      "reviewed_captures": 7,
+      "planned_stop": true,
+      "post_exit_observation_seconds": 90
+    },
+    {
+      "role": "Fresh unchanged-renderer control",
+      "runtime_source_revision": "f37a9297d3bca736838d2da93a0cc0c51b2bed77",
+      "runtime_sha256": "7a648d2a6f6fbf09c7c15b65176abce0c580178ec811f2e87e0742c5b39102f4",
+      "internal_resolution": [
+        1280,
+        720
+      ],
+      "composed_output": [
+        3840,
+        2160
+      ],
+      "measured_seconds": 70,
+      "successful_visible_presents": 1906,
+      "average_fps": 27.229,
+      "frame_times": {
+        "full_intervals": 1905,
+        "full_interval_seconds": 69.9371,
+        "fps_from_full_intervals": 27.239,
+        "p50_ms": 33.299,
+        "p95_ms": 53.616,
+        "p99_ms": 107.612,
+        "max_ms": 601.367,
+        "above_150ms": 13,
+        "above_300ms": 4,
+        "above_1000ms": 0
+      },
+      "reviewed_captures": 7,
+      "planned_stop": true,
+      "post_exit_observation_seconds": 90
+    }
+  ],
+  "dlss": false,
+  "frame_generation": false,
+  "raytracing": false,
+  "process_ram_cap": false,
+  "indirect_lighting_replacement": true,
+  "stable_30_verified": false,
+  "complete_native_shader_correctness_verified": false,
+  "causal_speedup_verified": false,
+  "graphics_regression_free_verified": false,
+  "promoted": false,
+  "download_updated": false,
+  "download_version": "v0.1.0-preview.1",
+  "limitations": [
+    "Camera, lighting and NPC state differ visibly between the two runs.",
+    "A single candidate/control pair does not establish a reproducible causal gain.",
+    "Facial patches remain visible; stable 30 FPS and full original lighting are not achieved.",
+    "The longest frame is 138.875 ms in the candidate; the average is not a minimum-frame-rate guarantee.",
+    "The validation executables have not replaced the downloadable preview."
+  ]
+}

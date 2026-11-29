@@ -17,6 +17,8 @@
 
 **KPort is a portable Windows / NVIDIA runtime for an Xbox Series build you already have.** It is free. The source is in this repository. Maintained by **66773**.
 
+KPort is released under **GNU GPL-3.0-or-later**. The license text is [LICENSE](LICENSE). The graphics runtime uses the same license, so the portable package does too. Third-party pieces shipped beside it keep their own terms, listed in the package as `licenses/KOMPONENTEN.txt`.
+
 The loader runs that executable on the host CPU. `victory_gpu` translates graphics calls to Direct3D 12. The shader translator converts GFX10 programs to DXIL. You supply the game files. This repository does not.
 
 ## Setup

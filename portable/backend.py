@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 66773
 """KPort portable supervisor. No original game files or user saves are distributed."""
 from pathlib import Path
 import argparse, contextlib, datetime as dt, hashlib, json, os, re, shutil, struct, subprocess, sys, time, traceback

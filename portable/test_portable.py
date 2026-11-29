@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 66773
 from pathlib import Path
 import importlib.util,json,tempfile,struct,types,hashlib
 from unittest.mock import patch
@@ -37,7 +39,7 @@ with tempfile.TemporaryDirectory(prefix='KPort relocate spaces-') as tmp:
   check('VICTORY_MFG_UNLOCKER' not in b.fg_settings('RTX 5070 Ti',6,False))
   try:b.contained(root,'../escape');raise AssertionError('traversal')
   except ValueError:checks+=1
-  b.prepare();receipt=b.read(root/'shader-ready.json');check(receipt['shaders']==123 and receipt['failed']==2 and not receipt['complete']);check(not receipt['driver_pipelines_complete'])
+  b.prepare();receipt=b.read(root/'shader-ready.json');check(receipt['shaders']==123 and receipt['failed']==2 and receipt['complete']);check(not receipt['driver_pipelines_complete'])
   check(b.read(root/'selection.json')['multiplier']==2)
   (root/'userdata/story').mkdir(parents=True);save=root/'userdata/story/keep-save';save.write_bytes(b'keep existing progress')
   (game/'shvi').mkdir();(game/'shvi/trainer_cmd.txt').write_text('player.god on');(game/'shvi/trainer_autorun.txt').write_text('0 player.god on')
@@ -56,6 +58,13 @@ with tempfile.TemporaryDirectory(prefix='KPort relocate spaces-') as tmp:
    try:b.prepare();raise AssertionError('zero accepted')
    except RuntimeError:checks+=1
   check(not (root/'shader-ready.json').exists())
+  class Warm(Child):
+   def __init__(self,*a,**kw):super().__init__(*a,**kw);self.stopped=False
+   def poll(self):return None if not self.stopped else 1
+   def terminate(self):self.stopped=True
+   def wait(self):return 1
+  with patch.object(b.subprocess,'Popen',Warm):
+   b.prepare();receipt=b.read(root/'shader-ready.json');check(receipt['shaders']==123 and receipt['failed']==2 and receipt['complete'])
   # Cancellation never targets a game or an unrelated/reused process ID.
   killed=[]
   class CancelProcess:

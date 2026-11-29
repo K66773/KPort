@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 66773
 from pathlib import Path
 import subprocess,sys,shutil
 r=Path(__file__).resolve().parent.parent;src=r/'source';p=r/'package'

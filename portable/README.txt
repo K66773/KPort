@@ -16,4 +16,5 @@ Deinstallation: Installationsordner und die Desktop-Verknüpfung entfernen. Der 
 
 Einstellungen und der experimentelle MFG-Mod: docs\EINSTELLUNGEN.md
 Ausführliche Einrichtung: docs\INSTALL.md
-Lizenzen: licenses\KOMPONENTEN.txt
+Lizenz: GNU GPL-3.0-or-later. Text: LICENSE. Hinweis: licenses\KPORT.txt.
+Fremde Komponenten behalten ihre eigene Lizenz: licenses\KOMPONENTEN.txt.

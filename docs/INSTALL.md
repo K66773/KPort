@@ -38,6 +38,10 @@ Ein späterer Start überspringt die Einrichtung, solange `install.json` und `sh
 
 Im Launcher **Shader neu übersetzen**. Das löscht nur den Cache dieses Installationsordners und übersetzt neu. Die Spieldateien und die Spielstände bleiben.
 
+## Lizenz
+
+KPort steht unter der GNU GPL Version 3 oder jeder späteren Version. Der Text liegt als `LICENSE` bei. Launcher und Supervisor sind `Copyright (C) 2026 66773`. Der passende Quelltext der Grafiklaufzeit liegt unter `source\`. NVIDIA Streamline, der MFG Unlocker und die Microsoft-Laufzeiten behalten die Lizenzen aus `licenses\KOMPONENTEN.txt`.
+
 ## Entfernen
 
 Installationsordner löschen, Desktop-Verknüpfung `KPort.lnk` löschen. Spielordner und `shvi` nur anfassen, wenn die Mod-Datei mit weg soll. Vorherige `shvi`-Dateien liegen unter `backups` im Installationsordner.

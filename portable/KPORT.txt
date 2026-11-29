@@ -1,0 +1,17 @@
+KPort launcher and supervisor
+Copyright (C) 2026 66773
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+The license text is the file LICENSE in this folder's parent.
+
+The graphics runtime in this package is GPL-3.0-or-later.
+Its corresponding source is source/VIctory-NVIDIA-c61c6a1.zip
+and https://github.com/K66773/KPort
+
+NVIDIA Streamline, the MFG Unlocker, the Microsoft D3D12 runtime
+and the Visual C++ runtime keep the licenses named in KOMPONENTEN.txt.
+Those terms are not replaced by the GPL.

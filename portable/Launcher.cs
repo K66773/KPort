@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 66773
 using System;
 using System.IO;
 using System.Diagnostics;
@@ -16,6 +18,7 @@ using Microsoft.Win32;
 [assembly:System.Reflection.AssemblyTitle("KPort")]
 [assembly:System.Reflection.AssemblyProduct("KPort")]
 [assembly:System.Reflection.AssemblyVersion("0.3.0.0")]
+[assembly:System.Reflection.AssemblyCopyright("Copyright (C) 2026 66773. GPL-3.0-or-later.")]
 
 class KPort {
     static string Root=AppDomain.CurrentDomain.BaseDirectory.TrimEnd(Path.DirectorySeparatorChar);

@@ -15,33 +15,22 @@
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/runtime-GPL--3.0--or--later-64748b"></a>
 </p>
 
-**KPort is an experimental Xbox Series compatibility runtime for Windows and NVIDIA, currently tested with Grand Theft Auto VI (GTA VI).** Maintained by **66773**.
+**KPort is a portable Windows / NVIDIA runtime for an Xbox Series build you already have.** It is free. The source is in this repository. Maintained by **66773**.
 
-The loader runs the console executable on the host CPU and supplies the system APIs it calls. The `victory_gpu` backend translates graphics calls to Direct3D 12, while the shader translator converts console GFX10 programs to DXIL. Source, launcher, configuration, preview downloads and measured validation results are available here.
+The loader runs that executable on the host CPU. `victory_gpu` translates graphics calls to Direct3D 12. The shader translator converts GFX10 programs to DXIL. You supply the game files. This repository does not.
 
-## Current capabilities
+## Setup
 
-| Capability | Verified scope |
-| --- | --- |
-| Start and enter the 3D world | Opening prison scene on the NVIDIA test PC |
-| Move and interact | Opening traversal; later validation reaches normal boat controls |
-| Reload a later story checkpoint | Boat conversation and subsequent gameplay reproduced after a fresh launch |
-| Native 1080p rendering | Downloadable preview: 22.29 FPS in one complete 70-second walk |
-| Near-30 FPS at internal 720p | Unreleased candidate: 29.50 FPS over 70 seconds; stutter remains |
+[PROMPT.md](PROMPT.md)
 
-**Stable 30 FPS, complete story compatibility and correct graphics throughout the game are not yet verified.** Facial patches, colored skin tiles, lighting errors and pale/white water remain. The fast profiles replace part of the original indirect lighting. [Progress report](PROGRESS.md) · [Known issues](docs/KNOWN_ISSUES.md)
+1. Download [KPort 0.3.0 portable](https://github.com/K66773/KPort/releases/tag/v0.3.0-portable).
+2. Extract the ZIP and start `KPort.exe`.
+3. Point it at your own `game_scarlett_master.exe` (build 1.0.2.1) if the search does not find it.
+4. Choose **Einrichten und spielen**. Shader translation runs on that PC, then the game starts.
 
-## Download and run
+No separate installer and no administrator account. The default folder is `%LOCALAPPDATA%\Programs\KPort`. [Install](docs/INSTALL.md) · [Settings and experimental MFG](docs/EINSTELLUNGEN.md) · [Older command-line notes](docs/QUICKSTART.md)
 
-**[Download KPort for Windows x64](https://github.com/K66773/KPort/releases/download/v0.1.0-preview.1/KPort-v0.1.0-preview.1-windows-x64.zip)** · [Release notes and checksums](https://github.com/K66773/KPort/releases/tag/v0.1.0-preview.1)
-
-1. Extract the ZIP to a folder you can write to.
-2. Double-click **KPort.cmd** and select your own `game_scarlett_master.exe`.
-3. Let the first launch prepare shaders. Later launches reuse the cache.
-
-The package includes the runtime, launcher, 1080p settings and notices. Supply your own game files. No installer or administrator access is needed. See [Getting started](docs/QUICKSTART.md) for cache locations and controller use.
-
-The download remains **v0.1.0-preview.1**, runtime **`225d1586`**. The newer 29.50 FPS validation candidate is not included in that release.
+The earlier preview remains at [v0.1.0-preview.1](https://github.com/K66773/KPort/releases/tag/v0.1.0-preview.1). Laboratory notes stay in [PROGRESS.md](PROGRESS.md). They are not a product claim.
 
 ## See it running
 
